@@ -989,6 +989,7 @@ body::before {
   font-weight: 500;
   line-height: 1.45;
   color: var(--text-main);
+  white-space: pre-line;
 }
 
 /* Correct Option */

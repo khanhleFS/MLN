@@ -3,6 +3,7 @@ import mln122Questions from './mln122_questions.json';
 import mdtQuestions from './mdt_questions.json';
 import { PRM393_SUBJECT } from './prm393.js';
 import mss301Questions from './mss301_questions.json';
+import ite302cQuestions from './ite302c_questions.json';
 
 export const SUBJECTS = {
   mln111: {
@@ -272,6 +273,66 @@ export const SUBJECTS = {
       D: 'Cần Ôn Luyện Lại'
     }
   },
+  ite302c: {
+    id: 'ite302c',
+    code: 'ITE302c',
+    name: 'Đạo đức trong công nghệ (Ethics in IT)',
+    shortName: 'Đạo đức công nghệ',
+    description: 'Ngân hàng 352 câu hỏi trắc nghiệm ôn tập môn ITE302c — Đạo đức trong công nghệ (CertNexus CEET)',
+    questionCount: 352,
+    textbook: 'Tài liệu ôn tập ITE302c – Đạo đức trong công nghệ (Ethics in IT / CertNexus CEET)',
+    sourceLabel: 'Ôn Tập ITE302c (352 Câu)',
+    explanationTitle: 'Giải Thích & Đáp Án ITE302c',
+    protocol: '// PROTOCOL_ITE302C // TECH_ETHICS_INTERFACE',
+    badgeTitle: 'Bộ Huy Hiệu Đạo Đức Công Nghệ',
+    examTitle: 'THI THỬ ĐẠO ĐỨC TRONG CÔNG NGHỆ (ITE302c)',
+    examSubtitle: 'PHÒNG THI THỬ TRẮC NGHIỆM ITE302c',
+    searchPlaceholder: 'Tìm kiếm câu hỏi GDPR, Bias, Fairness, Explainable AI, Utilitarianism, SIEM...',
+    questions: ite302cQuestions,
+    chapters: [
+      { id: 'all', title: 'Tất cả 352 câu', short: 'Tất cả' },
+      { id: 1, title: 'Chương 1: Học thuyết Đạo đức, Khung Đạo đức & Tác động Xã hội', short: 'Chương 1' },
+      { id: 2, title: 'Chương 2: Quyền Riêng tư, Bảo vệ Dữ liệu & An ninh mạng', short: 'Chương 2' },
+      { id: 3, title: 'Chương 3: Dữ liệu, Học máy, Thiên kiến & Công bằng Thuật toán', short: 'Chương 3' },
+      { id: 4, title: 'Chương 4: Tính Minh bạch, Khả năng Giải thích (XAI) & Độ Tin cậy AI', short: 'Chương 4' },
+      { id: 5, title: 'Chương 5: Quản trị Rủi ro, Chính sách Đạo đức & Văn hóa Tổ chức', short: 'Chương 5' },
+      { id: 6, title: 'Chương 6: Truyền thông Đạo đức, Bên liên quan & Xử lý Khủng hoảng', short: 'Chương 6' },
+    ],
+    topics: [
+      { id: 'all', chapter: 'all', title: 'Tất cả đề mục' },
+      { id: '1.1', chapter: 1, title: '1.1. Các học thuyết triết học đạo đức & tác nhân đạo đức (18 câu)' },
+      { id: '1.2', chapter: 1, title: '1.2. Khung đạo đức AI, quyền tự chủ & tác động xã hội - môi trường (20 câu)' },
+      { id: '2.1', chapter: 2, title: '2.1. Quyền riêng tư, dữ liệu cá nhân (PII), luật định & kỹ thuật ẩn danh (42 câu)' },
+      { id: '2.2', chapter: 2, title: '2.2. An ninh mạng, giao thức mã hóa, kiểm thử xâm nhập & điều tra số (18 câu)' },
+      { id: '3.1', chapter: 3, title: '3.1. Khoa học dữ liệu, xác suất thống kê & huấn luyện mô hình AI/ML (56 câu)' },
+      { id: '3.2', chapter: 3, title: '3.2. Thiên kiến nhận thức, thiên kiến dữ liệu & vòng lặp phản hồi (17 câu)' },
+      { id: '3.3', chapter: 3, title: '3.3. Công bằng thuật toán (Fairness) & giảm thiểu phân biệt đối xử (20 câu)' },
+      { id: '4.1', chapter: 4, title: '4.1. Minh bạch, bài toán hộp đen (Black Box) & Explainable AI (XAI) (31 câu)' },
+      { id: '4.2', chapter: 4, title: '4.2. Tấn công đối kháng (Adversarial ML), kiểm toán & an toàn hệ thống (16 câu)' },
+      { id: '5.1', chapter: 5, title: '5.1. Phân tích & quản trị rủi ro đạo đức, đánh giá tác động (17 câu)' },
+      { id: '5.2', chapter: 5, title: '5.2. Quản trị doanh nghiệp, bộ quy tắc đạo đức, hội đồng & tuân thủ (33 câu)' },
+      { id: '5.3', chapter: 5, title: '5.3. Xây dựng văn hóa đạo đức tổ chức, nhân sự & quản lý thay đổi (21 câu)' },
+      { id: '6.1', chapter: 6, title: '6.1. Truyền thông rủi ro đạo đức, tương tác bên liên quan & thu thập phản hồi (21 câu)' },
+      { id: '6.2', chapter: 6, title: '6.2. Truyền thông đại chúng, mạng xã hội & quản trị khủng hoảng (22 câu)' },
+    ],
+    levelTitles: [
+      'Tập sự Đạo đức Số',
+      'Người bảo vệ Dữ liệu',
+      'Chuyên viên Phân tích Thiên kiến',
+      'Kỹ sư AI Minh bạch',
+      'Nhà Quản trị Rủi ro Đạo đức',
+      'Ủy viên Hội đồng Đạo đức',
+      'Chuyên gia CertNexus CEET',
+      'Đại Sứ Đạo Đức Công Nghệ'
+    ],
+    rankTitles: {
+      S: 'Đại Sứ Đạo Đức Công Nghệ Xuất Chúng',
+      A: 'Chuyên Gia Đạo Đức AI & Dữ Liệu',
+      B: 'Kỹ Sư Công Nghệ Có Trách Nhiệm',
+      C: 'Đạt Chuẩn Cần Cố Gắng',
+      D: 'Cần Ôn Luyện Lại'
+    }
+  },
 };
 
-export const DEFAULT_SUBJECT_ID = 'mdt';
+export const DEFAULT_SUBJECT_ID = 'ite302c';
