@@ -106,6 +106,13 @@ function getInitialStreak() {
   }
 }
 
+function getQuestionShuffleWeight(questionId, seed) {
+  let h = (Number(questionId) ^ Number(seed)) >>> 0;
+  h = Math.imul(h ^ (h >>> 16), 0x85ebca6b);
+  h = Math.imul(h ^ (h >>> 13), 0xc2b2ae35);
+  return (h ^ (h >>> 16)) >>> 0;
+}
+
 export default function App() {
   // Theme state
   const [theme, setTheme] = useState(() => localStorage.getItem('mln_theme') || 'dark');
@@ -492,14 +499,18 @@ export default function App() {
     triggerToast(`📚 ĐÃ CHUYỂN MÔN: ${targetSub.code}`, targetSub.name);
   };
 
+  // Only depend on bookmarks / wrongQuestions when their respective filter is active
+  const activeBookmarks = onlyBookmarked ? bookmarks : null;
+  const activeWrongQuestions = onlyWrong ? wrongQuestions : null;
+
   // Filter and sort questions for Study Mode & Quizlet
   const filteredQuestions = useMemo(() => {
     let result = rawQuestions.filter((q) => {
       if (onlyDaiHoi && !(q.isDaiHoi || /(đại hội|đại hôi|đai hội)/i.test(q.question + ' ' + (q.explanation || '')))) return false;
       if (selectedChapter !== 'all' && q.chapter !== Number(selectedChapter)) return false;
       if (selectedTopic !== 'all' && q.topicId !== selectedTopic && q.subtopicId !== selectedTopic) return false;
-      if (onlyBookmarked && !bookmarks.has(q.id)) return false;
-      if (onlyWrong && !wrongQuestions.has(q.id)) return false;
+      if (activeBookmarks && !activeBookmarks.has(q.id)) return false;
+      if (activeWrongQuestions && !activeWrongQuestions.has(q.id)) return false;
       if (searchQuery.trim()) {
         const query = searchQuery.toLowerCase().trim();
         const inQuestion = q.question.toLowerCase().includes(query);
@@ -525,7 +536,7 @@ export default function App() {
     }
 
     return result;
-  }, [rawQuestions, selectedChapter, selectedTopic, onlyBookmarked, onlyWrong, onlyDaiHoi, wrongQuestions, searchQuery, bookmarks, orderMode]);
+  }, [rawQuestions, selectedChapter, selectedTopic, activeBookmarks, activeWrongQuestions, onlyDaiHoi, searchQuery, orderMode]);
 
   // Handle Chapter filter change
   const handleChapterChange = (chapterId) => {
@@ -566,17 +577,17 @@ export default function App() {
   const safeCurrentIndex = activeQuestionsCount > 0 ? Math.min(currentIndex, activeQuestionsCount - 1) : 0;
   const currentQ = activeQuestionsCount > 0 ? filteredQuestions[safeCurrentIndex] : null;
 
-  // Quizlet questions (supports shuffle and filtering)
+  // Quizlet questions (supports deterministic seeded shuffle and filtering)
   const quizletQuestions = useMemo(() => {
     if (!quizletShuffled) {
       return filteredQuestions;
     }
-    void quizletShuffleSeed;
     const list = [...filteredQuestions];
-    for (let i = list.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [list[i], list[j]] = [list[j], list[i]];
-    }
+    list.sort((a, b) => {
+      const wa = getQuestionShuffleWeight(a.id, quizletShuffleSeed);
+      const wb = getQuestionShuffleWeight(b.id, quizletShuffleSeed);
+      return wa !== wb ? wa - wb : a.id - b.id;
+    });
     return list;
   }, [filteredQuestions, quizletShuffled, quizletShuffleSeed]);
 
@@ -587,7 +598,9 @@ export default function App() {
     playClickSound();
     setQuizletShuffled((prev) => {
       const next = !prev;
-      if (next) setQuizletShuffleSeed(Date.now());
+      if (next) {
+        setQuizletShuffleSeed((s) => ((Date.now() ^ Math.imul(s + 1, 0x9e3779b9)) >>> 0) || 1);
+      }
       return next;
     });
     setQuizletIndex(0);
@@ -624,6 +637,11 @@ export default function App() {
   }, [quizletQuestions, studyAnswers]);
 
   const commitQuizletAnswer = useCallback((q, selectedList) => {
+    if (quizletAutoNextTimerRef.current) {
+      clearTimeout(quizletAutoNextTimerRef.current);
+      quizletAutoNextTimerRef.current = null;
+    }
+
     const isCorrect =
       selectedList.length === q.correctAnswers.length &&
       selectedList.every((k) => q.correctAnswers.includes(k));
@@ -639,7 +657,12 @@ export default function App() {
     } else {
       setCombo(0);
       playWrongSound();
-      setWrongQuestions((prev) => new Set(prev).add(q.id));
+      setWrongQuestions((prev) => {
+        if (prev.has(q.id)) return prev;
+        const next = new Set(prev);
+        next.add(q.id);
+        return next;
+      });
     }
 
     setStudyAnswers((prev) => ({
@@ -658,10 +681,8 @@ export default function App() {
     });
 
     if (quizletAutoNext && isCorrect && quizletViewMode === 'quiz' && quizletQuizStyle === 'single') {
-      if (quizletAutoNextTimerRef.current) {
-        clearTimeout(quizletAutoNextTimerRef.current);
-      }
       quizletAutoNextTimerRef.current = setTimeout(() => {
+        quizletAutoNextTimerRef.current = null;
         setQuizletIndex((prev) => Math.min(quizletQuestions.length - 1, prev + 1));
       }, 550);
     }
@@ -920,7 +941,12 @@ export default function App() {
       } else {
         setCombo(0);
         playWrongSound();
-        setWrongQuestions((prev) => new Set(prev).add(currentQ.id));
+        setWrongQuestions((prev) => {
+          if (prev.has(currentQ.id)) return prev;
+          const next = new Set(prev);
+          next.add(currentQ.id);
+          return next;
+        });
       }
 
       setStudyAnswers((prev) => ({
@@ -952,7 +978,12 @@ export default function App() {
     } else {
       setCombo(0);
       playWrongSound();
-      setWrongQuestions((prev) => new Set(prev).add(currentQ.id));
+      setWrongQuestions((prev) => {
+        if (prev.has(currentQ.id)) return prev;
+        const next = new Set(prev);
+        next.add(currentQ.id);
+        return next;
+      });
     }
 
     setStudyAnswers((prev) => ({
@@ -2041,6 +2072,17 @@ export default function App() {
                               </div>
 
                               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                                {hasAnswered && (
+                                  <button
+                                    type="button"
+                                    className="btn-wrong-tool"
+                                    onClick={() => handleResetQuizletQuestion(currentQuizletQ.id)}
+                                    title="Làm lại câu này (Phím R)"
+                                  >
+                                    <RotateCcw size={13} /> Làm lại
+                                  </button>
+                                )}
+
                                 {wrongQuestions.has(currentQuizletQ.id) && (
                                   <button
                                     type="button"
@@ -2169,6 +2211,49 @@ export default function App() {
                                 </div>
                               </div>
                             )}
+
+                            {/* Bottom Navigation Buttons */}
+                            <div className="card-bottom-actions">
+                              <div className="nav-buttons-group">
+                                <button
+                                  type="button"
+                                  className="btn-nav"
+                                  disabled={safeQuizletIndex === 0}
+                                  onClick={() => {
+                                    playClickSound();
+                                    setQuizletIndex((prev) => Math.max(0, prev - 1));
+                                  }}
+                                >
+                                  <ChevronLeft size={16} /> Câu trước
+                                  <span className="kbd-badge">←</span>
+                                </button>
+
+                                <button
+                                  type="button"
+                                  className="btn-nav btn-nav-primary"
+                                  disabled={safeQuizletIndex >= quizletQuestions.length - 1}
+                                  onClick={() => {
+                                    playClickSound();
+                                    setQuizletIndex((prev) => Math.min(quizletQuestions.length - 1, prev + 1));
+                                  }}
+                                >
+                                  Câu tiếp <ChevronRight size={16} />
+                                  <span className="kbd-badge">→</span>
+                                </button>
+                              </div>
+
+                              {hasAnswered && (
+                                <button
+                                  type="button"
+                                  className="btn-nav"
+                                  onClick={() => handleResetQuizletQuestion(currentQuizletQ.id)}
+                                  title="Làm lại câu này (Phím R)"
+                                >
+                                  <RotateCcw size={15} /> Làm lại câu này
+                                  <span className="kbd-badge">R</span>
+                                </button>
+                              )}
+                            </div>
                           </div>
 
                           {/* Right Sidebar: Quick Quiz Progress & Matrix */}
