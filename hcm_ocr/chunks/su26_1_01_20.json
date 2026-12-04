@@ -1,0 +1,420 @@
+[
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 134002.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh về cách mạng Việt Nam được xem là gì?",
+    "options": [
+      { "id": "A", "text": "Hệ thống các quan điểm cụ thể về cách mạng Việt Nam" },
+      { "id": "B", "text": "Một nhóm các quan điểm cụ thể về cách mạng Việt Nam" },
+      { "id": "C", "text": "Một hệ thống các học thuyết về cách mạng Việt Nam" },
+      { "id": "D", "text": "Một hệ thống quan điểm toàn diện và sâu sắc về cách mạng Việt Nam" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 134006.png",
+    "chooseCount": 1,
+    "question": "Khái niệm tư tưởng Hồ Chí Minh mà Đại hội IX (2001) nêu lên KHÔNG bao gồm nội dung nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh" },
+      { "id": "B", "text": "Nguồn gốc tư tưởng, lý luận của tư tưởng Hồ Chí Minh" },
+      { "id": "C", "text": "Nội dung tư tưởng Hồ Chí Minh" },
+      { "id": "D", "text": "Kết cấu tư tưởng Hồ Chí Minh" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 134010.png",
+    "chooseCount": 1,
+    "question": "Vận dụng tư tưởng Hồ Chí Minh cần phải nắm vững quan điểm nào?",
+    "options": [
+      { "id": "A", "text": "Quan điểm lịch sử thế giới" },
+      { "id": "B", "text": "Quan điểm lịch sử Việt Nam" },
+      { "id": "C", "text": "Quan điểm lịch sử cụ thể" },
+      { "id": "D", "text": "Quan điểm phát triển" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 134014.png",
+    "chooseCount": 1,
+    "question": "Một trong những yêu cầu cơ bản trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Đảm bảo thống nhất giữa nguyên tắc tính đảng và tính khoa học" },
+      { "id": "B", "text": "Đảm bảo thống nhất tính thực chứng và duy lý" },
+      { "id": "C", "text": "Đảm bảo thống nhất giữa khoa học và thực tiễn" },
+      { "id": "D", "text": "Đảm bảo tính thực chứng và khoa học" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 134018.png",
+    "chooseCount": 1,
+    "question": "Nguyên tắc cơ bản nào sau đây cần phải quán triệt trong nghiên cứu tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Quan điểm kế thừa và phát triển" },
+      { "id": "B", "text": "Quan điểm kế thừa và toàn diện" },
+      { "id": "C", "text": "Quan điểm cách mạng và cụ thể" },
+      { "id": "D", "text": "Quan điểm toàn diện và phát triển" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 134021.png",
+    "chooseCount": 1,
+    "question": "Khi so sánh về bản chất của Nhật và Pháp, Hồ chí Minh nhận định như thế nào?",
+    "options": [
+      { "id": "A", "text": "Chẳng khác gì nhau" },
+      { "id": "B", "text": "Khác nhau" },
+      { "id": "C", "text": "Rất đặc biệt" },
+      { "id": "D", "text": "Giống nhau" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 134025.png",
+    "chooseCount": 1,
+    "question": "Báo Le Paria (Người Cùng khổ) do Nguyễn Ái Quốc đồng sáng lập, ra số đầu tiên khi nào?",
+    "options": [
+      { "id": "A", "text": "30/12/1920" },
+      { "id": "B", "text": "1/4/1921" },
+      { "id": "C", "text": "1/4/1922" },
+      { "id": "D", "text": "1/4/1923" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 134029.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Tất Thành ở Mỹ vào khoảng thời gian nào?",
+    "options": [
+      { "id": "A", "text": "1911-1912" },
+      { "id": "B", "text": "1912-1913" },
+      { "id": "C", "text": "1914-1917" },
+      { "id": "D", "text": "1911-1915" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 134033.png",
+    "chooseCount": 1,
+    "question": "Chủ nghĩa nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa dân tộc của Grady" },
+      { "id": "B", "text": "Chủ nghĩa dân chủ của Kenedy" },
+      { "id": "C", "text": "Chủ nghĩa tam dân chủ Tôn Trung Sơn" },
+      { "id": "D", "text": "Chủ nghĩa dân tộc hẹp hòi" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 134037.png",
+    "chooseCount": 1,
+    "question": "Tiền đề tư tưởng, lí luận dẫn đến sự hình thành tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Giá trị truyền thống văn hiến Việt Nam" },
+      { "id": "B", "text": "Giá trị truyền thống văn hóa Việt Nam" },
+      { "id": "C", "text": "Giá trị tư tưởng Việt Nam" },
+      { "id": "D", "text": "Giá trị truyền thống lễ tiết của Việt Nam" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 134041.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh mất bao nhiêu năm bôn ba nước ngoài để tìm đường cứu nước?",
+    "options": [
+      { "id": "A", "text": "10 năm" },
+      { "id": "B", "text": "25 năm" },
+      { "id": "C", "text": "30 năm" },
+      { "id": "D", "text": "35 năm" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 134045.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác là gì?",
+    "options": [
+      { "id": "A", "text": "Bản chất cách mạng" },
+      { "id": "B", "text": "Chủ nghĩa nhân đạo triệt để" },
+      { "id": "C", "text": "Phương pháp làm việc biện chứng" },
+      { "id": "D", "text": "Bản chất khoa học" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 134049.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh được coi là linh hồn của cuộc kháng chiến chống Pháp trong giai đoạn nào?",
+    "options": [
+      { "id": "A", "text": "1946 - 1954" },
+      { "id": "B", "text": "1945 - 1954" },
+      { "id": "C", "text": "1930 - 1945" },
+      { "id": "D", "text": "1939 - 1945" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["C", "A", "A", "A", "A"],
+    "notes": "Comments split: 4x A vs 1x C"
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 134054.png",
+    "chooseCount": 1,
+    "question": "“Luận cương của V.I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đầy đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta” Nguyễn Ái Quốc nói câu ấy khi đang ở đâu?",
+    "options": [
+      { "id": "A", "text": "Anh" },
+      { "id": "B", "text": "Trung Quốc" },
+      { "id": "C", "text": "Pháp" },
+      { "id": "D", "text": "Liên Xô" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 134059.png",
+    "chooseCount": 1,
+    "question": "Cụ Hoàng Thị Loan đã có đức tính gì ảnh hưởng tới Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Lòng nhân hậu và mẫn cảm" },
+      { "id": "B", "text": "Sự yêu thương và vị tha" },
+      { "id": "C", "text": "Tần tảo và đảm đang" },
+      { "id": "D", "text": "Từ bi và vị tha" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["A", "A", "A", "A", "C"],
+    "notes": "Comments split: 4x A vs 1x C"
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 134103.png",
+    "chooseCount": 1,
+    "question": "Quan điểm nào dưới đây thuộc về bản chất của chủ nghĩa xã hội trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Chế độ chính trị do nhân dân làm chủ" },
+      { "id": "B", "text": "Chế độ chính trị do nhân dân sáng tạo" },
+      { "id": "C", "text": "Chế độ chính trị do nhà nước làm chủ" },
+      { "id": "D", "text": "Chế độ chính trị do Đảng làm chủ" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 134106.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng giải phóng dân tộc phải gắn liền với:",
+    "options": [
+      { "id": "A", "text": "Độc lập, tự do và hạnh phúc" },
+      { "id": "B", "text": "Dân quyền và tự do" },
+      { "id": "C", "text": "Nhân sinh và hạnh phúc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 134109.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ còn tồn tại hình thức:",
+    "options": [
+      { "id": "A", "text": "Sở hữu của nhà nước và sở hữu của hợp tác xã" },
+      { "id": "B", "text": "Sở hữu của người lao động riêng lẻ và sở hữu của nhà tư bản" },
+      { "id": "C", "text": "Tất cả các phương án" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 134113.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh giải quyết như thế nào về mối quan hệ giữa vấn đề giai cấp và dân tộc?",
+    "options": [
+      { "id": "A", "text": "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa quốc tế" },
+      { "id": "B", "text": "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa nhân văn" },
+      { "id": "C", "text": "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa nhân đạo" },
+      { "id": "D", "text": "Phải kết hợp nhuần nhuyễn giữa giai cấp với dân tộc, chủ nghĩa xã hội và độc lập dân tộc, chủ nghĩa yêu nước và chủ nghĩa quốc tế đại đồng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_1",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - FE - RE",
+    "sourceFolder": "hcm/su26/1",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 134116.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng sự ra đời của chủ nghĩa xã hội ở Việt Nam có ý nghĩa như thế nào?",
+    "options": [
+      { "id": "A", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng Việt Nam." },
+      { "id": "B", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng thế giới" },
+      { "id": "C", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng Đông Nam Á." },
+      { "id": "D", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng Châu Á" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  }
+]

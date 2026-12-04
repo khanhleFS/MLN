@@ -1,0 +1,420 @@
+[
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 41,
+    "sourceFile": "Screenshot 2026-12-04 140045.png",
+    "chooseCount": 1,
+    "question": "Trong thời gian ở nước ngoài, Nguyễn Tất Thành đã làm những công việc gì?",
+    "options": [
+      { "id": "A", "text": "Đốt lò, bán báo" },
+      { "id": "B", "text": "Thợ ảnh, làm bánh" },
+      { "id": "C", "text": "Phụ bếp, cào tuyết" },
+      { "id": "D", "text": "Tất cả các công việc" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 42,
+    "sourceFile": "Screenshot 2026-12-04 140049.png",
+    "chooseCount": 1,
+    "question": "Kiểm soát quyền lực Nhà nước và phòng, chống tiêu cực trong Nhà nước, được xác định là nội dung nào trong tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân?",
+    "options": [
+      { "id": "A", "text": "Nhà nước dân chủ" },
+      { "id": "B", "text": "Nhà nước pháp quyền" },
+      { "id": "C", "text": "Nhà nước trong sạch, vững mạnh" },
+      { "id": "D", "text": "Xây dựng nhà nước" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 43,
+    "sourceFile": "Screenshot 2026-12-04 140054.png",
+    "chooseCount": 3,
+    "question": "Theo Hồ Chí Minh, Đảng lãnh đạo Nhà nước bằng các phương thức nào?",
+    "options": [
+      { "id": "A", "text": "Đường lối, chủ trương, chính sách" },
+      { "id": "B", "text": "Qua các tổ chức Đảng, đảng viên trong bộ máy nhà nước" },
+      { "id": "C", "text": "Bằng công tác kiểm tra" },
+      { "id": "D", "text": "Qua các tổ chức tôn giáo, giáo phái" }
+    ],
+    "answers": ["A", "B", "C"],
+    "answerSource": "comments",
+    "commentVotes": ["ABC", "ABC", "ABC", "ABC", "ABC"],
+    "notes": "Mép trái bị cắt phần chữ dưới tiêu đề Question 43; cả 5 bình luận đều chọn ABC"
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 44,
+    "sourceFile": "Screenshot 2026-12-04 140058.png",
+    "chooseCount": 1,
+    "question": "Vận dụng tư tưởng Hồ Chí Minh trong chiến lược đoàn kết quốc tế thì bộ phận nào là hạt nhân đoàn kết dân tộc và đoàn kết quốc tế?",
+    "options": [
+      { "id": "A", "text": "Đảng Cộng sản Việt Nam" },
+      { "id": "B", "text": "Nhà nước" },
+      { "id": "C", "text": "Mặt trận tổ quốc" },
+      { "id": "D", "text": "Đoàn thanh niên" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 45,
+    "sourceFile": "Screenshot 2026-12-04 140102.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam là Đảng như thế nào?",
+    "options": [
+      { "id": "A", "text": "Cầm quyền" },
+      { "id": "B", "text": "Quản lý" },
+      { "id": "C", "text": "Phân quyền" },
+      { "id": "D", "text": "Làm chủ" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 46,
+    "sourceFile": "Screenshot 2026-12-04 140106.png",
+    "chooseCount": 1,
+    "question": "\"Đạo đức cách mạng không phải trên trời sa xuống. Nó do đấu tranh, rèn luyện bền bỉ hàng ngày mà phát triển và củng cố. Cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong\". Luận điểm trên đây diễn đạt nội dung nào trong tư tưởng Hồ Chí Minh về đạo đức?",
+    "options": [
+      { "id": "A", "text": "Vai trò của đạo đức cách mạng" },
+      { "id": "B", "text": "Nguyên tắc xây dựng đạo đức mới" },
+      { "id": "C", "text": "Nội dung của đạo đức cách mạng" },
+      { "id": "D", "text": "Tất cả các phương án" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 47,
+    "sourceFile": "Screenshot 2026-12-04 140109.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, để lãnh đạo mặt trận, Đảng phải có cái gì?",
+    "options": [
+      { "id": "A", "text": "Có chính sách mặt trận đúng đắn" },
+      { "id": "B", "text": "Có chính sách đoàn kết đúng đắn" },
+      { "id": "C", "text": "Có chính sách tập hợp đúng đắn" },
+      { "id": "D", "text": "Có chính sách ngoại giao đúng đắn" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 48,
+    "sourceFile": "Screenshot 2026-12-04 140113.png",
+    "chooseCount": 1,
+    "question": "Chọn câu trả lời đúng nhất với tư tưởng Hồ Chí Minh về vai trò của đại đoàn kết dân tộc?",
+    "options": [
+      { "id": "A", "text": "Đại đoàn kết dân tộc là vấn đề sách lược" },
+      { "id": "B", "text": "Đại đoàn kết dân tộc là vấn đề chiến lược" },
+      { "id": "C", "text": "Đại đoàn kết dân tộc là thủ đoạn chính trị" },
+      { "id": "D", "text": "Đại đoàn kết dân tộc là phương pháp chính trị" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 49,
+    "sourceFile": "Screenshot 2026-12-04 140117.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng giải phóng dân tộc là sự nghiệp của ai?",
+    "options": [
+      { "id": "A", "text": "Toàn dân" },
+      { "id": "B", "text": "Toàn quân" },
+      { "id": "C", "text": "Toàn Đảng" },
+      { "id": "D", "text": "Giai cấp công nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 50,
+    "sourceFile": "Screenshot 2026-12-04 140120.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Ái Quốc đến Liên Xô lần đầu tiên học tại trường nào?",
+    "options": [
+      { "id": "A", "text": "Đại học Liên Xô" },
+      { "id": "B", "text": "Đại học Phương Đông" },
+      { "id": "C", "text": "Trường quốc tế Lênin" },
+      { "id": "D", "text": "Viện nghiên cứu các vấn đề dân tộc và thuộc địa" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 51,
+    "sourceFile": "Screenshot 2026-12-04 140125.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi:",
+    "options": [
+      { "id": "A", "text": "Phải đi theo con đường cách mạng vô sản" },
+      { "id": "B", "text": "Phải đi theo con đường cách mạng Pháp, Mỹ" },
+      { "id": "C", "text": "Phải đi theo con đường cách mạng tháng Mười Nga" },
+      { "id": "D", "text": "Phải đi theo con đường cách mạng của các bậc tiền bối Việt Nam" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 52,
+    "sourceFile": "Screenshot 2026-12-04 140129.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?",
+    "options": [
+      { "id": "A", "text": "Chống phong kiến" },
+      { "id": "B", "text": "Đấu tranh vì tự do, dân chủ" },
+      { "id": "C", "text": "Phù hợp với điều kiện thực tế nước ta" },
+      { "id": "D", "text": "Phù hợp với truyền thống" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 53,
+    "sourceFile": "Screenshot 2026-12-04 140133.png",
+    "chooseCount": 1,
+    "question": "Quan điểm nào dưới đây là phương thức tiếp cận về chủ nghĩa xã hội của Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ phương diện đạo đức. Chủ nghĩa xã hội là đối lập với chủ nghĩa cá nhân." },
+      { "id": "B", "text": "Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ phương diện đạo đức. Chủ nghĩa xã hội là đối lập với chủ nghĩa nhân văn." },
+      { "id": "C", "text": "Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ phương diện đạo đức. Chủ nghĩa xã hội là đối lập với chủ nghĩa vị lợi." },
+      { "id": "D", "text": "Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ phương diện đạo đức. Chủ nghĩa xã hội là đối lập với chủ nghĩa vị kỷ." }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 54,
+    "sourceFile": "Screenshot 2026-12-04 140136.png",
+    "chooseCount": 1,
+    "question": "\"Đến ngày thắng lợi, nhân dân ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn!\". Điều khẳng định trên được Hồ Chí Minh nêu ra tại văn kiện nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Lời kêu gọi toàn quốc kháng chiến" },
+      { "id": "B", "text": "Bài phát biểu tại lễ kỷ niệm 30 năm thành lập Đảng" },
+      { "id": "C", "text": "Lời kêu gọi đồng bào và chiến sĩ cả nước" },
+      { "id": "D", "text": "Di chúc" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 55,
+    "sourceFile": "Screenshot 2026-12-04 140141.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, vấn đề cốt lõi của cách mạng giải phóng dân tộc thuộc địa là:",
+    "options": [
+      { "id": "A", "text": "Vấn đề tự do dân chủ" },
+      { "id": "B", "text": "Vấn đề độc lập dân tộc" },
+      { "id": "C", "text": "Vấn đề ruộng đất" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 56,
+    "sourceFile": "Screenshot 2026-12-04 140145.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, mọi người phải hiểu và tuyệt đối chấp hành pháp luật, bất kể người đó giữ cương vị nào. Vì thần linh pháp quyền là:",
+    "options": [
+      { "id": "A", "text": "Sức mạnh do thần linh và vì con người" },
+      { "id": "B", "text": "Sức mạnh do con người và vì con người" },
+      { "id": "C", "text": "Sức mạnh do con người và vì thần linh" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 57,
+    "sourceFile": "Screenshot 2026-12-04 140151.png",
+    "chooseCount": 1,
+    "question": "Theo Tư tưởng Hồ Chí Minh, văn hoá có mấy chức năng chủ yếu?",
+    "options": [
+      { "id": "A", "text": "Hai" },
+      { "id": "B", "text": "Ba" },
+      { "id": "C", "text": "Bốn" },
+      { "id": "D", "text": "Năm" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": "S3ven liệt kê 3 chức năng, đồng thuận đáp án B"
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 58,
+    "sourceFile": "Screenshot 2026-12-04 140155.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, nội dung cốt lõi của vấn đề dân tộc thuộc địa là gì?",
+    "options": [
+      { "id": "A", "text": "Tự do, dân chủ" },
+      { "id": "B", "text": "Độc lập, tự do" },
+      { "id": "C", "text": "Người cày có ruộng" },
+      { "id": "D", "text": "Quyền con người" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 59,
+    "sourceFile": "Screenshot 2026-12-04 140159.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, vi trùng rất độc này đẻ ra... không dám đổi mới sáng tạo. Người đang đề cập đến vấn đề gì?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa cá nhân" },
+      { "id": "B", "text": "Đế quốc" },
+      { "id": "C", "text": "Chủ nghĩa tư bản" },
+      { "id": "D", "text": "Giặc đói" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 60,
+    "sourceFile": "Screenshot 2026-12-04 140207.png",
+    "chooseCount": 1,
+    "question": "Khẩu hiệu Tự do - Bình đẳng - Bác Ái ra đời ở đâu?",
+    "options": [
+      { "id": "A", "text": "Đại cách mạng Pháp" },
+      { "id": "B", "text": "Cách mạng Tân Hợi của Tôn Trung Sơn" },
+      { "id": "C", "text": "Cải cách Minh Trị - Nhật Bản" },
+      { "id": "D", "text": "Phong trào Duy Tân của Phan Châu Trinh" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  }
+]

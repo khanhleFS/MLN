@@ -1,0 +1,810 @@
+[
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 41,
+    "sourceFile": "Screenshot 2026-12-04 135048.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích, có lý, có tình"
+      },
+      {
+        "id": "B",
+        "text": "Đoàn kết trên cơ sở thống nhất mục tiêu độc lập của dân tộc mình và mục tiêu của nhân loại"
+      },
+      {
+        "id": "C",
+        "text": "Đoàn kết trên cơ sở thống nhất mục tiêu và mục đích, có lý, có tình"
+      },
+      {
+        "id": "D",
+        "text": "Đoàn kết trên cơ sở thống nhất lợi ích và chủ nghĩa dân tộc"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 42,
+    "sourceFile": "Screenshot 2026-12-04 135053.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liên minh công-nông"
+      },
+      {
+        "id": "B",
+        "text": "Liên minh công-nông, lao động trí óc"
+      },
+      {
+        "id": "C",
+        "text": "Liên minh công-nông và các tầng lớp lao động khác"
+      },
+      {
+        "id": "D",
+        "text": "Liên minh công-nông và các lực lượng yêu nước khác"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 43,
+    "sourceFile": "Screenshot 2026-12-04 135057.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cần, kiệm, liêm, chính, chí công vô tư"
+      },
+      {
+        "id": "B",
+        "text": "Cần, kiệm, liêm, chính, sáng suốt"
+      },
+      {
+        "id": "C",
+        "text": "Cần, kiệm, liêm, chính, tự do"
+      },
+      {
+        "id": "D",
+        "text": "Cần, kiệm, liêm, chính, trung thành"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 44,
+    "sourceFile": "Screenshot 2026-12-04 135101.png",
+    "chooseCount": 1,
+    "question": "Đâu là đáp án chính xác và phù hợp nhất điền vào chỗ trống?\nHồ Chí Minh có lần chỉ rõ: “Nói chung thì các dân tộc phương Đông đều giàu tình cảm và đối với họ một (.....) còn giá trị hơn một trăm bài diễn văn tuyên truyền”",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyển sách"
+      },
+      {
+        "id": "B",
+        "text": "Tấm gương sống"
+      },
+      {
+        "id": "C",
+        "text": "Tác phẩm lý luận"
+      },
+      {
+        "id": "D",
+        "text": "Câu chuyện ngụ ngôn"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 45,
+    "sourceFile": "Screenshot 2026-12-04 135105.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Hồ Chí Minh, nội dung xây dựng con người cần quan tâm xây dựng con người toàn diện như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vừa “hồng” vừa “chuyên”"
+      },
+      {
+        "id": "B",
+        "text": "Vừa “chuyên” vừa “cần”"
+      },
+      {
+        "id": "C",
+        "text": "Vừa “cần” vừa “kiệm”"
+      },
+      {
+        "id": "D",
+        "text": "Vừa “kiệm” vừa “liêm”"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 46,
+    "sourceFile": "Screenshot 2026-12-04 135109.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng: “Vì ... loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về mặc, ăn, ở và các phương thức sử dụng”. Từ nào còn thiếu trong dấu ...?",
+    "options": [
+      {
+        "id": "A",
+        "text": "lẽ sinh tồn cũng như mục đích của cuộc sống"
+      },
+      {
+        "id": "B",
+        "text": "nhu cầu đời sống và tinh thần"
+      },
+      {
+        "id": "C",
+        "text": "mục đích phát triển và sinh tồn"
+      },
+      {
+        "id": "D",
+        "text": "cuộc sống"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 47,
+    "sourceFile": "Screenshot 2026-12-04 135114.png",
+    "chooseCount": 1,
+    "question": "Trong những nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ cộng hòa, khi nói về vấn đề thứ hai - nạn dốt, Hồ Chí Minh đã đề nghị mở một chiến dịch gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một chiến dịch tuyên truyền nền giáo dục mới"
+      },
+      {
+        "id": "B",
+        "text": "Một chiến dịch để chống nạn mù chữ"
+      },
+      {
+        "id": "C",
+        "text": "Một chiến dịch xây dựng đời sống mới"
+      },
+      {
+        "id": "D",
+        "text": "Một chiến dịch xây dựng nền văn hóa mới"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "A"
+    ],
+    "notes": "Comments split: 4x B vs 1x A"
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 48,
+    "sourceFile": "Screenshot 2026-12-04 135119.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc xây dựng đạo đức mới trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phải tu dưỡng đạo đức suốt đời"
+      },
+      {
+        "id": "B",
+        "text": "Phải tu dưỡng đạo đức thường xuyên"
+      },
+      {
+        "id": "C",
+        "text": "Phải tu dưỡng đạo đức hàng ngày"
+      },
+      {
+        "id": "D",
+        "text": "Phải tu dưỡng đạo đức liên tục"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 49,
+    "sourceFile": "Screenshot 2026-12-04 135123.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng, phong trào cộng sản công nhân quốc tế trở thành lực lượng quyết định vận mệnh của loài người không chỉ do chiến lược và sách lược thiên tài của cách mạng vô sản, mà còn do điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Những phẩm chất đạo đức cao quý làm cho chủ nghĩa cộng sản trở thành một sức mạnh vô địch"
+      },
+      {
+        "id": "B",
+        "text": "Vũ khí, đạn dược hiện đại làm cho chủ nghĩa cộng sản trở thành một sức mạnh vô địch"
+      },
+      {
+        "id": "C",
+        "text": "Khoa học, kỹ thuật tiên tiến làm cho chủ nghĩa cộng sản trở thành một sức mạnh vô địch"
+      },
+      {
+        "id": "D",
+        "text": "Mục tiêu nâng cao dân trí của văn hóa làm cho chủ nghĩa cộng sản trở thành sức mạnh to lớn"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 50,
+    "sourceFile": "Screenshot 2026-12-04 135128.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trung với nước là tuyệt đối trung thành với sự nghiệp dựng nước và giữ nước, trung thành với con đường đi lên của đất nước; là suốt đời phấn đấu cho ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đảng, cho cách mạng"
+      },
+      {
+        "id": "B",
+        "text": "Nhà nước, cho cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Dân tộc, cho cách mạng"
+      },
+      {
+        "id": "D",
+        "text": "Cách mạng, quần chúng"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 51,
+    "sourceFile": "Screenshot 2026-12-04 135132.png",
+    "chooseCount": 1,
+    "question": "Trong các quan điểm dưới đây, đâu là quan điểm của Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Văn hoá ngang hàng với các lĩnh vực khác, có mối quan hệ với các lĩnh vực khác"
+      },
+      {
+        "id": "B",
+        "text": "Văn hoá không như lĩnh vực khác, có mối quan hệ với các lĩnh vực khác"
+      },
+      {
+        "id": "C",
+        "text": "Văn hoá là mọi lĩnh vực có mối quan hệ ngang hàng"
+      },
+      {
+        "id": "D",
+        "text": "Văn hóa ngang hàng với các lĩnh vực khác, không có mối quan hệ với các lĩnh vực khác"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 52,
+    "sourceFile": "Screenshot 2026-12-04 135137.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, tính khoa học của nền văn hóa mới thể hiện ở tính hiện đại, tiến tiến, thuận với điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trào lưu tiến hoá của dân tộc"
+      },
+      {
+        "id": "B",
+        "text": "Trào lưu tiến hoá của thời đại"
+      },
+      {
+        "id": "C",
+        "text": "Trào lưu tiến hoá của khoa học kỹ thuật"
+      },
+      {
+        "id": "D",
+        "text": "Trào lưu tiến hoá của văn học nghệ thuật"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "notes": "Gốc đề ghi 'tiến tiến'"
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 53,
+    "sourceFile": "Screenshot 2026-12-04 135141.png",
+    "chooseCount": 1,
+    "question": "Khi nói về Hồ Chí Minh, báo Uruguay viết:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ông có một trái tim bao la như vũ trụ và tình yêu trẻ thơ vô bờ bến"
+      },
+      {
+        "id": "B",
+        "text": "Ông người có tình cảm bao la như vũ trụ và tình yêu trẻ thơ vô bờ bến"
+      },
+      {
+        "id": "C",
+        "text": "Ông có một trái tim như vũ trụ và tình yêu trẻ thơ vô bờ bến"
+      },
+      {
+        "id": "D",
+        "text": "Ông là người có tình cảm bao la và trái tim yêu thương trẻ thơ vô bờ bến"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 54,
+    "sourceFile": "Screenshot 2026-12-04 135144.png",
+    "chooseCount": 1,
+    "question": "Đâu là phương án chính xác nhất và đầy đủ nhất theo quan điểm Hồ Chí Minh về văn hóa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, chính trị, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có văn hoá"
+      },
+      {
+        "id": "B",
+        "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, chính trị, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có đạo đức"
+      },
+      {
+        "id": "C",
+        "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, chính trị, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có tinh thần cách mạng"
+      },
+      {
+        "id": "D",
+        "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có tinh thần quốc tế"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 55,
+    "sourceFile": "Screenshot 2026-12-04 135148.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, không phải mọi con người đều trở thành động lực, mà phải là những con người như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Được giác ngộ và tổ chức"
+      },
+      {
+        "id": "B",
+        "text": "Có đạo đức"
+      },
+      {
+        "id": "C",
+        "text": "Có năng lực"
+      },
+      {
+        "id": "D",
+        "text": "Có trình độ và hiểu biết"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 56,
+    "sourceFile": "Screenshot 2026-12-04 135152.png",
+    "chooseCount": 1,
+    "question": "Hãy điền từ còn thiếu trong câu dưới đây?\nTheo Hồ Chí Minh, “Muốn xây dựng chủ nghĩa xã hội, trước hết cần có...”",
+    "options": [
+      {
+        "id": "A",
+        "text": "con người xã hội chủ nghĩa”"
+      },
+      {
+        "id": "B",
+        "text": "khoa học kỹ thuật tiên tiến”"
+      },
+      {
+        "id": "C",
+        "text": "công, nông nghiệp hiện đại”"
+      },
+      {
+        "id": "D",
+        "text": "nền kinh tế phát triển”"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 57,
+    "sourceFile": "Screenshot 2026-12-04 135156.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đạo đức là nhân tố tạo nên điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sức mạnh, sức hấp dẫn của chủ nghĩa xã hội"
+      },
+      {
+        "id": "B",
+        "text": "Sức mạnh, sức hấp dẫn của chủ nghĩa Mác-Lênin"
+      },
+      {
+        "id": "C",
+        "text": "Sức mạnh, sức hấp dẫn của tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "D",
+        "text": "Sức mạnh, sức hấp dẫn của tinh thần dân tộc"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 58,
+    "sourceFile": "Screenshot 2026-12-04 135159.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án chính xác nhất: Trong Bài nói tại Đại hội sinh viên Việt Nam lần thứ hai (7-5-1958), Hồ Chí Minh đã xác định những phẩm chất cho thanh niên, sinh viên Việt Nam là:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yêu Tổ quốc, yêu nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Yêu Tổ quốc, yêu nhân dân, yêu chủ nghĩa xã hội"
+      },
+      {
+        "id": "C",
+        "text": "Yêu Tổ quốc, yêu nhân dân, yêu chủ nghĩa xã hội, yêu lao động"
+      },
+      {
+        "id": "D",
+        "text": "Yêu Tổ quốc, yêu nhân dân, yêu chủ nghĩa xã hội, yêu lao động, yêu khoa học và kỷ luật"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 59,
+    "sourceFile": "Screenshot 2026-12-04 135205.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, sau khi hoàn thành bình định Việt Nam về mặt quân sự và bắt tay vào khai thác thuộc địa, thực dân Pháp đã biến nước ta từ một nước phong kiến thành nước như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thuộc địa và phong kiến"
+      },
+      {
+        "id": "B",
+        "text": "Phong kiến nửa thuộc địa"
+      },
+      {
+        "id": "C",
+        "text": "Phong kiến tập quyền"
+      },
+      {
+        "id": "D",
+        "text": "Phong kiến phân quyền"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": "Comment của supporter bị cắt chữ ('Thuộc địa nửa phong kiến thì chọn...') nên không tính vào vote"
+  },
+  {
+    "examId": "su26_2",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - C1FE",
+    "sourceFolder": "hcm/su26/2",
+    "qNum": 60,
+    "sourceFile": "Screenshot 2026-12-04 135213.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh bắt đầu quan tâm đến khẩu hiệu “Tự do - Bình đẳng - Bác ái” của Đại Cách mạng Pháp từ khi nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Học sinh tiểu học"
+      },
+      {
+        "id": "B",
+        "text": "Học sinh trường Quốc học Huế"
+      },
+      {
+        "id": "C",
+        "text": "Thầy giáo dạy học ở trường Dục Thanh"
+      },
+      {
+        "id": "D",
+        "text": "Khi đặt chân đến nước Pháp"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "C",
+      "A"
+    ],
+    "notes": "Comments split: 4x A vs 1x C (adrenaline cites trường Dục Thanh)"
+  }
+]

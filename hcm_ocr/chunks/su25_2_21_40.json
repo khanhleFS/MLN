@@ -1,0 +1,419 @@
+[
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 21,
+    "sourceFile": "Screenshot 2026-12-04 150412.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án trả lời đúng nhất theo tư tưởng Hồ Chí Minh về bản chất của nhà nước Việt Nam?",
+    "options": [
+      { "id": "A", "text": "Mang bản chất giai cấp công nhân" },
+      { "id": "B", "text": "Có tính dân tộc, tính nhân dân sâu sắc" },
+      { "id": "C", "text": "Có sự thống nhất bản chất giai cấp công nhân với tính nhân dân và tính dân tộc" },
+      { "id": "D", "text": "Mang tính dân tộc" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 22,
+    "sourceFile": "Screenshot 2026-12-04 150416.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Chủ tịch Hồ Chí Minh, nhà nước của dân là gì:",
+    "options": [
+      { "id": "A", "text": "Quyền lực nhà nước thuộc về giai cấp nông dân" },
+      { "id": "B", "text": "Quyền lực nhà nước thuộc về nhân dân lao động" },
+      { "id": "C", "text": "Tất cả quyền lực của Nhà nước và trong xã hội đều thuộc về nhân dân" },
+      { "id": "D", "text": "Quyền lực nhà nước thuộc về giai cấp công nhân" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 23,
+    "sourceFile": "Screenshot 2026-12-04 150420.png",
+    "chooseCount": 1,
+    "question": "Tóm tắt nội dung chữ \"Cần\" theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Cần tức là lao động cần cù, siêng năng; lao động có kế hoạch, sáng tạo, có năng suất cao" },
+      { "id": "B", "text": "Cần tức là siêng năng, chịu khó, cố gắng hoàn thành công việc" },
+      { "id": "C", "text": "Cần tức là làm việc cần mẫn, giành nhiều thời gian cho công việc" },
+      { "id": "D", "text": "Cần tức là siêng năng, cố gắng, tích cực trong công tác" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 24,
+    "sourceFile": "Screenshot 2026-12-04 150424.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, kỷ cương, phép nước thời nào cũng luôn được đề cao và phải được áp dụng cho tất cả mọi người. Từ đó Người đưa ra yêu cầu:",
+    "options": [
+      { "id": "A", "text": "Pháp luật phải thẳng tay trừng trị những kẻ bất liêm, bất kỳ kẻ ấy ở địa vị nào, làm nghề nghiệp gì" },
+      { "id": "B", "text": "Phải cảm hoá những người có lỗi lầm, kéo họ đi với cách mạng, giáo dục những người mắc khuyết điểm để họ tránh phạm pháp" },
+      { "id": "C", "text": "Tất cả các phương án" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 25,
+    "sourceFile": "Screenshot 2026-12-04 150427.png",
+    "chooseCount": 1,
+    "question": "Nội dung nào không đúng với bản chất giai cấp công nhân của nhà nước theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Nhà nước do Đảng Cộng sản lãnh đạo" },
+      { "id": "B", "text": "Tính định hướng xã hội chủ nghĩa của sự phát triển đất nước" },
+      { "id": "C", "text": "Nguyên tắc tổ chức và hoạt động cơ bản của nó là nguyên tắc tập trung dân chủ" },
+      { "id": "D", "text": "Nhà nước dưới sự lãnh đạo của Quốc hội" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 26,
+    "sourceFile": "Screenshot 2026-12-04 150431.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng Lao động Việt Nam là Đảng của ai?",
+    "options": [
+      { "id": "A", "text": "Đảng của giai cấp công nhân, nhân dân lao động và của toàn thể dân tộc Việt Nam" },
+      { "id": "B", "text": "Đảng của giai cấp công nhân Việt Nam" },
+      { "id": "C", "text": "Đảng của giai cấp công nhân và nông dân Việt Nam" },
+      { "id": "D", "text": "Đảng của giai cấp công nhân Đông Dương" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 27,
+    "sourceFile": "Screenshot 2026-12-04 150436.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh , Đảng cộng sản Việt Nam ra đời trên cơ sở của những yếu tố nào?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào cách mạng thế giới" },
+      { "id": "B", "text": "Chủ nghĩa Mác - Lênin, phong trào yêu nước Việt Nam" },
+      { "id": "C", "text": "Phong trào công nhân, phong trào yêu nước Việt Nam, phong trào cách mạng thế giới" },
+      { "id": "D", "text": "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào yêu nước Việt Nam" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 28,
+    "sourceFile": "Screenshot 2026-12-04 150440.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh lưu ý:",
+    "options": [
+      { "id": "A", "text": "Đảng cầm quyền, Đảng lãnh đạo để cho dân làm chủ" },
+      { "id": "B", "text": "Đảng cầm quyền, Đảng lãnh đạo để cho dân quản lý" },
+      { "id": "C", "text": "Đảng cầm quyền, Đảng lãnh đạo để cho dân giám sát" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 29,
+    "sourceFile": "Screenshot 2026-12-04 150444.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng xây dựng nhà nước trong sạch vững mạnh cần phải làm gì?",
+    "options": [
+      { "id": "A", "text": "Tăng cường tính nghiêm minh của pháp luật đi đôi với giáo dục đạo đức cách mạng" },
+      { "id": "B", "text": "Tăng cường tính nghiêm minh của pháp luật đi đôi với giáo dục đạo đức cán bộ" },
+      { "id": "C", "text": "Tăng cường tính nghiêm minh của pháp luật đi đôi với giáo dục đạo đức quần chúng" },
+      { "id": "D", "text": "Tăng cường tính nghiêm minh của pháp luật đi đôi với giáo dục đạo đức công - nông" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 30,
+    "sourceFile": "Screenshot 2026-12-04 150447.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án trả lời không đúng với tư tưởng Hồ Chí Minh về nhà nước vì dân?",
+    "options": [
+      { "id": "A", "text": "Phục vụ nhân dân" },
+      { "id": "B", "text": "Chăm lo mọi mặt đời sống nhân dân" },
+      { "id": "C", "text": "Do dân làm chủ, tổ chức nên" },
+      { "id": "D", "text": "Đem lại lợi ích cho dân" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 31,
+    "sourceFile": "Screenshot 2026-12-04 150450.png",
+    "chooseCount": 1,
+    "question": "Khi nói về điều kiện hình thành tư tưởng Hồ Chí Minh, điều kiện nào bị viết sai?",
+    "options": [
+      { "id": "A", "text": "Nhu cầu khách quan và bức thiết do cách mạng Việt Nam đặt ra là muốn cứu nước, phải tìm một con đường cách mạng mới" },
+      { "id": "B", "text": "Quê hương Hồ Chí Minh là mảnh đất giàu truyền thống yêu nước, chống giặc ngoại xâm" },
+      { "id": "C", "text": "Hồ Chí Minh sinh ra trong một gia đình nhà Nho yêu nước, gần gũi nhân dân, cụ thân sinh có tư tưởng thương dân, chủ trương lấy dân làm hậu thuẫn cho mọi cải cách chính trị" },
+      { "id": "D", "text": "Ngay từ khi còn nhỏ ở trong trường, Hồ Chí Minh đã nhận thức được đặc điểm thời đại" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 32,
+    "sourceFile": "Screenshot 2026-12-04 150454.png",
+    "chooseCount": 1,
+    "question": "Một trong những giá trị của văn hoá phương Tây được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là gì?",
+    "options": [
+      { "id": "A", "text": "Tư tưởng văn hoá dân chủ và cách mạng của cách mạng Pháp và cách mạng Mỹ" },
+      { "id": "B", "text": "Những mặt tích cực của Nho Giáo" },
+      { "id": "C", "text": "Triết học cổ điển Đức" },
+      { "id": "D", "text": "Kinh tế chính trị cổ điển Anh" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 33,
+    "sourceFile": "Screenshot 2026-12-04 150457.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của học thuyết Khổng Tử là gì?",
+    "options": [
+      { "id": "A", "text": "Tinh thần hiếu học" },
+      { "id": "B", "text": "Quản lý xã hội bằng đạo đức" },
+      { "id": "C", "text": "Sự tu dưỡng đạo đức cá nhân" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 34,
+    "sourceFile": "Screenshot 2026-12-04 150503.png",
+    "chooseCount": 1,
+    "question": "Nguồn gốc nào sau đây quyết định nhất tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa Tam dân của Tôn Trung Sơn" },
+      { "id": "B", "text": "Học thuyết Nho giáo của Khổng Tử" },
+      { "id": "C", "text": "Chủ nghĩa Mác Lênin" },
+      { "id": "D", "text": "Tư tưởng của Giêsu" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 35,
+    "sourceFile": "Screenshot 2026-12-04 150507.png",
+    "chooseCount": 1,
+    "question": "\"Luận cương của V.I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đày đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta\" Nguyễn Ái Quốc nói câu ấy khi đang ở đâu?",
+    "options": [
+      { "id": "A", "text": "Anh" },
+      { "id": "B", "text": "Trung Quốc" },
+      { "id": "C", "text": "Pháp" },
+      { "id": "D", "text": "Liên Xô" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 36,
+    "sourceFile": "Screenshot 2026-12-04 150511.png",
+    "chooseCount": 1,
+    "question": "Chủ nghĩa nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa dân tộc của Grady" },
+      { "id": "B", "text": "Chủ nghĩa dân chủ của Kenedy" },
+      { "id": "C", "text": "Chủ nghĩa tam dân chủ Tôn Trung Sơn" },
+      { "id": "D", "text": "Chủ nghĩa dân tộc hẹp hòi" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 37,
+    "sourceFile": "Screenshot 2026-12-04 150515.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án trả lời đúng với một trong những giai đoạn hình thành và phát triển tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Từ năm 1890 - 1911: Thời kỳ nghiên cứu, khảo sát thực tế, đến với chủ nghĩa Mác - Lênin" },
+      { "id": "B", "text": "Từ năm 1921 - 1930: Thời kỳ hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam" },
+      { "id": "C", "text": "Từ năm 1911 - 1920: Thời kỳ hình thành tư tưởng yêu nước, chí hướng cứu nước" },
+      { "id": "D", "text": "Từ năm 1890 - 1911: Thời kỳ vượt qua thử thách, kiên trì giữ vững lập trường cách mạng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 38,
+    "sourceFile": "Screenshot 2026-12-04 150519.png",
+    "chooseCount": 1,
+    "question": "Đối tượng chủ yếu của tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Cách mạng xã hội chủ nghĩa" },
+      { "id": "B", "text": "Cách mạng Việt Nam" },
+      { "id": "C", "text": "Cách mạng Đông Dương" },
+      { "id": "D", "text": "Cách mạng dân tộc dân chủ nhân dân" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["B", "B", "A", "B"],
+    "notes": "Comments split: 3x B vs 1x A"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 39,
+    "sourceFile": "Screenshot 2026-12-04 150523.png",
+    "chooseCount": 1,
+    "question": "Việt Nam Độc lập Đồng minh được thành lập vào thời gian nào?",
+    "options": [
+      { "id": "A", "text": "19/5/1941" },
+      { "id": "B", "text": "19/5/1930" },
+      { "id": "C", "text": "26/3/1941" },
+      { "id": "D", "text": "3/9/1945" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 40,
+    "sourceFile": "Screenshot 2026-12-04 150527.png",
+    "chooseCount": 1,
+    "question": "Một trong những truyền thống tốt đẹp của tư tưởng và văn hoá Việt Nam được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là:",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa yêu nước Việt Nam" },
+      { "id": "B", "text": "Chủ nghĩa tu thân" },
+      { "id": "C", "text": "Lòng nhân ái của người Việt" },
+      { "id": "D", "text": "Tư tưởng vị tha của dân tộc Việt Nam" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  }
+]

@@ -4,6 +4,7 @@ import mdtQuestions from './mdt_questions.json';
 import { PRM393_SUBJECT } from './prm393.js';
 import mss301Questions from './mss301_questions.json';
 import ite302cQuestions from './ite302c_questions.json';
+import hcm202Questions from './hcm202_questions.json';
 
 export const SUBJECTS = {
   mln111: {
@@ -341,6 +342,65 @@ export const SUBJECTS = {
       D: 'Cần Ôn Luyện Lại'
     }
   },
+  hcm202: {
+    id: 'hcm202',
+    code: 'HCM202',
+    name: 'Tư tưởng Hồ Chí Minh',
+    shortName: 'Tư tưởng HCM',
+    description: 'Ngân hàng 387 câu hỏi trắc nghiệm ôn tập từ 11 bộ đề FE/RE môn Tư tưởng Hồ Chí Minh (2025–2026)',
+    questionCount: 387,
+    textbook: 'Giáo trình Tư tưởng Hồ Chí Minh (2021), NXB Chính trị quốc gia Sự thật',
+    sourceLabel: 'Ôn Tập FE & RE (2025–2026)',
+    explanationTitle: 'Giải Thích & Đáp Án HCM202',
+    protocol: '// PROTOCOL_HCM202 // HO_CHI_MINH_IDEOLOGY',
+    badgeTitle: 'Bộ Huy Hiệu Tư Tưởng HCM',
+    examTitle: 'THI THỬ TƯ TƯỞNG HỒ CHÍ MINH (HCM202)',
+    examSubtitle: 'PHÒNG THI THỬ TRẮC NGHIỆM HCM202',
+    searchPlaceholder: 'Tìm kiếm câu hỏi Độc lập dân tộc, CNXH, Đại đoàn kết, Đạo đức, Văn hóa...',
+    questions: hcm202Questions,
+    chapters: [
+      { id: 'all', title: 'Tất cả 387 câu', short: 'Tất cả' },
+      { id: 1, title: 'Chương 1: Khái niệm, đối tượng, PP nghiên cứu & Ý nghĩa học tập', short: 'Chương 1' },
+      { id: 2, title: 'Chương 2: Cơ sở, quá trình hình thành và phát triển TTHCM', short: 'Chương 2' },
+      { id: 3, title: 'Chương 3: TTHCM về Độc lập dân tộc và Chủ nghĩa xã hội', short: 'Chương 3' },
+      { id: 4, title: 'Chương 4: TTHCM về Đảng Cộng sản Việt Nam và Nhà nước', short: 'Chương 4' },
+      { id: 5, title: 'Chương 5: TTHCM về Đại đoàn kết toàn dân tộc và Đoàn kết quốc tế', short: 'Chương 5' },
+      { id: 6, title: 'Chương 6: TTHCM về Văn hóa, Đạo đức, Con người', short: 'Chương 6' },
+    ],
+    topics: [
+      { id: 'all', chapter: 'all', title: 'Tất cả đề mục' },
+      { id: '1.1', chapter: 1, title: '1.1. Khái niệm Tư tưởng Hồ Chí Minh & Các kỳ Đại hội Đảng (9 câu)' },
+      { id: '1.2', chapter: 1, title: '1.2. Đối tượng, Phương pháp nghiên cứu & Ý nghĩa học tập (8 câu)' },
+      { id: '2.1', chapter: 2, title: '2.1. Cơ sở thực tiễn & Cơ sở lý luận hình thành TTHCM (21 câu)' },
+      { id: '2.2', chapter: 2, title: '2.2. Quá trình hình thành, phát triển (1890–1969) & Giá trị TTHCM (56 câu)' },
+      { id: '3.1', chapter: 3, title: '3.1. Vấn đề độc lập dân tộc & Cách mạng giải phóng dân tộc (42 câu)' },
+      { id: '3.2', chapter: 3, title: '3.2. Chủ nghĩa xã hội, Thời kỳ quá độ & Mối quan hệ ĐLDT - CNXH (29 câu)' },
+      { id: '4.1', chapter: 4, title: '4.1. Đảng Cộng sản Việt Nam: Ra đời, Bản chất & Xây dựng Đảng (36 câu)' },
+      { id: '4.2', chapter: 4, title: '4.2. Nhà nước của dân, do dân, vì dân, Pháp quyền & Kiểm soát quyền lực (39 câu)' },
+      { id: '5.1', chapter: 5, title: '5.1. Đại đoàn kết toàn dân tộc & Mặt trận dân tộc thống nhất (49 câu)' },
+      { id: '5.2', chapter: 5, title: '5.2. Đoàn kết quốc tế & Kết hợp sức mạnh dân tộc với thời đại (14 câu)' },
+      { id: '6.1', chapter: 6, title: '6.1. Tư tưởng Hồ Chí Minh về Văn hóa (27 câu)' },
+      { id: '6.2', chapter: 6, title: '6.2. Tư tưởng Hồ Chí Minh về Đạo đức cách mạng (35 câu)' },
+      { id: '6.3', chapter: 6, title: '6.3. Tư tưởng Hồ Chí Minh về Con người & Chiến lược "trồng người" (22 câu)' },
+    ],
+    levelTitles: [
+      'Tập sự Lý luận',
+      'Người tìm Đường cứu nước',
+      'Chiến sĩ Độc lập',
+      'Học giả Thời kỳ Quá độ',
+      'Cán bộ Cần Kiệm Liêm Chính',
+      'Sứ giả Đại Đoàn Kết',
+      'Nhà Văn hóa & Đạo đức',
+      'Bậc Thầy Tư Tưởng HCM'
+    ],
+    rankTitles: {
+      S: 'Bậc Thầy Tư Tưởng Hồ Chí Minh',
+      A: 'Học Giả Lý Luận Xuất Sắc',
+      B: 'Chiến Sĩ Tư Tưởng Tiềm Năng',
+      C: 'Đạt Chuẩn Cần Cố Gắng',
+      D: 'Cần Ôn Luyện Lại'
+    }
+  },
 };
 
-export const DEFAULT_SUBJECT_ID = 'ite302c';
+export const DEFAULT_SUBJECT_ID = 'hcm202';

@@ -1,0 +1,3384 @@
+{
+  "generatedAt": "2026-12-04T16:49:32.986Z",
+  "totalPngExams": 10,
+  "totalPngImages": 600,
+  "totalPngChunks": 30,
+  "excludedDuplicates": [
+    "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140817.png",
+    "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134139.png"
+  ],
+  "exams": [
+    {
+      "wave": 1,
+      "examId": "sp25_1",
+      "year": 2025,
+      "semester": "SP25",
+      "examName": "HCM202 - SP25 - FE",
+      "sourceFolder": "hcm/sp25/1",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "sp25_1_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\sp25_1_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 150856.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 150856.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 150907.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 150907.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 151026.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151026.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 151034.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151034.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 151038.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151038.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 151042.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151042.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 151046.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151046.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 151050.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151050.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 151053.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151053.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 151058.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151058.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 151101.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151101.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 151115.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151115.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 151120.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151120.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 151125.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151125.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 151129.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151129.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 151134.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151134.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 151138.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151138.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 151142.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151142.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 151146.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151146.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 151150.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151150.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "sp25_1_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\sp25_1_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 151154.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151154.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 151158.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151158.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 151202.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151202.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 151206.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151206.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 151210.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151210.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 151213.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151213.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 151217.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151217.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 151221.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151221.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 151226.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151226.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 151230.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151230.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 151234.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151234.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 151239.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151239.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 151243.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151243.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 151246.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151246.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 151251.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151251.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 151256.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151256.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 151301.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151301.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 151304.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151304.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 151309.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151309.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 151313.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151313.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "sp25_1_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\sp25_1_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 151316.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151316.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 151321.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151321.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 151325.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151325.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 151333.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151333.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 151338.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151338.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 151342.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151342.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 151346.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151346.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 151352.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151352.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 151356.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151356.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 151400.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151400.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 151405.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151405.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 151409.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151409.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 151413.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151413.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 151417.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151417.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 151422.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151422.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 151426.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151426.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 151432.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151432.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 151435.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151435.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 151440.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151440.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 151446.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp25\\1\\Screenshot 2026-12-04 151446.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 1,
+      "examId": "su25_1",
+      "year": 2025,
+      "semester": "SU25",
+      "examName": "HCM202 - SU25 - B5 - FE",
+      "sourceFolder": "hcm/su25/1",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "su25_1_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su25_1_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 145403.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145403.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 145407.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145407.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 145410.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145410.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 145414.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145414.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 145418.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145418.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 145423.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145423.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 145426.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145426.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 145431.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145431.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 145435.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145435.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 145441.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145441.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 145446.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145446.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 145451.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145451.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 145454.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145454.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 145459.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145459.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 145503.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145503.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 145513.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145513.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 145517.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145517.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 145520.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145520.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 145525.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145525.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 145530.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145530.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su25_1_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su25_1_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 145535.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145535.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 145538.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145538.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 145542.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145542.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 145548.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145548.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 145552.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145552.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 145555.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145555.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 145559.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145559.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 145605.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145605.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 145611.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145611.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 145616.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145616.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 145620.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145620.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 145624.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145624.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 145628.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145628.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 145633.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145633.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 145637.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145637.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 145643.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145643.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 145648.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145648.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 145653.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145653.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 145658.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145658.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 145702.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145702.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su25_1_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su25_1_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 145707.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145707.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 145711.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145711.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 145719.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145719.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 145723.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145723.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 145726.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145726.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 145730.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145730.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 145734.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145734.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 145738.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145738.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 145743.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145743.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 145749.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145749.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 145753.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145753.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 145757.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145757.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 145801.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145801.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 145805.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145805.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 145809.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145809.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 145813.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145813.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 145817.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145817.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 145821.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145821.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 145824.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145824.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 145829.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\1\\Screenshot 2026-12-04 145829.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "examId": "su25_2",
+      "year": 2025,
+      "semester": "SU25",
+      "examName": "HCM202 - SU25 - FE",
+      "sourceFolder": "hcm/su25/2",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "su25_2_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su25_2_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 150246.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150246.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 150253.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150253.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 150256.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150256.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 150300.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150300.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 150304.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150304.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 150308.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150308.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 150312.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150312.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 150317.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150317.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 150321.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150321.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 150324.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150324.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 150329.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150329.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 150334.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150334.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 150338.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150338.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 150342.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150342.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 150347.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150347.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 150351.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150351.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 150355.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150355.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 150359.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150359.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 150403.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150403.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 150408.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150408.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su25_2_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su25_2_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 150412.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150412.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 150416.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150416.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 150420.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150420.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 150424.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150424.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 150427.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150427.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 150431.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150431.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 150436.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150436.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 150440.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150440.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 150444.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150444.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 150447.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150447.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 150450.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150450.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 150454.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150454.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 150457.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150457.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 150503.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150503.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 150507.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150507.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 150511.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150511.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 150515.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150515.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 150519.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150519.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 150523.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150523.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 150527.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150527.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su25_2_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su25_2_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 150531.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150531.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 150535.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150535.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 150540.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150540.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 150544.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150544.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 150548.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150548.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 150552.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150552.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 150556.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150556.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 150600.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150600.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 150603.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150603.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 150607.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150607.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 150615.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150615.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 150619.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150619.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 150623.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150623.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 150627.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150627.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 150632.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150632.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 150636.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150636.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 150640.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150640.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 150645.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150645.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 150650.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150650.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 150655.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su25\\2\\Screenshot 2026-12-04 150655.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "examId": "fa25_1",
+      "year": 2025,
+      "semester": "FA25",
+      "examName": "HCM202 - FA25 - FE",
+      "sourceFolder": "hcm/fa25/1",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "fa25_1_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa25_1_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 140315.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140315.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 140318.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140318.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 140323.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140323.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 140328.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140328.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 140332.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140332.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 140336.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140336.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 140341.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140341.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 140346.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140346.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 140353.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140353.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 140356.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140356.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 140401.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140401.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 140405.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140405.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 140410.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140410.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 140416.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140416.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 140422.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140422.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 140425.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140425.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 140430.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140430.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 140434.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140434.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 140440.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140440.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 140446.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140446.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "fa25_1_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa25_1_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 140450.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140450.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 140457.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140457.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 140502.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140502.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 140510.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140510.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 140515.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140515.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 140628.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140628.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 140634.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140634.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 140637.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140637.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 140641.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140641.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 140644.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140644.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 140648.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140648.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 140651.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140651.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 140654.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140654.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 140659.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140659.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 140702.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140702.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 140706.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140706.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 140709.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140709.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 140712.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140712.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 140721.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140721.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 140725.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140725.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "fa25_1_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa25_1_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 140729.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140729.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 140733.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140733.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 140737.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140737.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 140745.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140745.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 140748.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140748.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 140752.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140752.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 140756.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140756.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 140800.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140800.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 140804.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140804.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 140828.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140828.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 140833.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140833.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 140839.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140839.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 140843.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140843.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 140848.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140848.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 140851.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140851.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 140856.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140856.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 140859.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140859.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 140903.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140903.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 140906.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140906.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 140910.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa25\\1\\Screenshot 2026-12-04 140910.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "examId": "sp26_1",
+      "year": 2026,
+      "semester": "SP26",
+      "examName": "HCM202 SP26 B5 FE",
+      "sourceFolder": "hcm/sp26/1",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "sp26_1_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\sp26_1_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 135708.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135708.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 135713.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135713.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 135716.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135716.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 135731.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135731.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 135734.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135734.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 135738.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135738.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 135743.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135743.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 135747.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135747.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 135751.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135751.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 135755.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135755.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 135759.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135759.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 135802.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135802.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 135812.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135812.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 135816.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135816.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 135820.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135820.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 135823.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135823.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 135827.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135827.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 135830.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135830.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 135833.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135833.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 135837.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135837.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "sp26_1_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\sp26_1_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 135926.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135926.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 135930.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135930.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 135934.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135934.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 135937.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135937.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 135941.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135941.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 135946.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135946.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 135950.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135950.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 135955.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 135955.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 140000.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140000.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 140003.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140003.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 140006.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140006.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 140011.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140011.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 140016.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140016.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 140019.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140019.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 140022.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140022.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 140026.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140026.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 140030.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140030.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 140034.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140034.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 140038.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140038.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 140042.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140042.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "sp26_1_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\sp26_1_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 140045.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140045.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 140049.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140049.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 140054.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140054.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 140058.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140058.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 140102.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140102.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 140106.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140106.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 140109.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140109.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 140113.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140113.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 140117.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140117.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 140120.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140120.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 140125.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140125.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 140129.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140129.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 140133.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140133.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 140136.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140136.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 140141.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140141.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 140145.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140145.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 140151.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140151.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 140155.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140155.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 140159.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140159.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 140207.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\sp26\\1\\Screenshot 2026-12-04 140207.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "examId": "su26_1",
+      "year": 2026,
+      "semester": "SU26",
+      "examName": "HCM202 - SU26 - FE - RE",
+      "sourceFolder": "hcm/su26/1",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "su26_1_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_1_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 134002.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134002.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 134006.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134006.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 134010.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134010.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 134014.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134014.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 134018.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134018.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 134021.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134021.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 134025.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134025.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 134029.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134029.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 134033.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134033.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 134037.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134037.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 134041.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134041.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 134045.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134045.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 134049.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134049.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 134054.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134054.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 134059.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134059.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 134103.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134103.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 134106.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134106.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 134109.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134109.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 134113.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134113.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 134116.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134116.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su26_1_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_1_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 134119.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134119.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 134123.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134123.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 134127.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134127.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 134133.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134133.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 134143.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134143.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 134146.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134146.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 134151.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134151.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 134209.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134209.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 134213.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134213.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 134217.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134217.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 134222.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134222.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 134241.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134241.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 134245.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134245.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 134248.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134248.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 134252.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134252.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 134256.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134256.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 134259.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134259.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 134303.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134303.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 134306.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134306.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 134310.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134310.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su26_1_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_1_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 134314.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134314.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 134317.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134317.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 134321.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134321.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 134324.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134324.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 134327.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134327.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 134330.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134330.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 134334.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134334.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 134337.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134337.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 134339.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134339.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 134342.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134342.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 134345.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134345.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 134348.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134348.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 134351.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134351.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 134354.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134354.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 134357.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134357.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 134400.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134400.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 134403.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134403.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 134407.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134407.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 134410.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134410.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 134414.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\1\\Screenshot 2026-12-04 134414.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 4,
+      "examId": "su26_2",
+      "year": 2026,
+      "semester": "SU26",
+      "examName": "HCM202 - SU26 - C1FE",
+      "sourceFolder": "hcm/su26/2",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "su26_2_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_2_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 134646.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134646.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 134700.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134700.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 134704.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134704.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 134708.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134708.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 134713.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134713.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 134720.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134720.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 134731.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134731.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 134735.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134735.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 134746.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134746.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 134751.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134751.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 134755.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134755.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 134800.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134800.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 134805.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134805.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 134811.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134811.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 134816.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134816.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 134825.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134825.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 134831.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134831.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 134836.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134836.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 134841.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134841.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 134846.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134846.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su26_2_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_2_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 134853.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134853.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 134900.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134900.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 134907.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134907.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 134913.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134913.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 134918.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134918.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 134935.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134935.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 134939.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134939.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 134945.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134945.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 134950.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134950.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 134955.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 134955.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 135003.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135003.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 135008.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135008.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 135015.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135015.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 135019.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135019.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 135024.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135024.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 135028.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135028.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 135032.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135032.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 135036.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135036.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 135040.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135040.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 135044.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135044.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su26_2_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_2_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 135048.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135048.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 135053.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135053.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 135057.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135057.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 135101.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135101.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 135105.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135105.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 135109.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135109.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 135114.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135114.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 135119.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135119.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 135123.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135123.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 135128.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135128.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 135132.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135132.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 135137.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135137.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 135141.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135141.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 135144.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135144.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 135148.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135148.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 135152.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135152.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 135156.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135156.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 135159.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135159.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 135205.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135205.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 135213.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\2\\Screenshot 2026-12-04 135213.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 4,
+      "examId": "su26_b5",
+      "year": 2026,
+      "semester": "SU26",
+      "examName": "HCM202 - SU26 - B5 - FE",
+      "sourceFolder": "hcm/fa26/3",
+      "layout": "forum_comments",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "su26_b5_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_b5_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 133217.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133217.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 133228.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133228.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 133232.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133232.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 133331.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133331.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 133336.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133336.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 133341.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133341.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 133345.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133345.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 133348.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133348.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 133353.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133353.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 133358.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133358.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 133403.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133403.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 133408.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133408.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 133412.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133412.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 133417.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133417.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 133422.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133422.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 133428.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133428.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 133432.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133432.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 133438.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133438.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 133442.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133442.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 133445.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133445.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su26_b5_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_b5_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 133501.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133501.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 133505.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133505.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 133509.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133509.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 133513.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133513.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 133517.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133517.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 133522.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133522.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 133526.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133526.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 133532.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133532.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 133536.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133536.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 133542.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133542.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 133546.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133546.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 133550.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133550.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 133554.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133554.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 133557.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133557.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 133600.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133600.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 133603.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133603.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 133607.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133607.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 133610.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133610.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 133616.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133616.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 133619.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133619.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "su26_b5_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_b5_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 133622.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133622.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 133626.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133626.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 133630.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133630.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 133634.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133634.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 133638.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133638.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 133642.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133642.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 133646.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133646.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 133650.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133650.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 133656.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133656.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 133700.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133700.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 133703.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133703.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 133707.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133707.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 133711.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133711.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 133715.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133715.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 133719.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133719.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 133727.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133727.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 133731.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133731.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 133734.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133734.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 133738.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133738.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 133746.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\3\\Screenshot 2026-12-04 133746.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 5,
+      "examId": "fa26_1",
+      "year": 2026,
+      "semester": "FA26",
+      "examName": "HCM202_FA26_RE_412047",
+      "sourceFolder": "hcm/fa26/1",
+      "layout": "forum_comments_partial",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "fa26_1_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa26_1_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 130406.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130406.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 130413.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130413.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 130417.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130417.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 130420.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130420.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 130425.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130425.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 130432.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130432.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 130437.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130437.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 130441.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130441.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 130444.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130444.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 130449.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130449.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 130457.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130457.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 130503.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130503.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 130507.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130507.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 130512.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130512.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 130516.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130516.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 130520.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130520.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 130524.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130524.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 130528.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130528.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 130532.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130532.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 130537.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130537.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "fa26_1_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa26_1_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 130541.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130541.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 130544.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130544.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 130548.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130548.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 130552.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130552.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 130558.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130558.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 130602.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130602.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 130605.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130605.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 130609.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130609.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 130612.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130612.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 130622.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130622.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 130628.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130628.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 130632.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130632.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 130634.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130634.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 130647.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130647.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 130651.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130651.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 130656.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130656.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 130659.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130659.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 130703.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130703.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 130707.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130707.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 130711.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130711.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "fa26_1_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa26_1_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 130715.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130715.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 130719.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130719.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 130723.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130723.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 130726.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130726.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 130731.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130731.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 130736.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130736.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 130739.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130739.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 130744.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130744.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 130747.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130747.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 130751.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130751.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 130754.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130754.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 130757.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130757.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 130804.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130804.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 130807.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130807.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 130810.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130810.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 130813.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130813.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 130818.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130818.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 130821.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130821.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 130825.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130825.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 130828.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\1\\Screenshot 2026-12-04 130828.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 5,
+      "examId": "fa26_2",
+      "year": 2026,
+      "semester": "FA26",
+      "examName": "HCM202_FA26_C2_FE_146761",
+      "sourceFolder": "hcm/fa26/2",
+      "layout": "official_label",
+      "count": 60,
+      "chunks": [
+        {
+          "chunkId": "fa26_2_01_20",
+          "qStart": 1,
+          "qEnd": 20,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa26_2_01_20.json",
+          "items": [
+            {
+              "qNum": 1,
+              "sourceFile": "Screenshot 2026-12-04 131109.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131109.png"
+            },
+            {
+              "qNum": 2,
+              "sourceFile": "Screenshot 2026-12-04 131120.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131120.png"
+            },
+            {
+              "qNum": 3,
+              "sourceFile": "Screenshot 2026-12-04 131124.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131124.png"
+            },
+            {
+              "qNum": 4,
+              "sourceFile": "Screenshot 2026-12-04 131128.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131128.png"
+            },
+            {
+              "qNum": 5,
+              "sourceFile": "Screenshot 2026-12-04 131132.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131132.png"
+            },
+            {
+              "qNum": 6,
+              "sourceFile": "Screenshot 2026-12-04 131135.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131135.png"
+            },
+            {
+              "qNum": 7,
+              "sourceFile": "Screenshot 2026-12-04 131138.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131138.png"
+            },
+            {
+              "qNum": 8,
+              "sourceFile": "Screenshot 2026-12-04 131140.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131140.png"
+            },
+            {
+              "qNum": 9,
+              "sourceFile": "Screenshot 2026-12-04 131143.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131143.png"
+            },
+            {
+              "qNum": 10,
+              "sourceFile": "Screenshot 2026-12-04 131146.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131146.png"
+            },
+            {
+              "qNum": 11,
+              "sourceFile": "Screenshot 2026-12-04 131150.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131150.png"
+            },
+            {
+              "qNum": 12,
+              "sourceFile": "Screenshot 2026-12-04 131156.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131156.png"
+            },
+            {
+              "qNum": 13,
+              "sourceFile": "Screenshot 2026-12-04 131200.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131200.png"
+            },
+            {
+              "qNum": 14,
+              "sourceFile": "Screenshot 2026-12-04 131203.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131203.png"
+            },
+            {
+              "qNum": 15,
+              "sourceFile": "Screenshot 2026-12-04 131208.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131208.png"
+            },
+            {
+              "qNum": 16,
+              "sourceFile": "Screenshot 2026-12-04 131212.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131212.png"
+            },
+            {
+              "qNum": 17,
+              "sourceFile": "Screenshot 2026-12-04 131216.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131216.png"
+            },
+            {
+              "qNum": 18,
+              "sourceFile": "Screenshot 2026-12-04 131219.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131219.png"
+            },
+            {
+              "qNum": 19,
+              "sourceFile": "Screenshot 2026-12-04 131222.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131222.png"
+            },
+            {
+              "qNum": 20,
+              "sourceFile": "Screenshot 2026-12-04 131225.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131225.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "fa26_2_21_40",
+          "qStart": 21,
+          "qEnd": 40,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa26_2_21_40.json",
+          "items": [
+            {
+              "qNum": 21,
+              "sourceFile": "Screenshot 2026-12-04 131228.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131228.png"
+            },
+            {
+              "qNum": 22,
+              "sourceFile": "Screenshot 2026-12-04 131231.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131231.png"
+            },
+            {
+              "qNum": 23,
+              "sourceFile": "Screenshot 2026-12-04 131235.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131235.png"
+            },
+            {
+              "qNum": 24,
+              "sourceFile": "Screenshot 2026-12-04 131240.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131240.png"
+            },
+            {
+              "qNum": 25,
+              "sourceFile": "Screenshot 2026-12-04 131243.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131243.png"
+            },
+            {
+              "qNum": 26,
+              "sourceFile": "Screenshot 2026-12-04 131249.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131249.png"
+            },
+            {
+              "qNum": 27,
+              "sourceFile": "Screenshot 2026-12-04 131254.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131254.png"
+            },
+            {
+              "qNum": 28,
+              "sourceFile": "Screenshot 2026-12-04 131257.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131257.png"
+            },
+            {
+              "qNum": 29,
+              "sourceFile": "Screenshot 2026-12-04 131300.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131300.png"
+            },
+            {
+              "qNum": 30,
+              "sourceFile": "Screenshot 2026-12-04 131304.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131304.png"
+            },
+            {
+              "qNum": 31,
+              "sourceFile": "Screenshot 2026-12-04 131307.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131307.png"
+            },
+            {
+              "qNum": 32,
+              "sourceFile": "Screenshot 2026-12-04 131311.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131311.png"
+            },
+            {
+              "qNum": 33,
+              "sourceFile": "Screenshot 2026-12-04 131316.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131316.png"
+            },
+            {
+              "qNum": 34,
+              "sourceFile": "Screenshot 2026-12-04 131320.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131320.png"
+            },
+            {
+              "qNum": 35,
+              "sourceFile": "Screenshot 2026-12-04 131324.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131324.png"
+            },
+            {
+              "qNum": 36,
+              "sourceFile": "Screenshot 2026-12-04 131331.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131331.png"
+            },
+            {
+              "qNum": 37,
+              "sourceFile": "Screenshot 2026-12-04 131336.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131336.png"
+            },
+            {
+              "qNum": 38,
+              "sourceFile": "Screenshot 2026-12-04 131340.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131340.png"
+            },
+            {
+              "qNum": 39,
+              "sourceFile": "Screenshot 2026-12-04 131343.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131343.png"
+            },
+            {
+              "qNum": 40,
+              "sourceFile": "Screenshot 2026-12-04 131347.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131347.png"
+            }
+          ]
+        },
+        {
+          "chunkId": "fa26_2_41_60",
+          "qStart": 41,
+          "qEnd": 60,
+          "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\fa26_2_41_60.json",
+          "items": [
+            {
+              "qNum": 41,
+              "sourceFile": "Screenshot 2026-12-04 131350.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131350.png"
+            },
+            {
+              "qNum": 42,
+              "sourceFile": "Screenshot 2026-12-04 131353.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131353.png"
+            },
+            {
+              "qNum": 43,
+              "sourceFile": "Screenshot 2026-12-04 131356.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131356.png"
+            },
+            {
+              "qNum": 44,
+              "sourceFile": "Screenshot 2026-12-04 131400.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131400.png"
+            },
+            {
+              "qNum": 45,
+              "sourceFile": "Screenshot 2026-12-04 131428.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131428.png"
+            },
+            {
+              "qNum": 46,
+              "sourceFile": "Screenshot 2026-12-04 131431.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131431.png"
+            },
+            {
+              "qNum": 47,
+              "sourceFile": "Screenshot 2026-12-04 131434.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131434.png"
+            },
+            {
+              "qNum": 48,
+              "sourceFile": "Screenshot 2026-12-04 131437.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131437.png"
+            },
+            {
+              "qNum": 49,
+              "sourceFile": "Screenshot 2026-12-04 131440.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131440.png"
+            },
+            {
+              "qNum": 50,
+              "sourceFile": "Screenshot 2026-12-04 131443.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131443.png"
+            },
+            {
+              "qNum": 51,
+              "sourceFile": "Screenshot 2026-12-04 131446.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131446.png"
+            },
+            {
+              "qNum": 52,
+              "sourceFile": "Screenshot 2026-12-04 131449.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131449.png"
+            },
+            {
+              "qNum": 53,
+              "sourceFile": "Screenshot 2026-12-04 131453.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131453.png"
+            },
+            {
+              "qNum": 54,
+              "sourceFile": "Screenshot 2026-12-04 131457.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131457.png"
+            },
+            {
+              "qNum": 55,
+              "sourceFile": "Screenshot 2026-12-04 131501.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131501.png"
+            },
+            {
+              "qNum": 56,
+              "sourceFile": "Screenshot 2026-12-04 131512.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131512.png"
+            },
+            {
+              "qNum": 57,
+              "sourceFile": "Screenshot 2026-12-04 131515.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131515.png"
+            },
+            {
+              "qNum": 58,
+              "sourceFile": "Screenshot 2026-12-04 131519.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131519.png"
+            },
+            {
+              "qNum": 59,
+              "sourceFile": "Screenshot 2026-12-04 131522.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131522.png"
+            },
+            {
+              "qNum": 60,
+              "sourceFile": "Screenshot 2026-12-04 131525.png",
+              "absPath": "d:\\project-coding-files\\github\\MLN\\hcm\\fa26\\2\\Screenshot 2026-12-04 131525.png"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "textExam": {
+    "wave": 5,
+    "examId": "su26_3",
+    "year": 2026,
+    "semester": "SU26",
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "layout": "text_partial",
+    "sourcePath": "d:\\project-coding-files\\github\\MLN\\hcm\\su26\\3\\text.txt",
+    "outputPath": "d:\\project-coding-files\\github\\MLN\\hcm_ocr\\chunks\\su26_3_text.json",
+    "expectedCount": 31
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 135708.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh dạy học ở trường Dục Thanh - Phan Thiết trong khoảng thời gian nào?",
+    "options": [
+      { "id": "A", "text": "Năm 1909 - 1910" },
+      { "id": "B", "text": "Năm 1909 - 1911" },
+      { "id": "C", "text": "Năm 1908 - 1909" },
+      { "id": "D", "text": "Năm 1910 - 1911" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 135713.png",
+    "chooseCount": 1,
+    "question": "Câu nói “Đảng là đạo đức, đảng là văn minh” được chủ tịch Hồ Chí Minh đưa ra ở:",
+    "options": [
+      { "id": "A", "text": "Diễn văn kỷ niệm 30 năm thành lập đảng 1960" },
+      { "id": "B", "text": "Diễn văn khai mạc đại hội đại biểu toàn quốc lần thứ III của Đảng năm 1960" },
+      { "id": "C", "text": "Di chúc - 1969" },
+      { "id": "D", "text": "Diễn văn khai mạc đại hội đại biểu toàn quốc lần thứ II tháng 2 - 1952" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 135716.png",
+    "chooseCount": 1,
+    "question": "Để chuẩn bị thành lập Đảng Cộng sản Việt Nam, Nguyễn Ái Quốc đã từ Liên Xô về Trung Quốc năm nào?",
+    "options": [
+      { "id": "A", "text": "1925" },
+      { "id": "B", "text": "1927" },
+      { "id": "C", "text": "1923" },
+      { "id": "D", "text": "1924" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 135731.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, mâu thuẫn chủ yếu ở thuộc địa, không thể điều hòa được là gì?",
+    "options": [
+      { "id": "A", "text": "Mâu thuẫn giữa giai cấp công nhân với chủ nghĩa thực dân" },
+      { "id": "B", "text": "Mâu thuẫn giữa dân tộc thuộc địa với thực dân, đế quốc" },
+      { "id": "C", "text": "Mâu thuẫn giữa giai cấp nông dân với giai cấp địa chủ bản xứ" },
+      { "id": "D", "text": "Tất cả các phương án trên" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 135734.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam mang bản chất gì?",
+    "options": [
+      { "id": "A", "text": "Mang bản chất giai cấp công nhân, dân tộc" },
+      { "id": "B", "text": "Mang bản chất giai cấp công nhân, nhân dân lao động và dân tộc" },
+      { "id": "C", "text": "Mang bản chất giai cấp công nhân, con người" },
+      { "id": "D", "text": "Mang bản chất giai cấp công nhân" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 135738.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh ví chủ nghĩa dân tộc như điều gì?",
+    "options": [
+      { "id": "A", "text": "Mùa xuân của xã hội" },
+      { "id": "B", "text": "Động lực lớn của đất nước" },
+      { "id": "C", "text": "Nền tảng tư tưởng của Đảng" },
+      { "id": "D", "text": "Mục tiêu cần phải gạt bỏ" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 135743.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, dân chủ là tư tưởng phải được tự do. Tự do là đối với mọi vấn đề, mọi người tự do bày tỏ ý kiến của mình, góp phần tìm ra điều gì?",
+    "options": [
+      { "id": "A", "text": "Chân lý" },
+      { "id": "B", "text": "Thực tiễn" },
+      { "id": "C", "text": "Lý lẽ" },
+      { "id": "D", "text": "Nguyên tắc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 135747.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ngoài lợi ích của giai cấp, của nhân dân và toàn thể dân tộc Việt Nam, Đảng cần phải có thêm điều gì?",
+    "options": [
+      { "id": "A", "text": "Không còn lợi ích nào khác" },
+      { "id": "B", "text": "Còn vì lợi ích của mình" },
+      { "id": "C", "text": "Còn vì lợi ích của nhà nước" },
+      { "id": "D", "text": "Còn vì lợi ích cá nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 135751.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đạo đức mới chỉ có thể được xây dựng trên cơ sở sự tự giác tu dưỡng đạo đức của mỗi người thông qua hoạt động thực tiễn, phải kiên trì rèn luyện như việc gì?",
+    "options": [
+      { "id": "A", "text": "Việc rửa mặt hàng ngày" },
+      { "id": "B", "text": "Việc đánh răng hàng ngày" },
+      { "id": "C", "text": "Việc ăn uống hàng ngày" },
+      { "id": "D", "text": "Việc hít thở hàng ngày" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 135755.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh cho rằng đạo đức cách mạng không phải là điều gì?",
+    "options": [
+      { "id": "A", "text": "Từ trên trời sa xuống" },
+      { "id": "B", "text": "Phẩm chất vốn có" },
+      { "id": "C", "text": "Tự nhiên mà có" },
+      { "id": "D", "text": "Có sẵn trong tự nhiên" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 135759.png",
+    "chooseCount": 1,
+    "question": "Đâu là luận điểm sáng tạo của Hồ Chí Minh về vấn đề lãnh đạo của Đảng?",
+    "options": [
+      { "id": "A", "text": "Lý luận về Đảng Cộng sản cầm quyền" },
+      { "id": "B", "text": "Tư duy của Đảng Cộng sản" },
+      { "id": "C", "text": "Đường lối của Đảng Cộng sản" },
+      { "id": "D", "text": "Đội ngũ lãnh đạo của Đảng Cộng sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 135802.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, cuộc cách mạng nào đầu thế kỷ XX đã làm “thức tỉnh các dân tộc châu Á”?",
+    "options": [
+      { "id": "A", "text": "Cách mạng Trung Quốc" },
+      { "id": "B", "text": "Cách mạng Ấn Độ" },
+      { "id": "C", "text": "Cách mạng tháng Mười Nga" },
+      { "id": "D", "text": "Cách mạng Pháp" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 135812.png",
+    "chooseCount": 1,
+    "question": "Đối với Hồ Chí Minh, dân ta tài năng, trí tuệ và sáng tạo, họ biết “giải quyết nhiều vấn đề một cách giản đơn, mau chóng, đầy đủ, mà những người tài giỏi, những đoàn thể to lớn,....",
+    "options": [
+      { "id": "A", "text": "nghĩ mãi không ra”." },
+      { "id": "B", "text": "nghĩ mãi mới ra”." },
+      { "id": "C", "text": "làm mãi không được”." },
+      { "id": "D", "text": "làm mãi mới được ”." }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 135816.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng thầy giáo, cô giáo trong chế độ ta cần góp phần vào công cuộc nào?",
+    "options": [
+      { "id": "A", "text": "Công cuộc xây dựng CNXH" },
+      { "id": "B", "text": "Công cuộc kháng chiến chống Mỹ cứu nước" },
+      { "id": "C", "text": "Công cuộc xây dựng xã hội mới" },
+      { "id": "D", "text": "Kháng chiến chống Pháp" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 135820.png",
+    "chooseCount": 1,
+    "question": "Nội dung nào không đúng với tư tưởng Hồ Chí Minh: để xác định bước đi và tìm cách làm của chủ nghĩa xã hội phù hợp với Việt Nam cần phải thực hiện điều gì?",
+    "options": [
+      { "id": "A", "text": "Theo bước đi của các nước xã hội chủ nghĩa, vừa làm vừa tìm kiếm mô hình phù hợp" },
+      { "id": "B", "text": "Quán triệt dựa trên nền tảng của chủ nghĩa Mác-Lênin về xây dựng chế độ mới, có thể tham khảo, học tập kinh nghiệm của các nước anh em" },
+      { "id": "C", "text": "Xuất phát từ điều kiện thực tế, đặc điểm dân tộc, nhu cầu và khả năng thực tế của nhân dân." },
+      { "id": "D", "text": "Xây dựng phải đi đôi với chống, lấy xây làm chính để loại trừ các lực cản của chế độ cũ và chủ nghĩa cá nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 135823.png",
+    "chooseCount": 1,
+    "question": "Đâu là câu trả lời chính xác và đầy đủ nhất theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Đảng Cộng sản Việt Nam là một thành viên của Mặt trận dân tộc thống nhất" },
+      { "id": "B", "text": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Mặt trận" },
+      { "id": "C", "text": "Đảng Cộng sản Việt Nam vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận" },
+      { "id": "D", "text": "Đảng Cộng sản Việt Nam không là thành viên của Mặt trận dân tộc thống nhất" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 135827.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhìn nhận con người như điều gì?",
+    "options": [
+      { "id": "A", "text": "Chỉnh thể" },
+      { "id": "B", "text": "Tế bào" },
+      { "id": "C", "text": "Xã hội" },
+      { "id": "D", "text": "Cộng đồng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 135830.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh nhân tố nào sau đây quyết định thành công của thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      { "id": "A", "text": "Con người" },
+      { "id": "B", "text": "Văn hóa" },
+      { "id": "C", "text": "Xã hội" },
+      { "id": "D", "text": "Kinh tế" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 135833.png",
+    "chooseCount": 1,
+    "question": "Điểm giống trong tư tưởng về xây dựng nhà nước của Hồ Chí Minh và các bậc tiền nhân trong lịch sử là gì?",
+    "options": [
+      { "id": "A", "text": "Dựa vào bạo lực vũ trang" },
+      { "id": "B", "text": "Dựa vào dân" },
+      { "id": "C", "text": "Dựa vào tài năng, trí tuệ, óc phán đoán" },
+      { "id": "D", "text": "Dựa vào đạo đức cách mạng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp26_1",
+    "semester": "SP26",
+    "year": 2026,
+    "examName": "HCM202 SP26 B5 FE",
+    "sourceFolder": "hcm/sp26/1",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 135837.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, muốn tăng cường đoàn kết quốc tế trong cuộc đấu tranh vì mục tiêu chung, các Đảng Cộng sản phải tiến hành có hiệu quả việc giáo dục chủ nghĩa yêu nước chân chính kết hợp với điều gì?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa quốc tế vô sản" },
+      { "id": "B", "text": "Chủ nghĩa xã hội" },
+      { "id": "C", "text": "Chủ nghĩa quốc tế" },
+      { "id": "D", "text": "Chủ nghĩa Mác - Lênin" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A"],
+    "notes": ""
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 145403.png",
+    "chooseCount": 1,
+    "question": "Đâu là chức năng của văn hóa theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Bồi dưỡng những phẩm chất tốt đẹp và phong cách lành mạnh cho con người" },
+      { "id": "B", "text": "Bồi dưỡng những phẩm chất tốt đẹp và phong cách lành mạnh cho xã hội" },
+      { "id": "C", "text": "Bồi dưỡng những phẩm chất tốt đẹp và phong cách lành mạnh cho nhân dân" },
+      { "id": "D", "text": "Bồi dưỡng những phẩm chất tốt đẹp và phong cách lành mạnh cho quần chúng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 145407.png",
+    "chooseCount": 1,
+    "question": "Đâu là phương án chính xác nhất và đầy đủ nhất theo quan điểm Hồ Chí Minh về văn hoá?",
+    "options": [
+      { "id": "A", "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, chính trị, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có văn hoá" },
+      { "id": "B", "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, chính trị, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có đạo đức" },
+      { "id": "C", "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, chính trị, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có tinh thần cách mạng" },
+      { "id": "D", "text": "Văn hoá tham gia vào nhiệm vụ các hoạt động kinh tế, xã hội và trong hoạt động của kinh tế, chính trị, xã hội cũng phải có tinh thần quốc tế" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 145410.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng:",
+    "options": [
+      { "id": "A", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn" },
+      { "id": "B", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sống còn" },
+      { "id": "C", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự trường tồn" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 145414.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, người cách mạng phải có đạo đức, không có đạo đức thì như thế nào?",
+    "options": [
+      { "id": "A", "text": "Dù tài giỏi mấy cũng bỏ đi" },
+      { "id": "B", "text": "Dù tài giỏi mấy cũng không đáng dùng" },
+      { "id": "C", "text": "Dù tài giỏi mấy cũng không lãnh đạo được nhân dân" },
+      { "id": "D", "text": "Dù tài giỏi mấy cũng không xứng đáng là người cách mạng" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 145418.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Trung với nước, hiếu với dân" },
+      { "id": "B", "text": "Trung với nước, hiếu với đồng bào" },
+      { "id": "C", "text": "Trung với nước, hiếu với cách mạng" },
+      { "id": "D", "text": "Trung với nước, hiếu với xã hội" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 145423.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh ví chủ nghĩa dân tộc như:",
+    "options": [
+      { "id": "A", "text": "Mùa xuân của xã hội" },
+      { "id": "B", "text": "Động lực lớn của đất nước" },
+      { "id": "C", "text": "Nền tảng tư tưởng của Đảng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["B", "A", "B"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C. Comments split: 2x B (anhduc13092004, dfcxafa) vs 1x A (Minhiji)"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 145426.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng thầy giáo, cô giáo trong chế độ ta cần góp phần vào công cuộc nào?",
+    "options": [
+      { "id": "A", "text": "Công cuộc xây dựng CNXH" },
+      { "id": "B", "text": "Công cuộc kháng chiến chống Mỹ cứu nước" },
+      { "id": "C", "text": "Công cuộc xây dựng xã hội mới" },
+      { "id": "D", "text": "Kháng chiến chống Pháp" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 145431.png",
+    "chooseCount": 1,
+    "question": "Theo Tư tưởng Hồ Chí Minh, văn hoá có mấy chức năng chủ yếu?",
+    "options": [
+      { "id": "A", "text": "Hai" },
+      { "id": "B", "text": "Ba" },
+      { "id": "C", "text": "Bốn" },
+      { "id": "D", "text": "Năm" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 145435.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh khẳng định: “Văn hoá phải soi đường cho quốc dân đi” là nói đến vấn đề gì?",
+    "options": [
+      { "id": "A", "text": "Văn hoá chính trị là một trong những động lực cho sự phát triển" },
+      { "id": "B", "text": "Văn hoá là bản sắc dân tộc" },
+      { "id": "C", "text": "Văn hoá là niềm tin của quần chúng" },
+      { "id": "D", "text": "Văn hoá là tiêu chí để đánh giá trình độ dân tộc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 145441.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Hồ Chí Minh, nội dung xây dựng con người cần quan tâm xây dựng con người toàn diện như thế nào?",
+    "options": [
+      { "id": "A", "text": "Vừa “hồng” vừa “chuyên”" },
+      { "id": "B", "text": "Vừa “chuyên” vừa “cần”" },
+      { "id": "C", "text": "Vừa “cần” vừa “kiệm”" },
+      { "id": "D", "text": "Vừa “kiệm” vừa “liêm”" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 145446.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trình độ văn hóa của nhân dân nâng cao sẽ giúp cho chúng ta đẩy mạnh công cuộc gì?\nChọn phương án chính xác nhất:",
+    "options": [
+      { "id": "A", "text": "Khôi phục kinh tế" },
+      { "id": "B", "text": "Khôi phục kinh tế, phát triển dân chủ" },
+      { "id": "C", "text": "Phát triển dân chủ" },
+      { "id": "D", "text": "Khôi phục văn hóa" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 145451.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, không phải mọi con người đều trở thành động lực, mà phải là những con người như thế nào?",
+    "options": [
+      { "id": "A", "text": "Được giác ngộ và tổ chức" },
+      { "id": "B", "text": "Có đạo đức" },
+      { "id": "C", "text": "Có năng lực" },
+      { "id": "D", "text": "Có trình độ và hiểu biết" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 145454.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh yêu cầu: \"phải phát huy hết ..., phải lột cho hết tinh thần dân tộc, để cổ vũ cho đồng bào ta, để giáo dục cho con cháu ta\" Từ còn thiếu trong dấu ... là gì?",
+    "options": [
+      { "id": "A", "text": "Cốt cách dân tộc" },
+      { "id": "B", "text": "Hồn cốt dân tộc" },
+      { "id": "C", "text": "Văn hóa dân tộc" },
+      { "id": "D", "text": "Truyền thống dân tộc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 145459.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, chí công vô tư là nêu cao chủ nghĩa tập thể, trừ bỏ vấn đề gì?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa cá nhân" },
+      { "id": "B", "text": "Chủ nghĩa tư nhân" },
+      { "id": "C", "text": "Chủ nghĩa tư bản" },
+      { "id": "D", "text": "Chủ nghĩa vị kỷ" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": "Comment Hiee ghi 'â' (lỗi gõ Telex của 'a')"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 145503.png",
+    "chooseCount": 1,
+    "question": "Đâu là quan điểm của Hồ Chí Minh về văn hoá?",
+    "options": [
+      { "id": "A", "text": "Theo Hồ Chí Minh, văn hoá không thụ động, ngồi chờ cho kinh tế phát triển. Phát triển văn hoá tạo điều kiện thúc đẩy phát triển kinh tế" },
+      { "id": "B", "text": "Theo Hồ Chí Minh, văn hoá không thụ động, ngồi chờ cho kinh tế phát triển. Phát triển văn hoá tạo điều kiện thúc đẩy phát triển xã hội" },
+      { "id": "C", "text": "Theo Hồ Chí Minh, văn hoá không thụ động, ngồi chờ cho kinh tế phát triển. Phát triển văn hoá tạo điều kiện thúc đẩy phát triển chính trị" },
+      { "id": "D", "text": "Theo Hồ Chí Minh, văn hoá không thụ động, ngồi chờ cho kinh tế phát triển. Phát triển văn hoá tạo điều kiện thúc đẩy phát triển thiết chế pháp luật" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 145513.png",
+    "chooseCount": 1,
+    "question": "Cách diễn đạt nào dưới đây là của Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Lý luận mà không liên hệ với thực tiễn là lý luận mù quáng" },
+      { "id": "B", "text": "Lý luận mà không liên hệ với thực tiễn là lý luận suông" },
+      { "id": "C", "text": "Lý luận mà không liên hệ với thực tiễn là lý luận giáo điều" },
+      { "id": "D", "text": "Lý luận mà không liên hệ với thực tiễn là lý luận trống rỗng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 145517.png",
+    "chooseCount": 1,
+    "question": "Nguyên tắc cơ bản trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Thống nhất giữa giữa lí luận và thực tiễn" },
+      { "id": "B", "text": "Thống nhất giữa tính đảng và tính thực tiễn" },
+      { "id": "C", "text": "Thống nhất giữa tính khoa học và thực tiễn" },
+      { "id": "D", "text": "Thống nhất giữa tính khoa học và tính đảng" }
+    ],
+    "answers": ["A", "D"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["A", "D"],
+    "notes": "Gốc đề lặp từ 'giữa giữa' ở phương án A. Comments split: 1x A (Hiee) vs 1x D (Truongwf)"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 145520.png",
+    "chooseCount": 1,
+    "question": "Khái niệm tư tưởng Hồ Chí Minh mà Đại hội IX (2001) nêu lên KHÔNG bao gồm nội dung nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh" },
+      { "id": "B", "text": "Nguồn gốc tư tưởng, lý luận của tư tưởng Hồ Chí Minh" },
+      { "id": "C", "text": "Nội dung tư tưởng Hồ Chí Minh" },
+      { "id": "D", "text": "Kết cấu tư tưởng Hồ Chí Minh" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 145525.png",
+    "chooseCount": 1,
+    "question": "Trong nghiên cứu tư tưởng Hồ Chí Minh, cần quán triệt quan điểm nào dưới đây?",
+    "options": [
+      { "id": "A", "text": "Quan điểm bộ phận" },
+      { "id": "B", "text": "Quan điểm chỉnh thể" },
+      { "id": "C", "text": "Quan điểm toàn diện" },
+      { "id": "D", "text": "Quan điểm toàn cục" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 145530.png",
+    "chooseCount": 1,
+    "question": "Nội dung nào không đúng về giá trị lý luận và thực tiễn của Tư tưởng Hồ Chí Minh về vấn đề dân tộc và cách mạng giải phóng dân tộc?",
+    "options": [
+      { "id": "A", "text": "Làm phong phú học thuyết Mác-Lênin về cách mạng thuộc địa" },
+      { "id": "B", "text": "Soi đường thắng lợi cho cách mạng giải phóng dân tộc ở Việt Nam" },
+      { "id": "C", "text": "Nền tảng tư tưởng và kim chỉ nam cho mọi hành động của cách mạng Việt Nam" },
+      { "id": "D", "text": "Là tiền đề cho thắng lợi của Cách mạng tháng 8" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["C", "D", "C", "C"],
+    "notes": "Comments split: 3x C (Hiee, Anh Tuấn, kkkk) vs 1x D (ko donate)"
+  }
+]

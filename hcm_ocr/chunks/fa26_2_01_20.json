@@ -1,0 +1,421 @@
+[
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 131109.png",
+    "chooseCount": 1,
+    "question": "Trong nghiên cứu tư tưởng Hồ Chí Minh, cần quán triệt quan điểm nào dưới đây?",
+    "options": [
+      { "id": "A", "text": "Quan điểm bộ phận" },
+      { "id": "B", "text": "Quan điểm chỉnh thể" },
+      { "id": "C", "text": "Quan điểm toàn diện" },
+      { "id": "D", "text": "Quan điểm toàn cục" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 131120.png",
+    "chooseCount": 1,
+    "question": "Theo văn kiện Đại hội XI của Đảng Cộng sản Việt Nam (2011), Tư tưởng Hồ Chí Minh là tư tưởng về những vấn đề gì?",
+    "options": [
+      { "id": "A", "text": "Những vấn đề cơ bản của cách mạng Việt Nam" },
+      { "id": "B", "text": "Những vấn đề cơ bản của cách mạng thế giới" },
+      { "id": "C", "text": "Những vấn đề cơ bản của dân tộc" },
+      { "id": "D", "text": "Những vấn đề cơ bản của nhân loại" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 131124.png",
+    "chooseCount": 1,
+    "question": "Văn kiện nào của Đảng Lao động Việt Nam đã khẳng định: “Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra Hồ Chủ Tịch, người anh hùng dân tộc vĩ đại, và chính Người đã làm rạng rỡ dân tộc ta, nhân dân ta và non sông đất nước ta”?",
+    "options": [
+      { "id": "A", "text": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ II của Đảng" },
+      { "id": "B", "text": "Điếu văn của Ban Chấp hành Trung ương Đảng Lao động Việt Nam tại Lễ Truy điệu Chủ tịch Hồ Chí Minh" },
+      { "id": "C", "text": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ VI của Đảng" },
+      { "id": "D", "text": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ VII của Đảng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 131128.png",
+    "chooseCount": 1,
+    "question": "Phạm vi vận dụng tư tưởng Hồ Chí Minh là đối tượng nào?",
+    "options": [
+      { "id": "A", "text": "Đối với cách mạng Việt Nam" },
+      { "id": "B", "text": "Đối với các nước tư sản" },
+      { "id": "C", "text": "Đối với mọi quốc gia, dân tộc" },
+      { "id": "D", "text": "Đối với cách mạng giải phóng dân tộc ở Việt Nam" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 131132.png",
+    "chooseCount": 1,
+    "question": "Quan điểm: “Đảng Cộng sản Việt Nam lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động” được nêu lần đầu tiên trong văn kiện của Đại hội đại biểu toàn quốc lần thứ mấy của Đảng?",
+    "options": [
+      { "id": "A", "text": "Đại hội đại biểu toàn quốc lần thứ VI" },
+      { "id": "B", "text": "Đại hội đại biểu toàn quốc lần thứ VII" },
+      { "id": "C", "text": "Đại hội đại biểu toàn quốc lần thứ IX" },
+      { "id": "D", "text": "Đại hội đại biểu toàn quốc lần thứ XI" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 131135.png",
+    "chooseCount": 1,
+    "question": "Phẩm chất nào dưới đây không có trong nhân tố chủ quan dẫn đến hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Một trái tim yêu nước thương dân, sẵn sàng chịu đựng hy sinh" },
+      { "id": "B", "text": "Tư duy độc lập, tự chủ, sáng tạo, đầu óc phê phán tinh tường, sáng suốt" },
+      { "id": "C", "text": "Bản lĩnh kiên định, luôn tin vào nhân dân, khiêm tốn, bình dị, ham học hỏi" },
+      { "id": "D", "text": "Ham công danh, phú quý" }
+    ],
+    "answers": ["D"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 131138.png",
+    "chooseCount": 1,
+    "question": "Các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ được Bộ tuyên truyền của Hội liên hiệp các dân tộc bị áp bức tập hợp lại và xuất bản thành tác phẩm gì?",
+    "options": [
+      { "id": "A", "text": "Bản án chế độ thực dân Pháp" },
+      { "id": "B", "text": "Lênin và Phương Đông" },
+      { "id": "C", "text": "Con Rồng tre" },
+      { "id": "D", "text": "Đường Kách Mệnh" }
+    ],
+    "answers": ["D"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 131140.png",
+    "chooseCount": 1,
+    "question": "Chủ trương “Ỷ Pháp cầu tiến bộ”, “khai dân trí, chấn dân khí, hậu dân sinh” là đường lối của nhà yêu nước nào?",
+    "options": [
+      { "id": "A", "text": "Phan Châu Trinh" },
+      { "id": "B", "text": "Phan Bội Châu" },
+      { "id": "C", "text": "Hoàng Hoa Thám" },
+      { "id": "D", "text": "Hồ Chí Minh" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 131143.png",
+    "chooseCount": 1,
+    "question": "Tiền đề tư tưởng, lí luận dẫn đến sự hình thành tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Giá trị truyền thống văn hiến Việt Nam" },
+      { "id": "B", "text": "Giá trị truyền thống văn hóa Việt Nam" },
+      { "id": "C", "text": "Giá trị tư tưởng Việt Nam" },
+      { "id": "D", "text": "Giá trị truyền thống lễ tiết của Việt Nam" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 131146.png",
+    "chooseCount": 1,
+    "question": "Chủ nghĩa nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa dân tộc của Grady" },
+      { "id": "B", "text": "Chủ nghĩa dân chủ của Kenedy" },
+      { "id": "C", "text": "Chủ nghĩa tam dân chủ Tôn Trung Sơn" },
+      { "id": "D", "text": "Chủ nghĩa dân tộc hẹp hòi" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 131150.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng Hồ Chí Minh được hình thành trong bối cảnh nào?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa tư bản đang trong giai đoạn tự do cạnh tranh" },
+      { "id": "B", "text": "Chủ nghĩa tư bản từ giai đoạn tự do cạnh tranh sang giai đoạn độc quyền" },
+      { "id": "C", "text": "Chủ nghĩa tư bản đang trong giai đoạn hình thành" },
+      { "id": "D", "text": "Chủ nghĩa xã hội đang trong giai đoạn phát triển" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 131156.png",
+    "chooseCount": 1,
+    "question": "Khi so sánh về bản chất của Nhật và Pháp, Hồ chí Minh nhận định như thế nào?",
+    "options": [
+      { "id": "A", "text": "Chẳng khác gì nhau" },
+      { "id": "B", "text": "Khác nhau" },
+      { "id": "C", "text": "Rất đặc biệt" },
+      { "id": "D", "text": "Giống nhau" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 131200.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án trả lời đúng với một trong những giai đoạn hình thành và phát triển tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Từ năm 1890 - 1911: Thời kỳ nghiên cứu, khảo sát thực tế, đến với chủ nghĩa Mác - Lênin" },
+      { "id": "B", "text": "Từ năm 1921 - 1930: Thời kỳ hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam" },
+      { "id": "C", "text": "Từ năm 1911 - 1920: Thời kỳ hình thành tư tưởng yêu nước, chí hướng cứu nước" },
+      { "id": "D", "text": "Từ năm 1890 - 1911: Thời kỳ vượt qua thử thách, kiên trì giữ vững lập trường cách mạng" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 131203.png",
+    "chooseCount": 1,
+    "question": "Giai đoạn nào sau đây Hồ Chí Minh bổ sung và hoàn thiện tư tưởng của mình?",
+    "options": [
+      { "id": "A", "text": "1911 đến 1920" },
+      { "id": "B", "text": "1930 đến 1969" },
+      { "id": "C", "text": "1941 đến 1969" },
+      { "id": "D", "text": "1921 đến 1930" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 131208.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng Hồ Chí Minh về cách mạng Việt Nam được hình thành về cơ bản trong thời kỳ nào?",
+    "options": [
+      { "id": "A", "text": "Từ 1911 đến 1920" },
+      { "id": "B", "text": "Từ 1920 đến 1930" },
+      { "id": "C", "text": "Từ 1930 đến 1941" },
+      { "id": "D", "text": "Từ 1930 đến 1945" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 131212.png",
+    "chooseCount": 1,
+    "question": "Cách mạng giải phóng dân tộc muốn giành được thắng lợi cần phải:",
+    "options": [
+      { "id": "A", "text": "Dựa vào sự thắng lợi của cách mạng ở các nước thuộc địa khác" },
+      { "id": "B", "text": "Dựa vào thắng lợi của cách mạng vô sản ở chính quốc" },
+      { "id": "C", "text": "Tiến hành chủ động và sáng tạo" },
+      { "id": "D", "text": "Tiến hành sau khi cách mạng vô sản ở chính quốc giành thắng lợi" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 131216.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng cách mạng giải phóng dân tộc cần tiến hành bởi con đường nào?",
+    "options": [
+      { "id": "A", "text": "Con đường cách mạng bất bạo động" },
+      { "id": "B", "text": "Con đường cách mạng bạo lực" },
+      { "id": "C", "text": "Con đường cách mạng ôn hòa" },
+      { "id": "D", "text": "Con đường đấu tranh dân chủ" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 131219.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, vấn đề cốt lõi của cách mạng giải phóng dân tộc thuộc địa là:",
+    "options": [
+      { "id": "A", "text": "Vấn đề tự do dân chủ" },
+      { "id": "B", "text": "Vấn đề độc lập dân tộc" },
+      { "id": "C", "text": "Vấn đề ruộng đất" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 131222.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng cách mạng giải phóng dân tộc cần tiến hành như thế nào?",
+    "options": [
+      { "id": "A", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc" },
+      { "id": "B", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản thế giới" },
+      { "id": "C", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng thuộc địa" },
+      { "id": "D", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng tư sản ở chính quốc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 131225.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh độc lập, tự do là:",
+    "options": [
+      { "id": "A", "text": "Quyền thiêng liêng của tất cả các dân tộc" },
+      { "id": "B", "text": "Quyền thiêng liêng và bất khả xâm phạm của tất cả các dân tộc" },
+      { "id": "C", "text": "Quyền lợi của tất cả các quốc gia" },
+      { "id": "D", "text": "Đặc quyền của mỗi một dân tộc" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  }
+]

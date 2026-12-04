@@ -1,0 +1,422 @@
+[
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 133217.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, chủ nghĩa nào có ưu điểm là chính sách của nó phù hợp với điều kiện nước ta?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa Tôn Dật Tiên" },
+      { "id": "B", "text": "Chủ nghĩa Mác" },
+      { "id": "C", "text": "Chủ nghĩa Lênin" },
+      { "id": "D", "text": "Chủ nghĩa Găngđi" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 133228.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng Hồ Chí Minh được hình thành trong bối cảnh nào?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa tư bản đang trong giai đoạn tự do cạnh tranh" },
+      { "id": "B", "text": "Chủ nghĩa tư bản từ giai đoạn tự do cạnh tranh sang giai đoạn độc quyền" },
+      { "id": "C", "text": "Chủ nghĩa tư bản đang trong giai đoạn hình thành" },
+      { "id": "D", "text": "Chủ nghĩa xã hội đang trong giai đoạn phát triển" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 133232.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh tìm thấy con đường cứu nước, giải phóng dân tộc trong thời kỳ nào?",
+    "options": [
+      { "id": "A", "text": "Từ 1890 đến 1911" },
+      { "id": "B", "text": "Từ 1911 đến 1920" },
+      { "id": "C", "text": "Từ 1921 đến 1930" },
+      { "id": "D", "text": "Từ 1930 đến 1945" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 133331.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án trả lời đúng với một trong những giai đoạn hình thành và phát triển tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Từ năm 1890 - 1911: Thời kỳ nghiên cứu, khảo sát thực tế, đến với chủ nghĩa Mác - Lênin" },
+      { "id": "B", "text": "Từ năm 1921 - 1930: Thời kỳ hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam" },
+      { "id": "C", "text": "Từ năm 1911 - 1920: Thời kỳ hình thành tư tưởng yêu nước, chí hướng cứu nước" },
+      { "id": "D", "text": "Từ năm 1890 - 1911: Thời kỳ vượt qua thử thách, kiên trì giữ vững lập trường cách mạng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 133336.png",
+    "chooseCount": 1,
+    "question": "Việt Nam Độc lập Đồng minh được thành lập vào thời gian nào?",
+    "options": [
+      { "id": "A", "text": "19/5/1941" },
+      { "id": "B", "text": "19/5/1930" },
+      { "id": "C", "text": "26/3/1941" },
+      { "id": "D", "text": "3/9/1945" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 133341.png",
+    "chooseCount": 1,
+    "question": "Ngoại ngữ nào sau đây được Hồ Chí Minh sử dụng trong thời gian học tập ở trường Quốc học Huế?",
+    "options": [
+      { "id": "A", "text": "Tiếng Anh" },
+      { "id": "B", "text": "Tiếng Pháp" },
+      { "id": "C", "text": "Tiếng Trung" },
+      { "id": "D", "text": "Tiếng Nga" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 133345.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Sinh Cung theo cha lần đầu tiên đến Huế vào thời gian nào?",
+    "options": [
+      { "id": "A", "text": "Từ năm 1895 đến năm 1901" },
+      { "id": "B", "text": "Từ năm 1896 đến năm 1906" },
+      { "id": "C", "text": "Từ năm 1896 đến năm 1901" },
+      { "id": "D", "text": "Từ năm 1895 đến năm 1905" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 133348.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Tất Thành lấy tên là Nguyễn Ái Quốc vào thời gian nào?",
+    "options": [
+      { "id": "A", "text": "Khi Bác lên tàu từ bến Nhà Rồng năm 1911" },
+      { "id": "B", "text": "Khi Bác tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua tháng 12/1920" },
+      { "id": "C", "text": "Tại Hội nghị Vécxay (Pháp) ngày 18/6/1919" },
+      { "id": "D", "text": "Khi Bác sang Liên Xô làm việc ở Ban Phương Đông của Quốc tế Cộng sản tháng 6/1923" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 133353.png",
+    "chooseCount": 1,
+    "question": "Đâu là quan điểm đúng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Cách mạng tư sản dân quyền trước cách mạng thổ địa" },
+      { "id": "B", "text": "Cách mạng thổ địa trước cách mạng tư sản dân quyền" },
+      { "id": "C", "text": "Tiến hành đồng thời cách mạng tư sản dân quyền với cách mạng xã hội chủ nghĩa" },
+      { "id": "D", "text": "Cách mạng vô sản dân quyền trước cách mạng thổ địa" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 133358.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng cách mạng giải phóng dân tộc cần tiến hành như thế nào?",
+    "options": [
+      { "id": "A", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc" },
+      { "id": "B", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản thế giới" },
+      { "id": "C", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng thuộc địa" },
+      { "id": "D", "text": "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng tư sản ở chính quốc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 133403.png",
+    "chooseCount": 1,
+    "question": "Nội dung quá độ lên chủ nghĩa xã hội theo Hồ Chí Minh phải tiến hành như thế nào?",
+    "options": [
+      { "id": "A", "text": "Chủ yếu là lĩnh vực kinh tế" },
+      { "id": "B", "text": "Chủ yếu là lĩnh vực văn hóa" },
+      { "id": "C", "text": "Trên mọi mặt của xã hội" },
+      { "id": "D", "text": "Chủ yếu là lĩnh vực chính trị" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 133408.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, độc lập, tự do được hiểu là gì?",
+    "options": [
+      { "id": "A", "text": "Quyền thiêng liêng của tất cả các dân tộc" },
+      { "id": "B", "text": "Quyền thiêng liêng và bất khả xâm phạm của tất cả các dân tộc" },
+      { "id": "C", "text": "Quyền bất khả xâm phạm của tất cả các dân tộc" },
+      { "id": "D", "text": "Đặc quyền của mỗi một dân tộc" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 133412.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ, phải ưu tiên phát triển thành phần kinh tế nào?",
+    "options": [
+      { "id": "A", "text": "Kinh tế hợp tác xã" },
+      { "id": "B", "text": "Kinh tế tư bản tư nhân" },
+      { "id": "C", "text": "Kinh tế thủ công và lao động riêng lẻ" },
+      { "id": "D", "text": "Kinh tế quốc doanh" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 133417.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng giải phóng dân tộc có vai trò như thế nào?",
+    "options": [
+      { "id": "A", "text": "Giải phóng dân tộc tạo tiền đề để giải phóng giai cấp" },
+      { "id": "B", "text": "Giải phóng dân tộc tạo tiền đề để giải phóng nhân loại" },
+      { "id": "C", "text": "Giải phóng dân tộc tạo tiền đề để giải phóng người lao động" },
+      { "id": "D", "text": "Giải phóng dân tộc tạo tiền đề giải phóng xã hội" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 133422.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, kẻ thù hung ác của chủ nghĩa xã hội là ai?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa dân tộc" },
+      { "id": "B", "text": "Chủ nghĩa đế quốc" },
+      { "id": "C", "text": "Chủ nghĩa cá nhân" },
+      { "id": "D", "text": "Chủ nghĩa tư bản" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 133428.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh khẳng định \"Không có gì quý hơn độc lập, tự do\" khi đất nước đang tiến hành chiến tranh chống thế lực nào?",
+    "options": [
+      { "id": "A", "text": "Thực dân Pháp" },
+      { "id": "B", "text": "Phát xít Nhật" },
+      { "id": "C", "text": "Đế quốc Mỹ" },
+      { "id": "D", "text": "Phong kiến" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 133432.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
+    "options": [
+      { "id": "A", "text": "Làm theo năng lực, hưởng theo nhu cầu" },
+      { "id": "B", "text": "Làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng" },
+      { "id": "C", "text": "Phân phối bình quân cho tất cả mọi người" },
+      { "id": "D", "text": "Phân phối theo thỏa thuận" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 133438.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, chỉ có... mới giải phóng được các dân tộc bị áp bức và giai cấp công nhân toàn thế giới. Từ nào còn thiếu trong câu trên?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa xã hội và chủ nghĩa cộng sản" },
+      { "id": "B", "text": "Giai cấp công nhân và giai cấp nông dân" },
+      { "id": "C", "text": "Giai cấp công nhân và nhân dân lao động" },
+      { "id": "D", "text": "Đảng Cộng sản và giai cấp công nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 133442.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh luôn nhấn mạnh thái độ nào sau đây của Đảng viên?",
+    "options": [
+      { "id": "A", "text": "Nêu gương" },
+      { "id": "B", "text": "Dũng cảm" },
+      { "id": "C", "text": "Đoàn kết" },
+      { "id": "D", "text": "Cống hiến" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su26_b5",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - B5 - FE",
+    "sourceFolder": "hcm/fa26/3",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 133445.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trong quá trình hoạt động, Đảng ta phải chú ý học tập, kế thừa những kinh nghiệm tốt của các đảng cộng sản khác, đồng thời Đảng ta phải tổng kết kinh nghiệm của mình để làm gì?",
+    "options": [
+      { "id": "A", "text": "Bổ sung lý luận về Đảng Cộng sản cầm quyền" },
+      { "id": "B", "text": "Bổ sung tư duy của Đảng Cộng sản" },
+      { "id": "C", "text": "Bổ sung đường lối của Đảng Cộng sản" },
+      { "id": "D", "text": "Bổ sung chủ nghĩa Mác - Lênin" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D", "D"],
+    "notes": ""
+  }
+]

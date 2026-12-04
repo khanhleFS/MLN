@@ -1,0 +1,650 @@
+[
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 150856.png",
+    "chooseCount": 1,
+    "question": "Nội dung cốt lõi của tư tưởng Hồ Chí Minh về mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội, chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc"
+      },
+      {
+        "id": "B",
+        "text": "Hồ Chí Minh đã chỉ ra độc lập dân tộc là bao gồm cả nội dung dân tộc và dân chủ"
+      },
+      {
+        "id": "C",
+        "text": "Độc lập dân tộc mà dân vẫn không có cơm ăn, áo mặc, không được học hành thì độc lập đó không có ý nghĩa gì"
+      },
+      {
+        "id": "D",
+        "text": "Cuộc cách mạng giải phóng dân tộc ở Việt Nam ngay từ đầu đã được Hồ Chí Minh xác định đi theo con đường cách mạng vô sản"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 150907.png",
+    "chooseCount": 1,
+    "question": "Thực hành đạo đức cách mạng trong xã hội hiện nay, theo Hồ Chí Minh cần phải làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Làm đúng quyền hạn và bổn phận"
+      },
+      {
+        "id": "B",
+        "text": "Làm đúng theo trách nhiệm và quyền hạn"
+      },
+      {
+        "id": "C",
+        "text": "Luôn nghĩ về nhân dân, xuất phát từ dân mà làm, không phạm pháp luật"
+      },
+      {
+        "id": "D",
+        "text": "Luôn luôn làm theo tư tưởng Hồ Chí Minh"
+      }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 151026.png",
+    "chooseCount": 1,
+    "question": "Trong tác phẩm “Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân” viết trên báo Nhân dân, năm 1969, Hồ Chí Minh ví chủ nghĩa cá nhân như:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bệnh mẹ"
+      },
+      {
+        "id": "B",
+        "text": "Bệnh nguy hiểm"
+      },
+      {
+        "id": "C",
+        "text": "Giặc ngoại xâm"
+      },
+      {
+        "id": "D",
+        "text": "Bệnh cần loại bỏ"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 151034.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, mối quan hệ giữa văn hóa với kinh tế và chính trị như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Văn hóa đứng ngoài kinh tế"
+      },
+      {
+        "id": "B",
+        "text": "Văn hóa đứng ngoài chính trị"
+      },
+      {
+        "id": "C",
+        "text": "Văn hóa đứng ngoài kinh tế và chính trị"
+      },
+      {
+        "id": "D",
+        "text": "Văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị"
+      }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 151038.png",
+    "chooseCount": 1,
+    "question": "Điền vào chỗ trống theo tư tưởng Hồ Chí Minh:\n“Nền văn hoá xã hội chủ nghĩa là một nền văn hoá lấy ........ của đồng bào làm cơ sở”.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự do"
+      },
+      {
+        "id": "B",
+        "text": "Hạnh phúc"
+      },
+      {
+        "id": "C",
+        "text": "Ấm no"
+      },
+      {
+        "id": "D",
+        "text": "Giàu có"
+      }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 151042.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cần, kiệm, liêm, chính, chí công vô tư"
+      },
+      {
+        "id": "B",
+        "text": "Cần, kiệm, liêm, chính, sáng suốt"
+      },
+      {
+        "id": "C",
+        "text": "Cần, kiệm, liêm, chính, tự do"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 151046.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc xây dựng đạo đức mới trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phải tu dưỡng đạo đức suốt đời"
+      },
+      {
+        "id": "B",
+        "text": "Phải tu dưỡng đạo đức thường xuyên"
+      },
+      {
+        "id": "C",
+        "text": "Phải tu dưỡng đạo đức hàng ngày"
+      },
+      {
+        "id": "D",
+        "text": "Phải tu dưỡng đạo đức liên tục"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 151050.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Liêm là luôn tôn trọng của công và của dân, đồng thời phải như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "“Trong sạch, không tham lam” tiền của, địa vị, danh tiếng"
+      },
+      {
+        "id": "B",
+        "text": "“Trong sáng, không tham lam” tiền của, địa vị, danh tiếng"
+      },
+      {
+        "id": "C",
+        "text": "“Trong sạch, không ham muốn” tiền của, địa vị, danh tiếng"
+      },
+      {
+        "id": "D",
+        "text": "“Trong sạch, không đòi hỏi” tiền của, địa vị, danh tiếng"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 151053.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có tinh thần quốc tế trong sáng"
+      },
+      {
+        "id": "B",
+        "text": "Có tinh thần quốc tế cao đẹp"
+      },
+      {
+        "id": "C",
+        "text": "Có tinh thần quốc tế chân chính"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 151058.png",
+    "chooseCount": 1,
+    "question": "Khi nói về nghĩa rộng của văn hóa, Hồ Chí Minh đã đề cập vì lí do gì mà con người sáng tạo ra các giá trị của văn hóa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì lẽ sinh tồn và mục đích của cuộc sống"
+      },
+      {
+        "id": "B",
+        "text": "Vì sự phân tầng chính trị của xã hội"
+      },
+      {
+        "id": "C",
+        "text": "Vì để thỏa mãn những đời sống tinh thần"
+      },
+      {
+        "id": "D",
+        "text": "Để nâng cao chất lượng giáo dục"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 151101.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đạo đức mới chỉ có thể được xây dựng trên cơ sở sự tự giác tu dưỡng đạo đức của mỗi người thông qua hoạt động thực tiễn, phải kiên trì rèn luyện như việc gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Việc rửa mặt hàng ngày"
+      },
+      {
+        "id": "B",
+        "text": "Việc đánh răng hàng ngày"
+      },
+      {
+        "id": "C",
+        "text": "Việc ăn uống hàng ngày"
+      },
+      {
+        "id": "D",
+        "text": "Việc hít thở hàng ngày"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 151115.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng, “Vì ... loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về mặc, ăn ở và các phương thức sử dụng”.",
+    "options": [
+      {
+        "id": "A",
+        "text": "lẽ sinh tồn cũng như mục đích của cuộc sống"
+      },
+      {
+        "id": "B",
+        "text": "nhu cầu đời sống và tinh thần"
+      },
+      {
+        "id": "C",
+        "text": "mục đích phát triển và sinh tồn"
+      },
+      {
+        "id": "D",
+        "text": "cuộc sống"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 151120.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn"
+      },
+      {
+        "id": "B",
+        "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sống còn"
+      },
+      {
+        "id": "C",
+        "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự trường tồn"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 151125.png",
+    "chooseCount": 1,
+    "question": "Đâu là đáp án chính xác nhất về Đảng theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng hỏng"
+      },
+      {
+        "id": "B",
+        "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải xóa bỏ"
+      },
+      {
+        "id": "C",
+        "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay thế"
+      },
+      {
+        "id": "D",
+        "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay đổi"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 151129.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh cho rằng đạo đức cách mạng không phải là điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Từ trên trời sa xuống"
+      },
+      {
+        "id": "B",
+        "text": "Phẩm chất vốn có"
+      },
+      {
+        "id": "C",
+        "text": "Tự nhiên mà có"
+      },
+      {
+        "id": "D",
+        "text": "Có sẵn trong tự nhiên"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 151134.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trình độ văn hóa của nhân dân nâng cao sẽ giúp cho chúng ta đẩy mạnh công cuộc gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khôi phục kinh tế"
+      },
+      {
+        "id": "B",
+        "text": "Khôi phục kinh tế, phát triển dân chủ"
+      },
+      {
+        "id": "C",
+        "text": "Phát triển dân chủ"
+      },
+      {
+        "id": "D",
+        "text": "Khôi phục văn hóa"
+      }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 151138.png",
+    "chooseCount": 1,
+    "question": "Cách diễn đạt nào dưới đây là của Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lý luận mà không liên hệ với thực tiễn là lý luận mù quáng"
+      },
+      {
+        "id": "B",
+        "text": "Lý luận mà không liên hệ với thực tiễn là lý luận suông"
+      },
+      {
+        "id": "C",
+        "text": "Lý luận mà không liên hệ với thực tiễn là lý luận giáo điều"
+      },
+      {
+        "id": "D",
+        "text": "Lý luận mà không liên hệ với thực tiễn là lý luận trống rỗng"
+      }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 151142.png",
+    "chooseCount": 1,
+    "question": "Trong nghiên cứu tư tưởng Hồ Chí Minh, cần quán triệt quan điểm nào dưới đây?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quan điểm bộ phận"
+      },
+      {
+        "id": "B",
+        "text": "Quan điểm chỉnh thể"
+      },
+      {
+        "id": "C",
+        "text": "Quan điểm toàn diện"
+      },
+      {
+        "id": "D",
+        "text": "Quan điểm toàn cục"
+      }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 151146.png",
+    "chooseCount": 1,
+    "question": "Một trong những yêu cầu cơ bản trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đảm bảo thống nhất giữa nguyên tắc tính đảng và tính khoa học"
+      },
+      {
+        "id": "B",
+        "text": "Đảm bảo thống nhất tính thực chứng và duy lý"
+      },
+      {
+        "id": "C",
+        "text": "Đảm bảo thống nhất giữa khoa học và thực tiễn"
+      },
+      {
+        "id": "D",
+        "text": "Đảm bảo tính thực chứng và khoa học"
+      }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 151150.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Đảng Cộng sản Việt Nam tại Đại hội đại biểu toàn quốc lần thứ XI. Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và kế thừa giá trị nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sự vận dụng sáng tạo chủ nghĩa Mác - Lênin trong điều kiện cụ thể của nước ta"
+      },
+      {
+        "id": "B",
+        "text": "Sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta"
+      },
+      {
+        "id": "C",
+        "text": "Sự vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta"
+      },
+      {
+        "id": "D",
+        "text": "Sự phát triển chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta"
+      }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  }
+]

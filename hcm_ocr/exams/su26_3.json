@@ -1,0 +1,1021 @@
+[
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 1,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Nguyễn Tất Thành ở Anh vào thời gian nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1911-1912"
+      },
+      {
+        "id": "B",
+        "text": "1912-1913"
+      },
+      {
+        "id": "C",
+        "text": "1913-1917"
+      },
+      {
+        "id": "D",
+        "text": "1911-1915"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 4,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Chủ trương cầu ngoại viện, dùng bạo lực để khôi phục độc lập dân tộc là đường lối của nhà yêu nước nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phan Bội Châu"
+      },
+      {
+        "id": "B",
+        "text": "Phan Chu Trinh"
+      },
+      {
+        "id": "C",
+        "text": "Hồ Chí Minh"
+      },
+      {
+        "id": "D",
+        "text": "Hoàng Hoa Thám"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'cầu hỏi viện' -> 'cầu ngoại viện'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 5,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh tìm thấy con đường cứu nước, giải phóng dân tộc trong thời kỳ nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Từ 1890 đến 1911"
+      },
+      {
+        "id": "B",
+        "text": "Từ 1911 đến 1920"
+      },
+      {
+        "id": "C",
+        "text": "Từ 1921 đến 1930"
+      },
+      {
+        "id": "D",
+        "text": "Từ 1930 đến 1945"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 6,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, chủ nghĩa nào có ưu điểm là chính sách của nó phù hợp với điều kiện nước ta?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa Tôn Dật Tiên"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa Mác"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa Lê-nin"
+      },
+      {
+        "id": "D",
+        "text": "Chủ nghĩa Găng-ghi"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 11,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Toàn dân tộc"
+      },
+      {
+        "id": "B",
+        "text": "Công nhân và nông dân"
+      },
+      {
+        "id": "C",
+        "text": "Trí thức, tiểu tư sản, tư sản dân tộc, địa chủ vừa và nhỏ"
+      },
+      {
+        "id": "D",
+        "text": "Tầng lớp trung gian"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 13,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, kẻ thù hung ác của chủ nghĩa xã hội là ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa dân tộc"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa đế quốc"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa cá nhân"
+      },
+      {
+        "id": "D",
+        "text": "Chủ nghĩa tư bản"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 17,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Lựa chọn nào là đúng nhất theo tư tưởng Hồ Chí Minh, động lực của chủ nghĩa xã hội gồm:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Động lực tinh thần và bên ngoài"
+      },
+      {
+        "id": "B",
+        "text": "Động lực vật chất và bên trong"
+      },
+      {
+        "id": "C",
+        "text": "Động lực vật chất và tinh thần, nội sinh và ngoại sinh"
+      },
+      {
+        "id": "D",
+        "text": "Động lực tinh thần và nội sinh"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 18,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Đâu không phải là điểm giống nhau giữa chủ nghĩa xã hội và chủ nghĩa cộng sản theo Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sức sản xuất phát triển dựa trên chế độ tư hữu"
+      },
+      {
+        "id": "B",
+        "text": "Tư liệu sản xuất là của chung"
+      },
+      {
+        "id": "C",
+        "text": "Không còn giai cấp áp bức bóc lột"
+      },
+      {
+        "id": "D",
+        "text": "Năng suất lao động phát triển"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'Súc sản xuất' -> 'Sức sản xuất'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 20,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam ra đời trên cơ sở những yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào cách mạng thế giới"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa Mác - Lênin, phong trào yêu nước Việt Nam"
+      },
+      {
+        "id": "C",
+        "text": "Phong trào công nhân, phong trào yêu nước Việt Nam, phong trào cách mạng thế giới"
+      },
+      {
+        "id": "D",
+        "text": "Chủ nghĩa Mác - Lênin, phong trào yêu nước Việt Nam, phong trào cách mạng thế giới"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 21,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhấn mạnh tầm quan trọng của mặt trận như sau:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mặt trận là khối đoàn kết chặt chẽ, lâu dài, thật sự, chân thành"
+      },
+      {
+        "id": "B",
+        "text": "Mặt trận là khối đoàn kết chặt chẽ, lâu dài, thật sự, chân chính"
+      },
+      {
+        "id": "C",
+        "text": "Mặt trận là khối đoàn kết chặt chẽ, lâu dài, thật sự, chân thực"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Gốc text.txt thiếu phương án D"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 23,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Chủ tịch Hồ Chí Minh, nhà nước của dân là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyền lực nhà nước thuộc về giai cấp nông dân"
+      },
+      {
+        "id": "B",
+        "text": "Quyền lực nhà nước thuộc về nhân dân lao động"
+      },
+      {
+        "id": "C",
+        "text": "Tất cả quyền lực của Nhà nước và xã hội đều thuộc về nhân dân"
+      },
+      {
+        "id": "D",
+        "text": "Quyền lực nhà nước thuộc về giai cấp công nhân"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 25,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, những tiêu cực của đội ngũ cán bộ trong hoạt động của bộ máy nhà nước là:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đặc quyền, đặc lợi"
+      },
+      {
+        "id": "B",
+        "text": "Tham ô, lãng phí, quan liêu"
+      },
+      {
+        "id": "C",
+        "text": "Tự cung, tự cấp, kiêu ngạo"
+      },
+      {
+        "id": "D",
+        "text": "Tất cả các phương án"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt ở phương án C: 'kiểu ngoáo' -> 'kiêu ngạo'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 28,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, luận điểm Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp giữa chủ nghĩa Mác-Lênin với phong trào công nhân và phong trào yêu nước là xác định nội dung nào trong các nội dung sau đây?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xác định nhiệm vụ của Đảng"
+      },
+      {
+        "id": "B",
+        "text": "Xác định bản chất của Đảng"
+      },
+      {
+        "id": "C",
+        "text": "Xác định nguồn gốc ra đời của Đảng"
+      },
+      {
+        "id": "D",
+        "text": "Xác định năng lực lãnh đạo của Đảng"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 29,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh lưu ý xây dựng nhà nước có hiệu lực pháp lý mạnh mẽ phải xây dựng điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xây dựng đội ngũ cán bộ, công chức đủ đức, tài"
+      },
+      {
+        "id": "B",
+        "text": "Xây dựng đội ngũ cán bộ, công chức đủ phẩm chất"
+      },
+      {
+        "id": "C",
+        "text": "Xây dựng đội ngũ cán bộ, công chức đủ giỏi"
+      },
+      {
+        "id": "D",
+        "text": "Xây dựng đội ngũ cán bộ, công chức đủ tốt"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt ở phương án C: 'đủ giới' -> 'đủ giỏi'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 31,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Lực lượng làm nền tảng cho khối đại đoàn kết dân tộc theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Công nhân"
+      },
+      {
+        "id": "B",
+        "text": "Công nhân, nông dân"
+      },
+      {
+        "id": "C",
+        "text": "Học trò, nhà buôn"
+      },
+      {
+        "id": "D",
+        "text": "Công nhân, nông dân, lao động trí óc"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'làm nên tảng' -> 'làm nền tảng'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 32,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phục vụ nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Phục vụ cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Phục vụ tổ quốc"
+      },
+      {
+        "id": "D",
+        "text": "Phục vụ xã hội"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 33,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Trong Mặt trận dân tộc thống nhất, Đảng Cộng sản đóng vai trò là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thành viên của Mặt trận dân tộc thống nhất"
+      },
+      {
+        "id": "B",
+        "text": "Lực lượng lãnh đạo Mặt trận dân tộc thống nhất"
+      },
+      {
+        "id": "C",
+        "text": "Vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận dân tộc thống nhất"
+      },
+      {
+        "id": "D",
+        "text": "Đại biểu của giai cấp công nhân trong Mặt trận dân tộc thống nhất"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'Đông vai trò' -> 'đóng vai trò', 'Đại biểu cao' -> 'Đại biểu của'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 34,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Nội dung lớn trong xây dựng nguyên tắc đoàn kết quốc tế của Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đoàn kết trên cơ sở thống nhất mục tiêu, và lợi ích chính trị, có tình"
+      },
+      {
+        "id": "B",
+        "text": "Đoàn kết trên cơ sở dân chủ"
+      },
+      {
+        "id": "C",
+        "text": "Hợp tác quốc tế trên cơ sở có tính toàn vẹn lãnh thổ"
+      },
+      {
+        "id": "D",
+        "text": "Kết hợp sức mạnh dân tộc và sức mạnh thời đại"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt ở phương án A: 'thông nhất' -> 'thống nhất'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 35,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đâu là lực lượng lãnh đạo Mặt trận dân tộc thống nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhà nước"
+      },
+      {
+        "id": "B",
+        "text": "Đảng Cộng sản"
+      },
+      {
+        "id": "C",
+        "text": "Chính phủ"
+      },
+      {
+        "id": "D",
+        "text": "Quốc hội"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 36,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhấn mạnh mục đích của Đảng Lao động Việt Nam là:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liên kết toàn dân, chống giặc ngoại xâm"
+      },
+      {
+        "id": "B",
+        "text": "Đoàn kết đoàn kết đại đoàn kết"
+      },
+      {
+        "id": "C",
+        "text": "Đoàn kết toàn dân, phụng sự tổ quốc"
+      },
+      {
+        "id": "D",
+        "text": "Đoàn kết dân tộc, phụng sự tổ quốc"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt ở C, D: 'phùng sự' -> 'phụng sự'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 37,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, để lãnh đạo Mặt trận, Đảng phải đi đúng đường lối của mình, không được làm điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vận động, giáo dục, nêu gương, lấy lòng chân thành để đối xử, cảm hóa, khơi gợi tinh thần tự giác, tự nguyện"
+      },
+      {
+        "id": "B",
+        "text": "Quan liêu, mệnh lệnh và gò ép"
+      },
+      {
+        "id": "C",
+        "text": "Lấy quyền uy để thuyết phục mọi người đi theo"
+      },
+      {
+        "id": "D",
+        "text": "Không lắng nghe ý kiến của người ngoài Đảng"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt ở A, B: 'Vấn đồng... nếu gương... dứt xui' -> 'Vận động... nêu gương... đối xử', 'gió ép' -> 'gò ép'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 39,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Khi nói về Hồ Chí Minh, báo Uruguay viết:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ông có một trái tim bao la như vũ trụ và tình yêu trẻ thơ vô bờ bến"
+      },
+      {
+        "id": "B",
+        "text": "Ông người có tình cảm bao la như vũ trụ và tình yêu trẻ thơ vô bờ bến"
+      },
+      {
+        "id": "C",
+        "text": "Ông có trái tim như vũ trụ và tình yêu thương trẻ thơ vô bờ bến"
+      },
+      {
+        "id": "D",
+        "text": "Ông là một người tình cảm bao la và trái tim yêu thương trẻ thơ vô bờ bến"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 40,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, để thực hiện chiến lược \"trồng người\", cần có nhiều biện pháp, nhưng biện pháp quan trọng nhất là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giáo dục - đào tạo"
+      },
+      {
+        "id": "B",
+        "text": "Thuyết phục - nêu gương"
+      },
+      {
+        "id": "C",
+        "text": "Cảm hóa - động viên"
+      },
+      {
+        "id": "D",
+        "text": "Ép buộc - cưỡng chế"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'tròng người' -> 'trồng người', 'đồng viên' -> 'động viên'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 41,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Tác phẩm Đời sống mới được Hồ Chí Minh công bố năm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1930"
+      },
+      {
+        "id": "B",
+        "text": "1945"
+      },
+      {
+        "id": "C",
+        "text": "1947"
+      },
+      {
+        "id": "D",
+        "text": "1951"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 47,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng: \"Vì... loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ sinh hoạt hàng ngày về mặc, ăn, ở và các phương thức sử dụng\". Từ nào còn thiếu trong dấu ...?",
+    "options": [
+      {
+        "id": "A",
+        "text": "lẽ sinh tồn cũng như mục đích cuộc sống"
+      },
+      {
+        "id": "B",
+        "text": "nhu cầu đời sống và tinh thần"
+      },
+      {
+        "id": "C",
+        "text": "mục đích phát triển và sinh tồn"
+      },
+      {
+        "id": "D",
+        "text": "cuộc sống"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Gốc text.txt bị lỗi OCR nặng ở câu dẫn ('Ví... lãi sinh tôn mới sáng tạo và phát triển, chú viết... trong đầu...?'), đã chuẩn hóa từ khóa và sửa lỗi dấu A/B"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 49,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, căn bệnh nào là một thứ vi trùng rất độc, đẻ ra hàng trăm thứ bệnh nguy hiểm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa tư bản"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa cá nhân"
+      },
+      {
+        "id": "C",
+        "text": "Sự lười biếng"
+      },
+      {
+        "id": "D",
+        "text": "Thói quen và truyền thống lạc hậu"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'thu vi trung... để ra' -> 'thứ vi trùng... đẻ ra', 'lạc hâu' -> 'lạc hậu'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 52,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Hãy chọn phương án đúng nhất: Hồ Chí Minh luôn nhấn mạnh việc: thực hành dân chủ, mà trước hết là dân chủ:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trong nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Trong nội bộ Đảng"
+      },
+      {
+        "id": "C",
+        "text": "Trong Nhà nước"
+      },
+      {
+        "id": "D",
+        "text": "Trong giai cấp công nhân"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 54,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Trong Tư tưởng Hồ Chí Minh nhà nước thượng tôn pháp luật quản lý đất nước bằng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hiến pháp và Pháp luật"
+      },
+      {
+        "id": "B",
+        "text": "Pháp luật"
+      },
+      {
+        "id": "C",
+        "text": "Hiến pháp"
+      },
+      {
+        "id": "D",
+        "text": "Quốc hội"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'thuởng tồn' -> 'thượng tôn'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 55,
+    "sourceFile": "text.txt",
+    "chooseCount": 3,
+    "question": "Theo Hồ Chí Minh, văn hóa phải sửa đổi được những thói xấu nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tham nhũng"
+      },
+      {
+        "id": "B",
+        "text": "Lười biếng"
+      },
+      {
+        "id": "C",
+        "text": "Phù hoa, xa xỉ"
+      },
+      {
+        "id": "D",
+        "text": "Tâm lý tiểu nông"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt: 'văn hoa' -> 'văn hóa', 'Phú hoa' -> 'Phù hoa', 'tiêu nông' -> 'tiểu nông'"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 58,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Đâu là một trong những chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trung với vua, hiếu với cha mẹ"
+      },
+      {
+        "id": "B",
+        "text": "Trung với nước, hiếu với dân"
+      },
+      {
+        "id": "C",
+        "text": "Trung thành với mẫu quốc"
+      },
+      {
+        "id": "D",
+        "text": "Nêu cao chủ nghĩa cá nhân"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Đã sửa lỗi OCR từ text.txt ở A, B, C, D ('vùi vữa... vói núa... Nếu cao chí nghĩa')"
+  },
+  {
+    "examId": "su26_3",
+    "semester": "SU26",
+    "year": 2026,
+    "examName": "HCM202 - SU26 - Text (Partial)",
+    "sourceFolder": "hcm/su26/3",
+    "qNum": 59,
+    "sourceFile": "text.txt",
+    "chooseCount": 1,
+    "question": "Lựa chọn cụm từ đúng điền vào chỗ trống: \"Hồ Chí Minh cho rằng, đối với các dân tộc phương Đông......, thể hiện đúng đạo đức cách mạng của mình, mỗi con người có vai trò vô cùng......\"",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giàu tình cảm, trọng đòi yêu, quan trọng"
+      },
+      {
+        "id": "B",
+        "text": "Giàu tình cảm, trọng tình nghĩa, quan trọng"
+      },
+      {
+        "id": "C",
+        "text": "Giàu tình cảm, trọng tình nghĩa, ý nghĩa"
+      },
+      {
+        "id": "D",
+        "text": "Giàu cảm xúc, trọng tình nghĩa, ý nghĩa"
+      }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Gốc text.txt có lỗi OCR ('thuộc Đường vống', 'Giầu', 'trong đồi yêu / trong tình nghĩa')"
+  }
+]

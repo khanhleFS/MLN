@@ -1,0 +1,422 @@
+[
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 41,
+    "sourceFile": "Screenshot 2026-12-04 130715.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, sau khi hoàn thành bình định Việt Nam về mặt quân sự và bắt tay vào khai thác thuộc địa, thực dân Pháp đã biến nước ta từ một nước phong kiến thành nước như thế nào?",
+    "options": [
+      { "id": "A", "text": "Thuộc địa và phong kiến" },
+      { "id": "B", "text": "Phong kiến nửa thuộc địa" },
+      { "id": "C", "text": "Phong kiến tập quyền" },
+      { "id": "D", "text": "Phong kiến phân quyền" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 42,
+    "sourceFile": "Screenshot 2026-12-04 130719.png",
+    "chooseCount": 1,
+    "question": "Cuộc Tổng tuyển cử được tiến hành thắng lợi với chế độ phổ thông đầu phiếu được diễn ra vào thời gian nào?",
+    "options": [
+      { "id": "A", "text": "1/6/1947" },
+      { "id": "B", "text": "1/6/1946" },
+      { "id": "C", "text": "6/1/1945" },
+      { "id": "D", "text": "6/1/1946" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 43,
+    "sourceFile": "Screenshot 2026-12-04 130723.png",
+    "chooseCount": 1,
+    "question": "“Tôi mong rằng Đảng ta sẽ ra sức hoạt động, góp phần đắc lực khôi phục lại khối đoàn kết giữa các đảng anh em trên nền tảng chủ nghĩa Mác - Lê nin và ..., có lý có tình”. Đâu là cụm từ còn thiếu trong dấu [...]?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa quốc tế vô sản" },
+      { "id": "B", "text": "Chủ nghĩa quốc tế của giai cấp công nhân" },
+      { "id": "C", "text": "Chủ nghĩa quốc tế trong sáng" },
+      { "id": "D", "text": "Tinh thần bốn phương vô sản đều là anh em" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 44,
+    "sourceFile": "Screenshot 2026-12-04 130726.png",
+    "chooseCount": 1,
+    "question": "“Người cách mạng phải có ... làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”. Đâu là cụm từ còn thiếu trong dấu [...]?",
+    "options": [
+      { "id": "A", "text": "Lý luận cách mạng" },
+      { "id": "B", "text": "Tinh thần cách mạng" },
+      { "id": "C", "text": "Nhiệt tình cách mạng" },
+      { "id": "D", "text": "Đạo đức cách mạng" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 45,
+    "sourceFile": "Screenshot 2026-12-04 130731.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh: Con người có tính xã hội, là con người xã hội, thành viên của một cộng đồng xã hội. Được hiểu là?",
+    "options": [
+      { "id": "A", "text": "Quan niệm của Hồ Chí Minh về con người." },
+      { "id": "B", "text": "Quan điểm của Hồ Chí Minh về vai trò của con người." },
+      { "id": "C", "text": "Quan điểm của Hồ Chí Minh về xây dựng con người." },
+      { "id": "D", "text": "Xây dựng và phát triển văn hóa con người." }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 46,
+    "sourceFile": "Screenshot 2026-12-04 130736.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh: Con người là động lực của cách mạng, con người là vốn quý nhất, động lực, nhân tố “...” của sự nghiệp cách mạng. Dấu “...” là phương án nào?",
+    "options": [
+      { "id": "A", "text": "Quyết định thắng lợi." },
+      { "id": "B", "text": "Quan trọng thành công." },
+      { "id": "C", "text": "Chủ yếu quyết định." },
+      { "id": "D", "text": "Quyết định thành công." }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 47,
+    "sourceFile": "Screenshot 2026-12-04 130739.png",
+    "chooseCount": 1,
+    "question": "Đâu không phải là nhận định về văn hóa của Hồ Chí Minh",
+    "options": [
+      { "id": "A", "text": "“Dân ta phải biết sử ta, cho tường gốc tích nước nhà Việt Nam”" },
+      { "id": "B", "text": "“Càng thấm nhuần chủ nghĩa Mác-Lênin càng phải coi trọng truyền thống tốt đẹp của cha ông”" },
+      { "id": "C", "text": "“Mỗi dân tộc cần phải chăm lo đặc tính dân tộc mình trong nghệ thuật”" },
+      { "id": "D", "text": "“Trị quốc, tất tiên tề kỳ gia”" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 48,
+    "sourceFile": "Screenshot 2026-12-04 130744.png",
+    "chooseCount": 1,
+    "question": "Cả cuộc đời Hồ Chí Minh chú trọng đến những điều gì trong văn hóa?",
+    "options": [
+      { "id": "A", "text": "Chống giặc dốt, phát triển văn hóa, nâng cao dân trí" },
+      { "id": "B", "text": "Phát triển văn học nghệ thuật, mỗi nhà văn nhà thơ đều là một chiến sỹ" },
+      { "id": "C", "text": "Phát triển tinh hoa văn hóa dân tộc" },
+      { "id": "D", "text": "Tất cả phương án trên" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 49,
+    "sourceFile": "Screenshot 2026-12-04 130747.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh thường xuyên chú trọng quan tâm giáo dục đạo đức, chăm lo rèn luyện đạo đức cho sinh viên. Người hằng mong muốn:",
+    "options": [
+      { "id": "A", "text": "Thanh niên phải có đức có tài" },
+      { "id": "B", "text": "Thanh niên phải có tâm có tài" },
+      { "id": "C", "text": "Thanh niên phải có tài có đức" },
+      { "id": "D", "text": "Thanh niên phải có cả đức tài và tâm" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 50,
+    "sourceFile": "Screenshot 2026-12-04 130751.png",
+    "chooseCount": 3,
+    "question": "Xây dựng con người toàn diện thể hiện những khía cạnh nào dưới đây? (Chọn 3 phương án đúng)",
+    "options": [
+      { "id": "A", "text": "Có ý thức làm chủ, tinh thần tập thể XHCN và tư tưởng mình vì mọi người." },
+      { "id": "B", "text": "Có lòng yêu nước nồng nàn, tinh thần quốc tế trong sáng." },
+      { "id": "C", "text": "Lấy gương người tốt, việc tốt hằng ngày để giáo dục lẫn nhau." },
+      { "id": "D", "text": "Có phương pháp làm việc khoa học, phong cách quần chúng, dân chủ, nêu gương." }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 51,
+    "sourceFile": "Screenshot 2026-12-04 130754.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh: Đây là thời kỳ cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ. Quan điểm này nói về nội dung nào?",
+    "options": [
+      { "id": "A", "text": "Tính chất, đặc điểm của thời kỳ quá độ." },
+      { "id": "B", "text": "Đặc điểm của thời kỳ quá độ" },
+      { "id": "C", "text": "Nhiệm vụ của thời kỳ quá độ." },
+      { "id": "D", "text": "Tính chất của thời kỳ quá độ" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 52,
+    "sourceFile": "Screenshot 2026-12-04 130757.png",
+    "chooseCount": 1,
+    "question": "“Suốt đời học tập đạo đức, tác phong của Người, bồi dưỡng phẩm chất cách mạng, không sợ gian khổ, không sợ hy sinh, rèn luyện mình thành những chiến sĩ trung thành với Đảng, với dân, xứng đáng là đồng chí, là học trò của Hồ Chủ tịch”. Lời khẳng định trên được nêu ra tại văn kiện nào?",
+    "options": [
+      { "id": "A", "text": "Diễn văn của Ban chấp hành Trung ương Đảng tại Lễ kỷ niệm 30 năm thành lập Đảng Cộng sản Việt Nam" },
+      { "id": "B", "text": "Điếu văn của Ban Chấp hành Trung ương Đảng tại Lễ truy điệu Chủ tịch Hồ Chí Minh" },
+      { "id": "C", "text": "Diễn văn của Ban Chấp hành Trung ương Đảng tại Lễ mừng đất nước thống nhất" },
+      { "id": "D", "text": "Diễn văn của Ban Chấp hành Trung ương Đảng tại Lễ kỷ niệm 100 năm ngày sinh Chủ tịch Hồ Chí Minh" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 53,
+    "sourceFile": "Screenshot 2026-12-04 130804.png",
+    "chooseCount": 1,
+    "question": "Một trong những điều kiện để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội. Chọn đáp án đúng nhất là phương án nào?",
+    "options": [
+      { "id": "A", "text": "Kiên định mục tiêu và con đường cách mạng mà Hồ Chí Minh đã xác định." },
+      { "id": "B", "text": "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng." },
+      { "id": "C", "text": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị." },
+      { "id": "D", "text": "Phát huy sức mạnh dân chủ xã hội chủ nghĩa." }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 54,
+    "sourceFile": "Screenshot 2026-12-04 130807.png",
+    "chooseCount": 1,
+    "question": "Theo Tư tưởng Hồ Chí Minh, văn hoá có mấy chức năng chủ yếu?",
+    "options": [
+      { "id": "A", "text": "Hai" },
+      { "id": "B", "text": "Ba" },
+      { "id": "C", "text": "Bốn" },
+      { "id": "D", "text": "Năm" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 55,
+    "sourceFile": "Screenshot 2026-12-04 130810.png",
+    "chooseCount": 1,
+    "question": "Tác phẩm Đời sống mới được Hồ Chí Minh công bố năm nào?",
+    "options": [
+      { "id": "A", "text": "1930" },
+      { "id": "B", "text": "1945" },
+      { "id": "C", "text": "1947" },
+      { "id": "D", "text": "1951" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 56,
+    "sourceFile": "Screenshot 2026-12-04 130813.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Hồ Chí Minh đối với một quốc gia, cần, kiệm, liêm, chính là thước đo sự giàu có về vật chất, vững mạnh về tinh thần. Quan điểm đó thể hiện điều gì?",
+    "options": [
+      { "id": "A", "text": "Sự văn minh tiến bộ" },
+      { "id": "B", "text": "Văn hóa cao" },
+      { "id": "C", "text": "Truyền thống tốt đẹp" },
+      { "id": "D", "text": "Văn hiến lâu đời" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 57,
+    "sourceFile": "Screenshot 2026-12-04 130818.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, con người mới xã hội chủ nghĩa là con người như thế nào?",
+    "options": [
+      { "id": "A", "text": "Kế thừa những giá trị tốt đẹp của con người truyền thống" },
+      { "id": "B", "text": "Hình thành những phẩm chất mới xã hội chủ nghĩa" },
+      { "id": "C", "text": "Kế thừa những giá trị tốt đẹp của con người truyền thống, hình thành những phẩm chất mới xã hội chủ nghĩa" },
+      { "id": "D", "text": "Phá bỏ những truyền thống cũ" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 58,
+    "sourceFile": "Screenshot 2026-12-04 130821.png",
+    "chooseCount": 1,
+    "question": "Trong các mệnh đề về đạo đức của mình, theo Hồ Chí Minh, đâu là cái đức lớn nhất ?",
+    "options": [
+      { "id": "A", "text": "Trung với nước, hiếu với dân" },
+      { "id": "B", "text": "Tận tụy quên mình" },
+      { "id": "C", "text": "Cần, kiệm, liêm, liêm, chính, chí công vô tư" },
+      { "id": "D", "text": "Khiêm tốn, giản dị" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": "Gốc đề lặp từ 'liêm' ở phương án C"
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 59,
+    "sourceFile": "Screenshot 2026-12-04 130825.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Trung với nước, hiếu với dân" },
+      { "id": "B", "text": "Trung với nước, hiếu với đồng bào" },
+      { "id": "C", "text": "Trung với nước, hiếu với cách mạng" },
+      { "id": "D", "text": "Trung với nước, hiếu với xã hội" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 60,
+    "sourceFile": "Screenshot 2026-12-04 130828.png",
+    "chooseCount": 1,
+    "question": "Chủ tịch Hồ Chí Minh là hiện thân cho tinh thần dân tộc ta, Người đã nói rằng: Cái mà tôi cần nhất trên đời là đồng bào tôi được tự do, “...”. Chọn đáp án đúng nhất điền vào dấu “...” là?",
+    "options": [
+      { "id": "A", "text": "Tổ quốc tôi được độc lập." },
+      { "id": "B", "text": "Đất nước tôi được thống nhất." },
+      { "id": "C", "text": "Tổ quốc tôi được bình đẳng." },
+      { "id": "D", "text": "Đất nước tôi được phát triển" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  }
+]

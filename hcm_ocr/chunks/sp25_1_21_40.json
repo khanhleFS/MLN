@@ -1,0 +1,420 @@
+[
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 21,
+    "sourceFile": "Screenshot 2026-12-04 151154.png",
+    "chooseCount": 1,
+    "question": "Nguyên tắc cơ bản nào sau đây cần phải quán triệt trong nghiên cứu tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Quan điểm kế thừa và phát triển" },
+      { "id": "B", "text": "Quan điểm kế thừa và toàn diện" },
+      { "id": "C", "text": "Quan điểm cách mạng và cụ thể" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["A", "B", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C; Comments split: 3x A vs 1x B"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 22,
+    "sourceFile": "Screenshot 2026-12-04 151158.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đánh giá cán bộ cần phải như thế nào?",
+    "options": [
+      { "id": "A", "text": "Tiến hành thường xuyên" },
+      { "id": "B", "text": "Khách quan, trung thực" },
+      { "id": "C", "text": "Phải tự biết mình, biết người" },
+      { "id": "D", "text": "Phải đủ trong sạch" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["C", "B", "B", "A"],
+    "notes": "Comments split: 2x B vs 1x C vs 1x A (plus 1 comment asking 'hả thế B hay C'; earlier comments collapsed)"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 23,
+    "sourceFile": "Screenshot 2026-12-04 151202.png",
+    "chooseCount": 1,
+    "question": "Khái niệm “Đảng cầm quyền” được Hồ Chí Minh sử dụng trong tác phẩm nào?",
+    "options": [
+      { "id": "A", "text": "Chánh cương vắn tắt của Đảng" },
+      { "id": "B", "text": "Tuyên ngôn Độc lập" },
+      { "id": "C", "text": "Sửa đổi lối làm việc" },
+      { "id": "D", "text": "Di chúc" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 24,
+    "sourceFile": "Screenshot 2026-12-04 151206.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam ra đời trên cơ sở của những yếu tố nào?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào cách mạng thế giới" },
+      { "id": "B", "text": "Chủ nghĩa Mác - Lênin, phong trào yêu nước Việt Nam" },
+      { "id": "C", "text": "Phong trào công nhân, phong trào yêu nước Việt Nam, phong trào cách mạng thế giới" },
+      { "id": "D", "text": "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào yêu nước Việt Nam" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 25,
+    "sourceFile": "Screenshot 2026-12-04 151210.png",
+    "chooseCount": 1,
+    "question": "Điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về nhà nước pháp quyền là gì?",
+    "options": [
+      { "id": "A", "text": "Kết hợp nhuần nhuyễn cả pháp luật và đạo đức trong quản lý" },
+      { "id": "B", "text": "Đề cao đạo đức trong quản lý xã hội" },
+      { "id": "C", "text": "Đề cao luật pháp trong quản lý xã hội" },
+      { "id": "D", "text": "Đề cao công tác kiểm tra giám sát hoạt động của tổ chức đảng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 26,
+    "sourceFile": "Screenshot 2026-12-04 151213.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án trả lời đúng nhất theo tư tưởng Hồ Chí Minh về bản chất của nhà nước Việt Nam?",
+    "options": [
+      { "id": "A", "text": "Mang bản chất giai cấp công nhân" },
+      { "id": "B", "text": "Có tính dân tộc, tính nhân dân sâu sắc" },
+      { "id": "C", "text": "Có sự thống nhất bản chất giai cấp công nhân với tính nhân dân và tính dân tộc" },
+      { "id": "D", "text": "Mang tính dân tộc" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 27,
+    "sourceFile": "Screenshot 2026-12-04 151217.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh luôn nhấn mạnh việc thực hành dân chủ, mà trước hết là dân chủ trong đâu?",
+    "options": [
+      { "id": "A", "text": "Trong nhân dân" },
+      { "id": "B", "text": "Trong nội bộ Đảng" },
+      { "id": "C", "text": "Trong Nhà nước" },
+      { "id": "D", "text": "Trong giai cấp công nhân" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 28,
+    "sourceFile": "Screenshot 2026-12-04 151221.png",
+    "chooseCount": 1,
+    "question": "Quan điểm nào sau đây thuộc vấn đề tiêu chuẩn cán bộ theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Đạo đức cán bộ" },
+      { "id": "B", "text": "Đạo đức cách mạng" },
+      { "id": "C", "text": "Đạo đức lãnh đạo" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 29,
+    "sourceFile": "Screenshot 2026-12-04 151226.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trong Nhà nước vì dân, từ Chủ tịch nước đến công chức bình thường đều phải làm công bộc, làm đầy tớ cho nhân dân chứ không phải làm:",
+    "options": [
+      { "id": "A", "text": "Tướng" },
+      { "id": "B", "text": "Quan" },
+      { "id": "C", "text": "Quan cách mạng" },
+      { "id": "D", "text": "Trâu, ngựa" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 30,
+    "sourceFile": "Screenshot 2026-12-04 151230.png",
+    "chooseCount": 1,
+    "question": "Để tăng cường tính nghiêm minh của pháp luật đi đôi với đẩy mạnh giáo dục đạo đức cách mạng, Hồ Chí Minh đã kết kết hợp nhuần nhuyễn giữa những yếu tố nào?",
+    "options": [
+      { "id": "A", "text": "“đức trị” và “pháp trị”" },
+      { "id": "B", "text": "“nhân trị” và “pháp trị”" },
+      { "id": "C", "text": "“pháp trị” và “tiền lệ”" },
+      { "id": "D", "text": "“đức trị” và “tiền lệ”" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": "Đề gốc có lỗi đánh máy 'kết kết hợp'"
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 31,
+    "sourceFile": "Screenshot 2026-12-04 151234.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, những tiêu cực của đội ngũ cán bộ trong hoạt động của bộ máy nhà nước là:",
+    "options": [
+      { "id": "A", "text": "Đặc quyền, đặc lợi" },
+      { "id": "B", "text": "Tham ô, lãng phí, quan liêu" },
+      { "id": "C", "text": "Tư túng, chia rẽ, kiêu ngạo" },
+      { "id": "D", "text": "Tất cả các phương án" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 32,
+    "sourceFile": "Screenshot 2026-12-04 151239.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng Hồ Chí Minh về cách mạng Việt Nam được hình thành về cơ bản trong thời kỳ nào?",
+    "options": [
+      { "id": "A", "text": "Từ 1911 đến 1920" },
+      { "id": "B", "text": "Từ 1920 đến 1930" },
+      { "id": "C", "text": "Từ 1921 đến 1930" },
+      { "id": "D", "text": "Từ 1930 đến 1945" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 33,
+    "sourceFile": "Screenshot 2026-12-04 151243.png",
+    "chooseCount": 1,
+    "question": "Giai đoạn nào sau đây hình thành cơ bản tư tưởng Hồ Chí Minh trong việc tìm thấy con đường cứu nước, giải phóng dân tộc ?",
+    "options": [
+      { "id": "A", "text": "1911 đến 1930" },
+      { "id": "B", "text": "1911 đến 1920" },
+      { "id": "C", "text": "1911 đến 1935" },
+      { "id": "D", "text": "1908 đến 1911" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 34,
+    "sourceFile": "Screenshot 2026-12-04 151246.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?",
+    "options": [
+      { "id": "A", "text": "Chống phong kiến" },
+      { "id": "B", "text": "Đấu tranh vì tự do, dân chủ" },
+      { "id": "C", "text": "Phù hợp với điều kiện thực tế nước ta" },
+      { "id": "D", "text": "Phù hợp với truyền thống" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 35,
+    "sourceFile": "Screenshot 2026-12-04 151251.png",
+    "chooseCount": 1,
+    "question": "Trong giai đoạn 1923 - 1924, Quảng Châu Trung Quốc được mệnh danh là:",
+    "options": [
+      { "id": "A", "text": "Moskva của Phương Đông" },
+      { "id": "B", "text": "Trung tâm của cách mạng vô sản" },
+      { "id": "C", "text": "Thủ Phủ Cộng Sản" },
+      { "id": "D", "text": "Căn cứ quốc tế vô sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 36,
+    "sourceFile": "Screenshot 2026-12-04 151256.png",
+    "chooseCount": 1,
+    "question": "Giai đoạn nào sau đây Hồ Chí Minh bổ sung và hoàn thiện tư tưởng của mình?",
+    "options": [
+      { "id": "A", "text": "1911 đến 1920" },
+      { "id": "B", "text": "1930 đến 1969" },
+      { "id": "C", "text": "1941 đến 1969" },
+      { "id": "D", "text": "1921 đến 1930" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 37,
+    "sourceFile": "Screenshot 2026-12-04 151301.png",
+    "chooseCount": 1,
+    "question": "Yếu tố nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Lý luận và kinh nghiệm các cuộc cách mạng điển hình phương Tây" },
+      { "id": "B", "text": "Bài học kinh nghiệm các cuộc cách mạng điển hình ở phương Đông" },
+      { "id": "C", "text": "Lý luận và thực tiễn các cuộc cách mạng điển hình trên thế giới" },
+      { "id": "D", "text": "Bài học xương máu của cách mạng Việt Nam" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 38,
+    "sourceFile": "Screenshot 2026-12-04 151304.png",
+    "chooseCount": 1,
+    "question": "Mục đích chính để Hồ Chí Minh muốn ra nước ngoài là gì?",
+    "options": [
+      { "id": "A", "text": "Xem nước Pháp và các nước khác làm như thế nào, tôi sẽ trở về giúp đồng bào chúng ta" },
+      { "id": "B", "text": "Xem nước Pháp và các nước khác dân chủ như thế nào, tôi sẽ trở về giúp đồng bào chúng ta" },
+      { "id": "C", "text": "Xem nước Pháp và các nước khác văn minh như thế nào, tôi sẽ trở về giúp đồng bào chúng ta" },
+      { "id": "D", "text": "Xem nước Pháp và các nước khác tiến bộ như thế nào, tôi sẽ trở về giúp đồng bào chúng ta" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 39,
+    "sourceFile": "Screenshot 2026-12-04 151309.png",
+    "chooseCount": 1,
+    "question": "Năm 1946 Hồ Chí Minh ví chính sách đối với Pháp sau khi giành độc lập như chính sách gì?",
+    "options": [
+      { "id": "A", "text": "Tạm hòa" },
+      { "id": "B", "text": "Câu Tiễn" },
+      { "id": "C", "text": "Tạm thời" },
+      { "id": "D", "text": "Thân thiện và hoà bình" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "sp25_1",
+    "semester": "SP25",
+    "year": 2025,
+    "examName": "HCM202 - SP25 - FE",
+    "sourceFolder": "hcm/sp25/1",
+    "qNum": 40,
+    "sourceFile": "Screenshot 2026-12-04 151313.png",
+    "chooseCount": 1,
+    "question": "Khi nói về điều kiện hình thành tư tưởng Hồ Chí Minh, điều kiện nào bị viết sai?",
+    "options": [
+      { "id": "A", "text": "Nhu cầu khách quan và bức thiết do cách mạng Việt Nam đặt ra là muốn cứu nước, phải tìm một con đường cách mạng mới" },
+      { "id": "B", "text": "Quê hương Hồ Chí Minh là mảnh đất giàu truyền thống yêu nước, chống giặc ngoại xâm" },
+      { "id": "C", "text": "Hồ Chí Minh sinh ra trong một gia đình nhà Nho yêu nước, gần gũi nhân dân, cụ thân sinh có tư tưởng thương dân, chủ trương lấy dân làm hậu thuẫn cho mọi cải cách chính trị" },
+      { "id": "D", "text": "Ngay từ khi còn nhỏ ở trong trường, Hồ Chí Minh đã nhận thức được đặc điểm thời đại" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  }
+]

@@ -1,0 +1,2449 @@
+{
+  "generatedAt": "2026-12-04T17:22:23.880Z",
+  "totals": {
+    "rawRecords": 631,
+    "uniqueClusters": 388,
+    "resolvedClusters": 358,
+    "conflictClusters": 4,
+    "missingClusters": 26,
+    "rawMissingRecords": 62,
+    "autoMappedRecords": 36,
+    "stillMissingRecords": 26,
+    "intraImageConflicts": 29,
+    "crossExamConflicts": 4
+  },
+  "perExamStats": [
+    {
+      "year": 2025,
+      "semester": "SP25",
+      "examId": "sp25_1",
+      "examName": "HCM202 - SP25 - FE",
+      "sourceFolder": "hcm/sp25/1",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 58,
+      "commentsConflict": 2,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 1
+    },
+    {
+      "year": 2025,
+      "semester": "SU25",
+      "examId": "su25_1",
+      "examName": "HCM202 - SU25 - B5 - FE",
+      "sourceFolder": "hcm/su25/1",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 54,
+      "commentsConflict": 6,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 1
+    },
+    {
+      "year": 2025,
+      "semester": "SU25",
+      "examId": "su25_2",
+      "examName": "HCM202 - SU25 - FE",
+      "sourceFolder": "hcm/su25/2",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 53,
+      "commentsConflict": 7,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 3
+    },
+    {
+      "year": 2025,
+      "semester": "FA25",
+      "examId": "fa25_1",
+      "examName": "HCM202 - FA25 - FE",
+      "sourceFolder": "hcm/fa25/1",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 56,
+      "commentsConflict": 4,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 1
+    },
+    {
+      "year": 2026,
+      "semester": "SP26",
+      "examId": "sp26_1",
+      "examName": "HCM202 SP26 B5 FE",
+      "sourceFolder": "hcm/sp26/1",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 58,
+      "commentsConflict": 2,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 0
+    },
+    {
+      "year": 2026,
+      "semester": "SU26",
+      "examId": "su26_1",
+      "examName": "HCM202 - SU26 - FE - RE",
+      "sourceFolder": "hcm/su26/1",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 58,
+      "commentsConflict": 2,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 1
+    },
+    {
+      "year": 2026,
+      "semester": "SU26",
+      "examId": "su26_2",
+      "examName": "HCM202 - SU26 - C1FE",
+      "sourceFolder": "hcm/su26/2",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 54,
+      "commentsConflict": 5,
+      "rawMissing": 1,
+      "autoMapped": 1,
+      "mappedExact": 1,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 2
+    },
+    {
+      "year": 2026,
+      "semester": "SU26",
+      "examId": "su26_3",
+      "examName": "HCM202 - SU26 - Text (Partial)",
+      "sourceFolder": "hcm/su26/3",
+      "total": 31,
+      "officialLabel": 0,
+      "comments": 0,
+      "commentsConflict": 0,
+      "rawMissing": 31,
+      "autoMapped": 21,
+      "mappedExact": 18,
+      "mappedFuzzy": 3,
+      "optionMismatch": 0,
+      "stillMissing": 10,
+      "crossConflicts": 0
+    },
+    {
+      "year": 2026,
+      "semester": "SU26",
+      "examId": "su26_b5",
+      "examName": "HCM202 - SU26 - B5 - FE",
+      "sourceFolder": "hcm/fa26/3",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 59,
+      "commentsConflict": 1,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 1
+    },
+    {
+      "year": 2026,
+      "semester": "FA26",
+      "examId": "fa26_1",
+      "examName": "HCM202_FA26_RE_412047",
+      "sourceFolder": "hcm/fa26/1",
+      "total": 60,
+      "officialLabel": 0,
+      "comments": 30,
+      "commentsConflict": 0,
+      "rawMissing": 30,
+      "autoMapped": 14,
+      "mappedExact": 14,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 16,
+      "crossConflicts": 0
+    },
+    {
+      "year": 2026,
+      "semester": "FA26",
+      "examId": "fa26_2",
+      "examName": "HCM202_FA26_C2_FE_146761",
+      "sourceFolder": "hcm/fa26/2",
+      "total": 60,
+      "officialLabel": 60,
+      "comments": 0,
+      "commentsConflict": 0,
+      "rawMissing": 0,
+      "autoMapped": 0,
+      "mappedExact": 0,
+      "mappedFuzzy": 0,
+      "optionMismatch": 0,
+      "stillMissing": 0,
+      "crossConflicts": 3
+    }
+  ],
+  "overlapMatrix": {
+    "sp25_1": {
+      "sp25_1": 60,
+      "su25_1": 6,
+      "su25_2": 9,
+      "fa25_1": 9,
+      "sp26_1": 7,
+      "su26_1": 5,
+      "su26_2": 10,
+      "su26_3": 4,
+      "su26_b5": 7,
+      "fa26_1": 5,
+      "fa26_2": 6
+    },
+    "su25_1": {
+      "sp25_1": 6,
+      "su25_1": 60,
+      "su25_2": 8,
+      "fa25_1": 9,
+      "sp26_1": 11,
+      "su26_1": 13,
+      "su26_2": 9,
+      "su26_3": 0,
+      "su26_b5": 5,
+      "fa26_1": 6,
+      "fa26_2": 12
+    },
+    "su25_2": {
+      "sp25_1": 9,
+      "su25_1": 8,
+      "su25_2": 59,
+      "fa25_1": 4,
+      "sp26_1": 6,
+      "su26_1": 7,
+      "su26_2": 6,
+      "su26_3": 5,
+      "su26_b5": 8,
+      "fa26_1": 8,
+      "fa26_2": 13
+    },
+    "fa25_1": {
+      "sp25_1": 9,
+      "su25_1": 9,
+      "su25_2": 4,
+      "fa25_1": 60,
+      "sp26_1": 6,
+      "su26_1": 13,
+      "su26_2": 5,
+      "su26_3": 3,
+      "su26_b5": 7,
+      "fa26_1": 9,
+      "fa26_2": 8
+    },
+    "sp26_1": {
+      "sp25_1": 7,
+      "su25_1": 11,
+      "su25_2": 6,
+      "fa25_1": 6,
+      "sp26_1": 60,
+      "su26_1": 0,
+      "su26_2": 0,
+      "su26_3": 0,
+      "su26_b5": 1,
+      "fa26_1": 6,
+      "fa26_2": 6
+    },
+    "su26_1": {
+      "sp25_1": 5,
+      "su25_1": 13,
+      "su25_2": 7,
+      "fa25_1": 13,
+      "sp26_1": 0,
+      "su26_1": 60,
+      "su26_2": 0,
+      "su26_3": 0,
+      "su26_b5": 0,
+      "fa26_1": 7,
+      "fa26_2": 12
+    },
+    "su26_2": {
+      "sp25_1": 10,
+      "su25_1": 9,
+      "su25_2": 6,
+      "fa25_1": 5,
+      "sp26_1": 0,
+      "su26_1": 0,
+      "su26_2": 60,
+      "su26_3": 10,
+      "su26_b5": 0,
+      "fa26_1": 7,
+      "fa26_2": 8
+    },
+    "su26_3": {
+      "sp25_1": 4,
+      "su25_1": 0,
+      "su25_2": 5,
+      "fa25_1": 3,
+      "sp26_1": 0,
+      "su26_1": 0,
+      "su26_2": 10,
+      "su26_3": 31,
+      "su26_b5": 7,
+      "fa26_1": 4,
+      "fa26_2": 2
+    },
+    "su26_b5": {
+      "sp25_1": 7,
+      "su25_1": 5,
+      "su25_2": 8,
+      "fa25_1": 7,
+      "sp26_1": 1,
+      "su26_1": 0,
+      "su26_2": 0,
+      "su26_3": 7,
+      "su26_b5": 60,
+      "fa26_1": 6,
+      "fa26_2": 6
+    },
+    "fa26_1": {
+      "sp25_1": 5,
+      "su25_1": 6,
+      "su25_2": 8,
+      "fa25_1": 9,
+      "sp26_1": 6,
+      "su26_1": 7,
+      "su26_2": 7,
+      "su26_3": 4,
+      "su26_b5": 6,
+      "fa26_1": 60,
+      "fa26_2": 1
+    },
+    "fa26_2": {
+      "sp25_1": 6,
+      "su25_1": 12,
+      "su25_2": 13,
+      "fa25_1": 8,
+      "sp26_1": 6,
+      "su26_1": 12,
+      "su26_2": 8,
+      "su26_3": 2,
+      "su26_b5": 6,
+      "fa26_1": 1,
+      "fa26_2": 60
+    }
+  },
+  "crossExamConflicts": [
+    {
+      "clusterId": "C032",
+      "question": "Tư tưởng Hồ Chí Minh về cách mạng Việt Nam được hình thành về cơ bản trong thời kỳ nào?",
+      "variants": [
+        {
+          "sig": "tu 1920 den 1930",
+          "texts": [
+            "Từ 1920 đến 1930"
+          ],
+          "sources": [
+            {
+              "uid": "fa26_2#Q15",
+              "examId": "fa26_2",
+              "qNum": 15,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "official_label",
+              "commentVotes": []
+            },
+            {
+              "uid": "su26_2#Q12",
+              "examId": "su26_2",
+              "qNum": 12,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "B",
+                "B",
+                "B",
+                "B"
+              ]
+            }
+          ]
+        },
+        {
+          "sig": "tu 1921 den 1930",
+          "texts": [
+            "Từ 1921 đến 1930"
+          ],
+          "sources": [
+            {
+              "uid": "sp25_1#Q32",
+              "examId": "sp25_1",
+              "qNum": 32,
+              "answers": [
+                "C"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "C",
+                "C",
+                "C",
+                "C",
+                "C"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clusterId": "C104",
+      "question": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là:",
+      "variants": [
+        {
+          "sig": "lien minh cong nong",
+          "texts": [
+            "Liên minh công-nông"
+          ],
+          "sources": [
+            {
+              "uid": "fa26_2#Q38",
+              "examId": "fa26_2",
+              "qNum": 38,
+              "answers": [
+                "A"
+              ],
+              "answerSource": "official_label",
+              "commentVotes": []
+            }
+          ]
+        },
+        {
+          "sig": "lien minh cong nong lao dong tri oc",
+          "texts": [
+            "Liên minh công-nông, lao động trí óc"
+          ],
+          "sources": [
+            {
+              "uid": "su26_2#Q42",
+              "examId": "su26_2",
+              "qNum": 42,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "B",
+                "B",
+                "B",
+                "B"
+              ]
+            },
+            {
+              "uid": "su25_2#Q48",
+              "examId": "su25_2",
+              "qNum": 48,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "B",
+                "B",
+                "B"
+              ]
+            },
+            {
+              "uid": "su25_1#Q50",
+              "examId": "su25_1",
+              "qNum": 50,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "comments_conflict",
+              "commentVotes": [
+                "B",
+                "C",
+                "B",
+                "B",
+                "C"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clusterId": "C125",
+      "question": "Trong tư tưởng Hồ Chí Minh về cách mạng Việt Nam được xem là gì?",
+      "variants": [
+        {
+          "sig": "mot he thong quan diem toan dien va sau sac ve cach mang viet nam",
+          "texts": [
+            "Một hệ thống quan điểm toàn diện và sâu sắc về cách mạng Việt Nam"
+          ],
+          "sources": [
+            {
+              "uid": "su26_1#Q1",
+              "examId": "su26_1",
+              "qNum": 1,
+              "answers": [
+                "D"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "uid": "fa25_1#Q20",
+              "examId": "fa25_1",
+              "qNum": 20,
+              "answers": [
+                "D"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "D",
+                "D"
+              ]
+            }
+          ]
+        },
+        {
+          "sig": "mot he thong cac quan diem sau sac ve cach mang viet nam",
+          "texts": [
+            "Một hệ thống các quan điểm sâu sắc về cách mạng Việt Nam"
+          ],
+          "sources": [
+            {
+              "uid": "su25_2#Q18",
+              "examId": "su25_2",
+              "qNum": 18,
+              "answers": [
+                "D"
+              ],
+              "answerSource": "comments_conflict",
+              "commentVotes": [
+                "D",
+                "D",
+                "A"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clusterId": "C140",
+      "question": "Chọn phương án trả lời đúng với một trong những giai đoạn hình thành và phát triển tư tưởng Hồ Chí Minh?",
+      "variants": [
+        {
+          "sig": "tu nam 1911 1920 thoi ky hinh thanh tu tuong yeu nuoc chi huong cuu nuoc",
+          "texts": [
+            "Từ năm 1911 - 1920: Thời kỳ hình thành tư tưởng yêu nước, chí hướng cứu nước"
+          ],
+          "sources": [
+            {
+              "uid": "fa26_2#Q13",
+              "examId": "fa26_2",
+              "qNum": 13,
+              "answers": [
+                "C"
+              ],
+              "answerSource": "official_label",
+              "commentVotes": []
+            }
+          ]
+        },
+        {
+          "sig": "tu nam 1921 1930 thoi ky hinh thanh co ban tu tuong ve con duong cach mang viet nam",
+          "texts": [
+            "Từ năm 1921 - 1930: Thời kỳ hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam"
+          ],
+          "sources": [
+            {
+              "uid": "su26_b5#Q4",
+              "examId": "su26_b5",
+              "qNum": 4,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "B",
+                "B",
+                "B",
+                "B",
+                "B"
+              ]
+            },
+            {
+              "uid": "su25_2#Q37",
+              "examId": "su25_2",
+              "qNum": 37,
+              "answers": [
+                "B"
+              ],
+              "answerSource": "comments",
+              "commentVotes": [
+                "B",
+                "B",
+                "B",
+                "B"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intraImageConflicts": [
+    {
+      "uid": "sp25_1#Q21",
+      "sourceFile": "Screenshot 2026-12-04 151154.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "B",
+        "A",
+        "A"
+      ],
+      "question": "Nguyên tắc cơ bản nào sau đây cần phải quán triệt trong nghiên cứu tư tưởng Hồ Chí Minh?",
+      "notes": "Gốc đề chỉ có 3 phương án A, B, C; Comments split: 3x A vs 1x B"
+    },
+    {
+      "uid": "sp25_1#Q22",
+      "sourceFile": "Screenshot 2026-12-04 151158.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "C",
+        "B",
+        "B",
+        "A"
+      ],
+      "question": "Theo Hồ Chí Minh, đánh giá cán bộ cần phải như thế nào?",
+      "notes": "Comments split: 2x B vs 1x C vs 1x A (plus 1 comment asking 'hả thế B hay C'; earlier comments collapsed)"
+    },
+    {
+      "uid": "su25_1#Q6",
+      "sourceFile": "Screenshot 2026-12-04 145423.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "A",
+        "B"
+      ],
+      "question": "Hồ Chí Minh ví chủ nghĩa dân tộc như:",
+      "notes": "Gốc đề chỉ có 3 phương án A, B, C. Comments split: 2x B (anhduc13092004, dfcxafa) vs 1x A (Minhiji)"
+    },
+    {
+      "uid": "su25_1#Q17",
+      "sourceFile": "Screenshot 2026-12-04 145517.png",
+      "answers": [
+        "A",
+        "D"
+      ],
+      "commentVotes": [
+        "A",
+        "D"
+      ],
+      "question": "Nguyên tắc cơ bản trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+      "notes": "Gốc đề lặp từ 'giữa giữa' ở phương án A. Comments split: 1x A (Hiee) vs 1x D (Truongwf)"
+    },
+    {
+      "uid": "su25_1#Q20",
+      "sourceFile": "Screenshot 2026-12-04 145530.png",
+      "answers": [
+        "C"
+      ],
+      "commentVotes": [
+        "C",
+        "D",
+        "C",
+        "C"
+      ],
+      "question": "Nội dung nào không đúng về giá trị lý luận và thực tiễn của Tư tưởng Hồ Chí Minh về vấn đề dân tộc và cách mạng giải phóng dân tộc?",
+      "notes": "Comments split: 3x C (Hiee, Anh Tuấn, kkkk) vs 1x D (ko donate)"
+    },
+    {
+      "uid": "su25_1#Q24",
+      "sourceFile": "Screenshot 2026-12-04 145548.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "D",
+        "A",
+        "A"
+      ],
+      "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam vừa là người lãnh đạo, vừa là người đầy tớ trung thành của nhân dân, Đảng phải chăm lo mối quan hệ giữa Đảng với dân là nhằm mục đích gì?",
+      "notes": "Comments split: 3x A vs 1x D"
+    },
+    {
+      "uid": "su25_1#Q37",
+      "sourceFile": "Screenshot 2026-12-04 145648.png",
+      "answers": [
+        "C"
+      ],
+      "commentVotes": [
+        "A",
+        "C",
+        "C",
+        "C",
+        "C"
+      ],
+      "question": "Nguồn gốc nào sau đây quyết định nhất tư tưởng Hồ Chí Minh?",
+      "notes": "Comments split: 4x C vs 1x A"
+    },
+    {
+      "uid": "su25_1#Q50",
+      "sourceFile": "Screenshot 2026-12-04 145749.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "C",
+        "B",
+        "B",
+        "C"
+      ],
+      "question": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là:",
+      "notes": "Comments split: 3x B vs 2x C"
+    },
+    {
+      "uid": "su25_2#Q17",
+      "sourceFile": "Screenshot 2026-12-04 150355.png",
+      "answers": [
+        "C"
+      ],
+      "commentVotes": [
+        "A",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "question": "Theo quan điểm của Đảng Cộng sản Việt Nam tại Đại hội đại biểu toàn quốc lần thứ VII, Tư tưởng Hồ Chí Minh là gì?",
+      "notes": "Comments split: 3x C vs 2x A"
+    },
+    {
+      "uid": "su25_2#Q18",
+      "sourceFile": "Screenshot 2026-12-04 150359.png",
+      "answers": [
+        "D"
+      ],
+      "commentVotes": [
+        "D",
+        "D",
+        "A"
+      ],
+      "question": "Trong tư tưởng Hồ Chí Minh về cách mạng Việt Nam được xem là gì?",
+      "notes": "Comments split: 2x D vs 1x A"
+    },
+    {
+      "uid": "su25_2#Q38",
+      "sourceFile": "Screenshot 2026-12-04 150519.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "B",
+        "A",
+        "B"
+      ],
+      "question": "Đối tượng chủ yếu của tư tưởng Hồ Chí Minh là gì?",
+      "notes": "Comments split: 3x B vs 1x A"
+    },
+    {
+      "uid": "su25_2#Q43",
+      "sourceFile": "Screenshot 2026-12-04 150540.png",
+      "answers": [
+        "C"
+      ],
+      "commentVotes": [
+        "B",
+        "C",
+        "C",
+        "C",
+        "C"
+      ],
+      "question": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc phải biến thành sức mạnh vật chất, trở thành lực lượng vật chất có tổ chức. Tổ chức đó chính là:",
+      "notes": "Comments split: 4x C vs 1x B"
+    },
+    {
+      "uid": "su25_2#Q54",
+      "sourceFile": "Screenshot 2026-12-04 150627.png",
+      "answers": [
+        "A",
+        "D"
+      ],
+      "commentVotes": [
+        "A",
+        "D",
+        "A",
+        "D",
+        "B"
+      ],
+      "question": "Luận điểm sáng tạo của Hồ Chí Minh về cách mạng thuộc địa dựa trên cơ sở nào?",
+      "notes": "Comments split (tied): 2x A vs 2x D vs 1x B"
+    },
+    {
+      "uid": "su25_2#Q59",
+      "sourceFile": "Screenshot 2026-12-04 150650.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "B",
+        "A",
+        "A",
+        "A"
+      ],
+      "question": "Trong mối quan hệ giữa văn hóa, kinh tế, chính trị, Hồ Chí Minh coi chế độ chính trị và nền kinh tế có quan hệ như thế nào đến văn hóa?",
+      "notes": "Comments split: 3x A vs 1x B"
+    },
+    {
+      "uid": "su25_2#Q60",
+      "sourceFile": "Screenshot 2026-12-04 150655.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "D",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "question": "Theo Hồ Chí Minh đối tượng cơ bản của cách mạng thuộc địa là ai?",
+      "notes": "Comments split: 4x A vs 1x D"
+    },
+    {
+      "uid": "fa25_1#Q8",
+      "sourceFile": "Screenshot 2026-12-04 140346.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "C",
+        "A",
+        "A",
+        "A"
+      ],
+      "question": "Hồ Chí Minh cho rằng khuyết điểm của thanh niên là gì?",
+      "notes": "Comments split: 4x A vs 1x C"
+    },
+    {
+      "uid": "fa25_1#Q29",
+      "sourceFile": "Screenshot 2026-12-04 140641.png",
+      "answers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "commentVotes": [
+        "B",
+        "C",
+        "ABC",
+        "ABC",
+        "ABC"
+      ],
+      "question": "Theo Hồ Chí Minh, Đảng lãnh đạo Nhà nước bằng các phương thức nào?",
+      "notes": "Comments split: 3x ABC vs 1x B, 1x C (older comments collapsed); image has no explicit Choose count label"
+    },
+    {
+      "uid": "fa25_1#Q53",
+      "sourceFile": "Screenshot 2026-12-04 140843.png",
+      "answers": [
+        "C"
+      ],
+      "commentVotes": [
+        "C",
+        "A",
+        "C",
+        "C",
+        "C"
+      ],
+      "question": "Hồ Chí Minh vạch ra mâu thuẫn cơ bản của cách mạng dân tộc thuộc địa là gì?",
+      "notes": "Comments split: 4x C vs 1x A"
+    },
+    {
+      "uid": "fa25_1#Q57",
+      "sourceFile": "Screenshot 2026-12-04 140859.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "D",
+        "B"
+      ],
+      "question": "Hồ Chí Minh cho rằng cách mạng giải phóng dân tộc cần tiến hành bởi con đường nào?",
+      "notes": "Comments split: 2x B vs 1x D"
+    },
+    {
+      "uid": "sp26_1#Q26",
+      "sourceFile": "Screenshot 2026-12-04 135946.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "A",
+        "A",
+        "B",
+        "A"
+      ],
+      "question": "Hồ Chí Minh cho rằng xây dựng văn hóa mới trước hết cần phải làm gì?",
+      "notes": "Comments split: 4x A vs 1x B"
+    },
+    {
+      "uid": "sp26_1#Q40",
+      "sourceFile": "Screenshot 2026-12-04 140042.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "A",
+        "D",
+        "A",
+        "D"
+      ],
+      "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam vừa là người lãnh đạo, vừa là người đầy tớ trung thành của nhân dân, Đảng phải chăm lo mối quan hệ giữa Đảng với dân là nhằm mục đích gì?",
+      "notes": "Comments split: 3x A vs 2x D"
+    },
+    {
+      "uid": "su26_1#Q13",
+      "sourceFile": "Screenshot 2026-12-04 134049.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "C",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "question": "Hồ Chí Minh được coi là linh hồn của cuộc kháng chiến chống Pháp trong giai đoạn nào?",
+      "notes": "Comments split: 4x A vs 1x C"
+    },
+    {
+      "uid": "su26_1#Q15",
+      "sourceFile": "Screenshot 2026-12-04 134059.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "A",
+        "A",
+        "A",
+        "C"
+      ],
+      "question": "Cụ Hoàng Thị Loan đã có đức tính gì ảnh hưởng tới Hồ Chí Minh?",
+      "notes": "Comments split: 4x A vs 1x C"
+    },
+    {
+      "uid": "su26_2#Q17",
+      "sourceFile": "Screenshot 2026-12-04 134831.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "A",
+        "C",
+        "A"
+      ],
+      "question": "Hồ Chí Minh vạch ra lực lượng cách mạng giải phóng dân tộc:",
+      "notes": "Gốc đề chỉ có 3 phương án A, B, C; Comments split: 3x A vs 1x C"
+    },
+    {
+      "uid": "su26_2#Q24",
+      "sourceFile": "Screenshot 2026-12-04 134913.png",
+      "answers": [
+        "C"
+      ],
+      "commentVotes": [
+        "C",
+        "C",
+        "C",
+        "D",
+        "C"
+      ],
+      "question": "Hồ Chí Minh khẳng định: “Chính vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam”. Luận điểm này được trích trong tác phẩm nào?",
+      "notes": "Comments split: 4x C vs 1x D (adrenaline ghi 'đảng cách mệnh : ...')"
+    },
+    {
+      "uid": "su26_2#Q35",
+      "sourceFile": "Screenshot 2026-12-04 135024.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "B",
+        "B",
+        "A",
+        "B"
+      ],
+      "question": "Đối với Hồ Chí Minh, toàn dân tộc chỉ trở thành lực lượng to lớn, có sức mạnh vô địch khi được tập hợp, tổ chức lại thành một khối vững chắc, được giác ngộ về mục tiêu chiến đấu chung và hoạt động theo:",
+      "notes": "Gốc đề chỉ có 3 phương án A, B, C. Comments split: 4x B vs 1x A"
+    },
+    {
+      "uid": "su26_2#Q47",
+      "sourceFile": "Screenshot 2026-12-04 135114.png",
+      "answers": [
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "B",
+        "B",
+        "B",
+        "A"
+      ],
+      "question": "Trong những nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ cộng hòa, khi nói về vấn đề thứ hai - nạn dốt, Hồ Chí Minh đã đề nghị mở một chiến dịch gì?",
+      "notes": "Comments split: 4x B vs 1x A"
+    },
+    {
+      "uid": "su26_2#Q60",
+      "sourceFile": "Screenshot 2026-12-04 135213.png",
+      "answers": [
+        "A"
+      ],
+      "commentVotes": [
+        "A",
+        "A",
+        "A",
+        "C",
+        "A"
+      ],
+      "question": "Hồ Chí Minh bắt đầu quan tâm đến khẩu hiệu “Tự do - Bình đẳng - Bác ái” của Đại Cách mạng Pháp từ khi nào?",
+      "notes": "Comments split: 4x A vs 1x C (adrenaline cites trường Dục Thanh)"
+    },
+    {
+      "uid": "su26_b5#Q25",
+      "sourceFile": "Screenshot 2026-12-04 133517.png",
+      "answers": [
+        "A",
+        "B"
+      ],
+      "commentVotes": [
+        "B",
+        "A",
+        "B",
+        "A"
+      ],
+      "question": "Theo Hồ Chí Minh, để kiểm soát quyền lực nhà nước trước tiên cần phải làm gì?",
+      "notes": "Comments split: 2x A vs 2x B (5th comment text cut off at bottom)"
+    }
+  ],
+  "stillMissingList": [
+    {
+      "uid": "su26_3#Q17",
+      "examId": "su26_3",
+      "qNum": 17,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Lựa chọn nào là đúng nhất theo tư tưởng Hồ Chí Minh, động lực của chủ nghĩa xã hội gồm:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Động lực tinh thần và bên ngoài"
+        },
+        {
+          "id": "B",
+          "text": "Động lực vật chất và bên trong"
+        },
+        {
+          "id": "C",
+          "text": "Động lực vật chất và tinh thần, nội sinh và ngoại sinh"
+        },
+        {
+          "id": "D",
+          "text": "Động lực tinh thần và nội sinh"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q31",
+      "examId": "su26_3",
+      "qNum": 31,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Lực lượng làm nền tảng cho khối đại đoàn kết dân tộc theo tư tưởng Hồ Chí Minh là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Công nhân"
+        },
+        {
+          "id": "B",
+          "text": "Công nhân, nông dân"
+        },
+        {
+          "id": "C",
+          "text": "Học trò, nhà buôn"
+        },
+        {
+          "id": "D",
+          "text": "Công nhân, nông dân, lao động trí óc"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q32",
+      "examId": "su26_3",
+      "qNum": 32,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phục vụ nhân dân"
+        },
+        {
+          "id": "B",
+          "text": "Phục vụ cách mạng"
+        },
+        {
+          "id": "C",
+          "text": "Phục vụ tổ quốc"
+        },
+        {
+          "id": "D",
+          "text": "Phục vụ xã hội"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q34",
+      "examId": "su26_3",
+      "qNum": 34,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Nội dung lớn trong xây dựng nguyên tắc đoàn kết quốc tế của Hồ Chí Minh là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đoàn kết trên cơ sở thống nhất mục tiêu, và lợi ích chính trị, có tình"
+        },
+        {
+          "id": "B",
+          "text": "Đoàn kết trên cơ sở dân chủ"
+        },
+        {
+          "id": "C",
+          "text": "Hợp tác quốc tế trên cơ sở có tính toàn vẹn lãnh thổ"
+        },
+        {
+          "id": "D",
+          "text": "Kết hợp sức mạnh dân tộc và sức mạnh thời đại"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q36",
+      "examId": "su26_3",
+      "qNum": 36,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Hồ Chí Minh nhấn mạnh mục đích của Đảng Lao động Việt Nam là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liên kết toàn dân, chống giặc ngoại xâm"
+        },
+        {
+          "id": "B",
+          "text": "Đoàn kết đoàn kết đại đoàn kết"
+        },
+        {
+          "id": "C",
+          "text": "Đoàn kết toàn dân, phụng sự tổ quốc"
+        },
+        {
+          "id": "D",
+          "text": "Đoàn kết dân tộc, phụng sự tổ quốc"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q52",
+      "examId": "su26_3",
+      "qNum": 52,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Hãy chọn phương án đúng nhất: Hồ Chí Minh luôn nhấn mạnh việc: thực hành dân chủ, mà trước hết là dân chủ:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong nhân dân"
+        },
+        {
+          "id": "B",
+          "text": "Trong nội bộ Đảng"
+        },
+        {
+          "id": "C",
+          "text": "Trong Nhà nước"
+        },
+        {
+          "id": "D",
+          "text": "Trong giai cấp công nhân"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q54",
+      "examId": "su26_3",
+      "qNum": 54,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Trong Tư tưởng Hồ Chí Minh nhà nước thượng tôn pháp luật quản lý đất nước bằng:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiến pháp và Pháp luật"
+        },
+        {
+          "id": "B",
+          "text": "Pháp luật"
+        },
+        {
+          "id": "C",
+          "text": "Hiến pháp"
+        },
+        {
+          "id": "D",
+          "text": "Quốc hội"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q55",
+      "examId": "su26_3",
+      "qNum": 55,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 3,
+      "question": "Theo Hồ Chí Minh, văn hóa phải sửa đổi được những thói xấu nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tham nhũng"
+        },
+        {
+          "id": "B",
+          "text": "Lười biếng"
+        },
+        {
+          "id": "C",
+          "text": "Phù hoa, xa xỉ"
+        },
+        {
+          "id": "D",
+          "text": "Tâm lý tiểu nông"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q58",
+      "examId": "su26_3",
+      "qNum": 58,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Đâu là một trong những chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trung với vua, hiếu với cha mẹ"
+        },
+        {
+          "id": "B",
+          "text": "Trung với nước, hiếu với dân"
+        },
+        {
+          "id": "C",
+          "text": "Trung thành với mẫu quốc"
+        },
+        {
+          "id": "D",
+          "text": "Nêu cao chủ nghĩa cá nhân"
+        }
+      ]
+    },
+    {
+      "uid": "su26_3#Q59",
+      "examId": "su26_3",
+      "qNum": 59,
+      "sourceFile": "text.txt",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Lựa chọn cụm từ đúng điền vào chỗ trống: \"Hồ Chí Minh cho rằng, đối với các dân tộc phương Đông......, thể hiện đúng đạo đức cách mạng của mình, mỗi con người có vai trò vô cùng......\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giàu tình cảm, trọng đòi yêu, quan trọng"
+        },
+        {
+          "id": "B",
+          "text": "Giàu tình cảm, trọng tình nghĩa, quan trọng"
+        },
+        {
+          "id": "C",
+          "text": "Giàu tình cảm, trọng tình nghĩa, ý nghĩa"
+        },
+        {
+          "id": "D",
+          "text": "Giàu cảm xúc, trọng tình nghĩa, ý nghĩa"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q33",
+      "examId": "fa26_1",
+      "qNum": 33,
+      "sourceFile": "Screenshot 2026-12-04 130634.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Tư tưởng Hồ Chí Minh hình thành trên cơ sở nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vận dụng và phát triển sáng tạo chủ nghĩa Mác- Lênin"
+        },
+        {
+          "id": "B",
+          "text": "Tiếp thu toàn bộ chủ nghĩa Mác-Lênin"
+        },
+        {
+          "id": "C",
+          "text": "Tiếp thu một bộ phận của chủ nghĩa Mác-Lênin"
+        },
+        {
+          "id": "D",
+          "text": "Vận dụng hoàn toàn chủ nghĩa Mác - Lênin vào hoàn cảnh của Việt Nam"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q34",
+      "examId": "fa26_1",
+      "qNum": 34,
+      "sourceFile": "Screenshot 2026-12-04 130647.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Hồ Chí Minh coi lý luận là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nền tảng của xã hội Việt Nam"
+        },
+        {
+          "id": "B",
+          "text": "Một hệ tư tưởng tiến bộ"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống học thuyết của Mác - Ăngghen và nền tảng lý thuyết vô sản"
+        },
+        {
+          "id": "D",
+          "text": "Đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc đấu tranh để xem xét, so sánh và thành kết luận"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q35",
+      "examId": "fa26_1",
+      "qNum": 35,
+      "sourceFile": "Screenshot 2026-12-04 130651.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Khái niệm: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả sự vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa của nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi” được đề cập ở Đại hội nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đại hội X"
+        },
+        {
+          "id": "B",
+          "text": "Đại hội XI"
+        },
+        {
+          "id": "C",
+          "text": "Đại hội XII"
+        },
+        {
+          "id": "D",
+          "text": "Đại hội XIII"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q38",
+      "examId": "fa26_1",
+      "qNum": 38,
+      "sourceFile": "Screenshot 2026-12-04 130703.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Trong tác phẩm Đường cách mệnh (Năm 1927) Hồ Chí Minh khẳng định: Cách mạng “Trước hết phải có ... , để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi. Đảng có vững cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy”. Điền từ vào chỗ trống.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảng cách mệnh"
+        },
+        {
+          "id": "B",
+          "text": "Đảng Cộng sản"
+        },
+        {
+          "id": "C",
+          "text": "Đảng"
+        },
+        {
+          "id": "D",
+          "text": "Đảng Cộng sản Việt Nam"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q42",
+      "examId": "fa26_1",
+      "qNum": 42,
+      "sourceFile": "Screenshot 2026-12-04 130719.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Cuộc Tổng tuyển cử được tiến hành thắng lợi với chế độ phổ thông đầu phiếu được diễn ra vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6/1947"
+        },
+        {
+          "id": "B",
+          "text": "1/6/1946"
+        },
+        {
+          "id": "C",
+          "text": "6/1/1945"
+        },
+        {
+          "id": "D",
+          "text": "6/1/1946"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q43",
+      "examId": "fa26_1",
+      "qNum": 43,
+      "sourceFile": "Screenshot 2026-12-04 130723.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "“Tôi mong rằng Đảng ta sẽ ra sức hoạt động, góp phần đắc lực khôi phục lại khối đoàn kết giữa các đảng anh em trên nền tảng chủ nghĩa Mác - Lê nin và ..., có lý có tình”. Đâu là cụm từ còn thiếu trong dấu [...]?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chủ nghĩa quốc tế vô sản"
+        },
+        {
+          "id": "B",
+          "text": "Chủ nghĩa quốc tế của giai cấp công nhân"
+        },
+        {
+          "id": "C",
+          "text": "Chủ nghĩa quốc tế trong sáng"
+        },
+        {
+          "id": "D",
+          "text": "Tinh thần bốn phương vô sản đều là anh em"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q44",
+      "examId": "fa26_1",
+      "qNum": 44,
+      "sourceFile": "Screenshot 2026-12-04 130726.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "“Người cách mạng phải có ... làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”. Đâu là cụm từ còn thiếu trong dấu [...]?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lý luận cách mạng"
+        },
+        {
+          "id": "B",
+          "text": "Tinh thần cách mạng"
+        },
+        {
+          "id": "C",
+          "text": "Nhiệt tình cách mạng"
+        },
+        {
+          "id": "D",
+          "text": "Đạo đức cách mạng"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q45",
+      "examId": "fa26_1",
+      "qNum": 45,
+      "sourceFile": "Screenshot 2026-12-04 130731.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Theo Hồ Chí Minh: Con người có tính xã hội, là con người xã hội, thành viên của một cộng đồng xã hội. Được hiểu là?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan niệm của Hồ Chí Minh về con người."
+        },
+        {
+          "id": "B",
+          "text": "Quan điểm của Hồ Chí Minh về vai trò của con người."
+        },
+        {
+          "id": "C",
+          "text": "Quan điểm của Hồ Chí Minh về xây dựng con người."
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng và phát triển văn hóa con người."
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q46",
+      "examId": "fa26_1",
+      "qNum": 46,
+      "sourceFile": "Screenshot 2026-12-04 130736.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Theo Hồ Chí Minh: Con người là động lực của cách mạng, con người là vốn quý nhất, động lực, nhân tố “...” của sự nghiệp cách mạng. Dấu “...” là phương án nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quyết định thắng lợi."
+        },
+        {
+          "id": "B",
+          "text": "Quan trọng thành công."
+        },
+        {
+          "id": "C",
+          "text": "Chủ yếu quyết định."
+        },
+        {
+          "id": "D",
+          "text": "Quyết định thành công."
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q47",
+      "examId": "fa26_1",
+      "qNum": 47,
+      "sourceFile": "Screenshot 2026-12-04 130739.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Đâu không phải là nhận định về văn hóa của Hồ Chí Minh",
+      "options": [
+        {
+          "id": "A",
+          "text": "“Dân ta phải biết sử ta, cho tường gốc tích nước nhà Việt Nam”"
+        },
+        {
+          "id": "B",
+          "text": "“Càng thấm nhuần chủ nghĩa Mác-Lênin càng phải coi trọng truyền thống tốt đẹp của cha ông”"
+        },
+        {
+          "id": "C",
+          "text": "“Mỗi dân tộc cần phải chăm lo đặc tính dân tộc mình trong nghệ thuật”"
+        },
+        {
+          "id": "D",
+          "text": "“Trị quốc, tất tiên tề kỳ gia”"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q48",
+      "examId": "fa26_1",
+      "qNum": 48,
+      "sourceFile": "Screenshot 2026-12-04 130744.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Cả cuộc đời Hồ Chí Minh chú trọng đến những điều gì trong văn hóa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chống giặc dốt, phát triển văn hóa, nâng cao dân trí"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển văn học nghệ thuật, mỗi nhà văn nhà thơ đều là một chiến sỹ"
+        },
+        {
+          "id": "C",
+          "text": "Phát triển tinh hoa văn hóa dân tộc"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả phương án trên"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q49",
+      "examId": "fa26_1",
+      "qNum": 49,
+      "sourceFile": "Screenshot 2026-12-04 130747.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Hồ Chí Minh thường xuyên chú trọng quan tâm giáo dục đạo đức, chăm lo rèn luyện đạo đức cho sinh viên. Người hằng mong muốn:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thanh niên phải có đức có tài"
+        },
+        {
+          "id": "B",
+          "text": "Thanh niên phải có tâm có tài"
+        },
+        {
+          "id": "C",
+          "text": "Thanh niên phải có tài có đức"
+        },
+        {
+          "id": "D",
+          "text": "Thanh niên phải có cả đức tài và tâm"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q50",
+      "examId": "fa26_1",
+      "qNum": 50,
+      "sourceFile": "Screenshot 2026-12-04 130751.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 3,
+      "question": "Xây dựng con người toàn diện thể hiện những khía cạnh nào dưới đây? (Chọn 3 phương án đúng)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có ý thức làm chủ, tinh thần tập thể XHCN và tư tưởng mình vì mọi người."
+        },
+        {
+          "id": "B",
+          "text": "Có lòng yêu nước nồng nàn, tinh thần quốc tế trong sáng."
+        },
+        {
+          "id": "C",
+          "text": "Lấy gương người tốt, việc tốt hằng ngày để giáo dục lẫn nhau."
+        },
+        {
+          "id": "D",
+          "text": "Có phương pháp làm việc khoa học, phong cách quần chúng, dân chủ, nêu gương."
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q52",
+      "examId": "fa26_1",
+      "qNum": 52,
+      "sourceFile": "Screenshot 2026-12-04 130757.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "“Suốt đời học tập đạo đức, tác phong của Người, bồi dưỡng phẩm chất cách mạng, không sợ gian khổ, không sợ hy sinh, rèn luyện mình thành những chiến sĩ trung thành với Đảng, với dân, xứng đáng là đồng chí, là học trò của Hồ Chủ tịch”. Lời khẳng định trên được nêu ra tại văn kiện nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diễn văn của Ban chấp hành Trung ương Đảng tại Lễ kỷ niệm 30 năm thành lập Đảng Cộng sản Việt Nam"
+        },
+        {
+          "id": "B",
+          "text": "Điếu văn của Ban Chấp hành Trung ương Đảng tại Lễ truy điệu Chủ tịch Hồ Chí Minh"
+        },
+        {
+          "id": "C",
+          "text": "Diễn văn của Ban Chấp hành Trung ương Đảng tại Lễ mừng đất nước thống nhất"
+        },
+        {
+          "id": "D",
+          "text": "Diễn văn của Ban Chấp hành Trung ương Đảng tại Lễ kỷ niệm 100 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q53",
+      "examId": "fa26_1",
+      "qNum": 53,
+      "sourceFile": "Screenshot 2026-12-04 130804.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Một trong những điều kiện để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội. Chọn đáp án đúng nhất là phương án nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiên định mục tiêu và con đường cách mạng mà Hồ Chí Minh đã xác định."
+        },
+        {
+          "id": "B",
+          "text": "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng."
+        },
+        {
+          "id": "C",
+          "text": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị."
+        },
+        {
+          "id": "D",
+          "text": "Phát huy sức mạnh dân chủ xã hội chủ nghĩa."
+        }
+      ]
+    },
+    {
+      "uid": "fa26_1#Q56",
+      "examId": "fa26_1",
+      "qNum": 56,
+      "sourceFile": "Screenshot 2026-12-04 130813.png",
+      "mappingStatus": "no_answered_sibling",
+      "mappedFrom": null,
+      "mappingDetail": "",
+      "chooseCount": 1,
+      "question": "Theo quan điểm của Hồ Chí Minh đối với một quốc gia, cần, kiệm, liêm, chính là thước đo sự giàu có về vật chất, vững mạnh về tinh thần. Quan điểm đó thể hiện điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự văn minh tiến bộ"
+        },
+        {
+          "id": "B",
+          "text": "Văn hóa cao"
+        },
+        {
+          "id": "C",
+          "text": "Truyền thống tốt đẹp"
+        },
+        {
+          "id": "D",
+          "text": "Văn hiến lâu đời"
+        }
+      ]
+    }
+  ],
+  "structuralAnomalies": {
+    "lessThanFourOptions": [
+      {
+        "uid": "sp25_1#Q6",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+      },
+      {
+        "uid": "sp25_1#Q9",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+      },
+      {
+        "uid": "sp25_1#Q13",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng:"
+      },
+      {
+        "uid": "sp25_1#Q21",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C; Comments split: 3x A vs 1x B",
+        "question": "Nguyên tắc cơ bản nào sau đây cần phải quán triệt trong nghiên cứu tư tưởng Hồ Chí Minh?"
+      },
+      {
+        "uid": "sp25_1#Q28",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Quan điểm nào sau đây thuộc vấn đề tiêu chuẩn cán bộ theo tư tưởng Hồ Chí Minh?"
+      },
+      {
+        "uid": "sp25_1#Q41",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Tư tưởng tôn giáo nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?"
+      },
+      {
+        "uid": "sp25_1#Q42",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng công tác cán bộ cần chú ý:"
+      },
+      {
+        "uid": "sp25_1#Q43",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Đối với Hồ Chí Minh, toàn dân tộc chỉ trở thành lực lượng to lớn, có sức mạnh vô địch khi được tập hợp, tổ chức lại thành một khối vững chắc, được giác ngộ về mục tiêu chiến đấu chung và hoạt động theo:"
+      },
+      {
+        "uid": "sp25_1#Q59",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, hòa bình là phương pháp cách mạng:"
+      },
+      {
+        "uid": "su25_1#Q3",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng:"
+      },
+      {
+        "uid": "su25_1#Q6",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C. Comments split: 2x B (anhduc13092004, dfcxafa) vs 1x A (Minhiji)",
+        "question": "Hồ Chí Minh ví chủ nghĩa dân tộc như:"
+      },
+      {
+        "uid": "su25_1#Q25",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh nhấn mạnh xây dựng nhà nước trong sạch vững mạnh cần phải:"
+      },
+      {
+        "uid": "su25_1#Q29",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam là Đảng:"
+      },
+      {
+        "uid": "su25_1#Q55",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, mục tiêu kinh tế của thời kỳ quá độ lên CNXH là:"
+      },
+      {
+        "uid": "su25_1#Q56",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng giải phóng dân tộc phải gắn liền với:"
+      },
+      {
+        "uid": "su25_2#Q2",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+      },
+      {
+        "uid": "su25_2#Q10",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng xây dựng con người mới xã hội chủ nghĩa trước hết phải:"
+      },
+      {
+        "uid": "su25_2#Q12",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng:"
+      },
+      {
+        "uid": "su25_2#Q13",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Khi nói về Hồ Chí Minh, báo Uruguay viết:"
+      },
+      {
+        "uid": "su25_2#Q24",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, kỷ cương, phép nước thời nào cũng luôn được đề cao và phải được áp dụng cho tất cả mọi người. Từ đó Người đưa ra yêu cầu:"
+      },
+      {
+        "uid": "su25_2#Q28",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh lưu ý:"
+      },
+      {
+        "uid": "su25_2#Q33",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của học thuyết Khổng Tử là gì?"
+      },
+      {
+        "uid": "su25_2#Q46",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Đâu là luận điểm sáng tạo của Hồ Chí Minh về vấn đề lãnh đạo của Đảng?"
+      },
+      {
+        "uid": "su25_2#Q51",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, nội dung nào không đúng để phát huy động lực con người?"
+      },
+      {
+        "uid": "su25_2#Q56",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, chủ nghĩa xã hội phải do:"
+      },
+      {
+        "uid": "sp26_1#Q55",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, vấn đề cốt lõi của cách mạng giải phóng dân tộc thuộc địa là:"
+      },
+      {
+        "uid": "sp26_1#Q56",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, mọi người phải hiểu và tuyệt đối chấp hành pháp luật, bất kể người đó giữ cương vị nào. Vì thần linh pháp quyền là:"
+      },
+      {
+        "uid": "su26_1#Q17",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng giải phóng dân tộc phải gắn liền với:"
+      },
+      {
+        "uid": "su26_1#Q18",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ còn tồn tại hình thức:"
+      },
+      {
+        "uid": "su26_1#Q54",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng văn hóa có tính:"
+      },
+      {
+        "uid": "su26_1#Q56",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng xây dựng con người mới xã hội chủ nghĩa trước hết phải:"
+      },
+      {
+        "uid": "su26_2#Q17",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C; Comments split: 3x A vs 1x C",
+        "question": "Hồ Chí Minh vạch ra lực lượng cách mạng giải phóng dân tộc:"
+      },
+      {
+        "uid": "su26_2#Q23",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng mọi Cán bộ, Đảng viên phải thực hiện nguyên tắc:"
+      },
+      {
+        "uid": "su26_2#Q29",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh nhấn mạnh tầm quan trọng của mặt trận như sau:"
+      },
+      {
+        "uid": "su26_2#Q35",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C. Comments split: 4x B vs 1x A",
+        "question": "Đối với Hồ Chí Minh, toàn dân tộc chỉ trở thành lực lượng to lớn, có sức mạnh vô địch khi được tập hợp, tổ chức lại thành một khối vững chắc, được giác ngộ về mục tiêu chiến đấu chung và hoạt động theo:"
+      },
+      {
+        "uid": "su26_3#Q21",
+        "optionCount": 3,
+        "notes": "Gốc text.txt thiếu phương án D",
+        "question": "Hồ Chí Minh nhấn mạnh tầm quan trọng của mặt trận như sau:"
+      },
+      {
+        "uid": "su26_b5#Q40",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng:"
+      },
+      {
+        "uid": "fa26_1#Q28",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Đối với Hồ Chí Minh, toàn dân tộc chỉ trở thành lực lượng to lớn, có sức mạnh vô địch khi được tập hợp, tổ chức lại thành một khối vững chắc, được giác ngộ về mục tiêu chiến đấu chung và hoạt động theo:"
+      },
+      {
+        "uid": "fa26_2#Q18",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, vấn đề cốt lõi của cách mạng giải phóng dân tộc thuộc địa là:"
+      },
+      {
+        "uid": "fa26_2#Q34",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam là Đảng:"
+      },
+      {
+        "uid": "fa26_2#Q45",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng:"
+      },
+      {
+        "uid": "fa26_2#Q58",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng:"
+      },
+      {
+        "uid": "fa26_2#Q59",
+        "optionCount": 3,
+        "notes": "Gốc đề chỉ có 3 phương án A, B, C",
+        "question": "Hồ Chí Minh cho rằng xây dựng con người mới xã hội chủ nghĩa trước hết phải:"
+      }
+    ],
+    "multiAnswer": [
+      {
+        "uid": "sp26_1#Q43",
+        "chooseCount": 3,
+        "answers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "effectiveAnswers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "question": "Theo Hồ Chí Minh, Đảng lãnh đạo Nhà nước bằng các phương thức nào?"
+      },
+      {
+        "uid": "su26_1#Q37",
+        "chooseCount": 2,
+        "answers": [
+          "A",
+          "B"
+        ],
+        "effectiveAnswers": [
+          "A",
+          "B"
+        ],
+        "question": "Theo Hồ Chí Minh, tại sao phải đoàn kết quốc tế? Lựa chọn 2 đáp án."
+      },
+      {
+        "uid": "su26_3#Q55",
+        "chooseCount": 3,
+        "answers": [],
+        "effectiveAnswers": [],
+        "question": "Theo Hồ Chí Minh, văn hóa phải sửa đổi được những thói xấu nào?"
+      },
+      {
+        "uid": "fa26_1#Q39",
+        "chooseCount": 3,
+        "answers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "effectiveAnswers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "question": "Trong Di chúc của Chủ tịch Hồ Chí Minh, Người đặt ra yêu cầu gì đối với cán bộ, đảng viên?"
+      },
+      {
+        "uid": "fa26_1#Q50",
+        "chooseCount": 3,
+        "answers": [],
+        "effectiveAnswers": [],
+        "question": "Xây dựng con người toàn diện thể hiện những khía cạnh nào dưới đây? (Chọn 3 phương án đúng)"
+      },
+      {
+        "uid": "fa26_2#Q40",
+        "chooseCount": 2,
+        "answers": [
+          "A",
+          "B"
+        ],
+        "effectiveAnswers": [
+          "A",
+          "B"
+        ],
+        "question": "Theo Hồ Chí Minh, tại sao phải đoàn kết quốc tế? Lựa chọn 2 đáp án."
+      }
+    ],
+    "withNotesCount": 103
+  },
+  "nearMissWarnings": [
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q6",
+      "b": "sp25_1#Q9",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q6",
+      "b": "su25_1#Q5",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q6",
+      "b": "fa25_1#Q10",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q6",
+      "b": "su26_1#Q49",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q6",
+      "b": "fa26_1#Q59",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q9",
+      "b": "su25_1#Q5",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q9",
+      "b": "su25_2#Q2",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q9",
+      "b": "fa25_1#Q10",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q9",
+      "b": "su26_1#Q49",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q9",
+      "b": "su26_2#Q43",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q9",
+      "b": "fa26_1#Q59",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_1#Q5",
+      "b": "su25_2#Q2",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_1#Q5",
+      "b": "su26_2#Q43",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_2#Q2",
+      "b": "fa25_1#Q10",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_2#Q2",
+      "b": "su26_1#Q49",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_2#Q2",
+      "b": "fa26_1#Q59",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa25_1#Q10",
+      "b": "su26_2#Q43",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_1#Q49",
+      "b": "su26_2#Q43",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_2#Q43",
+      "b": "fa26_1#Q59",
+      "matchedOpts": 0,
+      "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "sp25_1#Q13",
+      "b": "fa26_2#Q45",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng:"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_1#Q3",
+      "b": "fa26_2#Q45",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng:"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_2#Q12",
+      "b": "fa26_2#Q45",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng:"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_b5#Q40",
+      "b": "fa26_2#Q45",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng:"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa26_2#Q45",
+      "b": "fa26_2#Q58",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng:"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_1#Q1",
+      "b": "fa26_2#Q55",
+      "matchedOpts": 0,
+      "question": "Đâu là chức năng của văn hóa theo tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_1#Q44",
+      "b": "su26_3#Q32",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su25_2#Q42",
+      "b": "su26_3#Q32",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_2#Q37",
+      "b": "su26_3#Q32",
+      "matchedOpts": 0,
+      "question": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa25_1#Q41",
+      "b": "su26_2#Q41",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa25_1#Q41",
+      "b": "fa26_1#Q24",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa25_1#Q41",
+      "b": "fa26_2#Q36",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_1#Q38",
+      "b": "su26_2#Q41",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_1#Q38",
+      "b": "fa26_1#Q24",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_1#Q38",
+      "b": "fa26_2#Q36",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_2#Q41",
+      "b": "fa26_1#Q24",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "su26_2#Q41",
+      "b": "fa26_1#Q27",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa26_1#Q24",
+      "b": "fa26_1#Q27",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa26_1#Q24",
+      "b": "fa26_2#Q36",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    },
+    {
+      "type": "same_question_different_options",
+      "a": "fa26_1#Q27",
+      "b": "fa26_2#Q36",
+      "matchedOpts": 0,
+      "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?"
+    }
+  ]
+}

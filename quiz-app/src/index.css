@@ -1,6 +1,6 @@
 :root {
   --font-main: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  
+
   /* Light Theme (Frosted Mecha Light) */
   --bg-primary: #f4f6fb;
   --bg-secondary: #ffffff;
@@ -9,17 +9,17 @@
   --bg-card-hover: rgba(255, 255, 255, 0.95);
   --border-color: rgba(203, 213, 225, 0.8);
   --border-focus: #6366f1;
-  
+
   --text-main: #0f172a;
   --text-muted: #64748b;
   --text-sub: #334155;
-  
+
   /* Mecha Sci-Fi Color Palette */
   --primary: #4f46e5;
   --primary-hover: #4338ca;
   --primary-light: rgba(99, 102, 241, 0.12);
   --primary-border: rgba(99, 102, 241, 0.35);
-  
+
   --xp: #8b5cf6;
   --xp-light: rgba(139, 92, 246, 0.15);
   --xp-border: rgba(139, 92, 246, 0.4);
@@ -34,24 +34,24 @@
   --success-bg: rgba(236, 253, 245, 0.9);
   --success-border: #34d399;
   --success-text: #065f46;
-  
+
   --error: #ef4444;
   --error-bg: rgba(254, 242, 242, 0.9);
   --error-border: #f87171;
   --error-text: #991b1b;
-  
+
   --warning: #f59e0b;
   --warning-bg: rgba(255, 251, 235, 0.9);
   --warning-border: #fcd34d;
-  
+
   --bookmark: #eab308;
   --bookmark-bg: rgba(254, 252, 232, 0.85);
-  
+
   --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.06);
   --shadow-lg: 0 10px 24px -3px rgba(15, 23, 42, 0.12), 0 4px 8px -4px rgba(15, 23, 42, 0.08);
   --shadow-xl: 0 20px 30px -5px rgba(15, 23, 42, 0.15);
-  
+
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
@@ -67,11 +67,11 @@
   --bg-card-hover: rgba(27, 38, 64, 0.85);
   --border-color: rgba(56, 75, 112, 0.45);
   --border-focus: #818cf8;
-  
+
   --text-main: #f8fafc;
   --text-muted: #94a3b8;
   --text-sub: #cbd5e1;
-  
+
   --primary: #6366f1;
   --primary-hover: #4f46e5;
   --primary-light: rgba(99, 102, 241, 0.18);
@@ -86,24 +86,24 @@
   --streak-light: rgba(249, 115, 22, 0.18);
   --streak-border: rgba(249, 115, 22, 0.45);
   --streak-glow: rgba(249, 115, 22, 0.45);
-  
+
   --success: #10b981;
   --success-bg: rgba(16, 185, 129, 0.2);
   --success-border: #059669;
   --success-text: #6ee7b7;
-  
+
   --error: #ef4444;
   --error-bg: rgba(239, 68, 68, 0.2);
   --error-border: #dc2626;
   --error-text: #fca5a5;
-  
+
   --warning: #f59e0b;
   --warning-bg: rgba(245, 158, 11, 0.2);
   --warning-border: #d97706;
-  
+
   --bookmark: #facc15;
   --bookmark-bg: rgba(250, 204, 21, 0.18);
-  
+
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 6px 16px -2px rgba(0, 0, 0, 0.55);
   --shadow-lg: 0 12px 28px -3px rgba(0, 0, 0, 0.65);
@@ -119,7 +119,7 @@
 /* Body with Fixed Mecha Background & Cosmic Vignette Overlay */
 body {
   font-family: var(--font-main);
-  background: 
+  background:
     linear-gradient(180deg, rgba(9, 13, 22, 0.82) 0%, rgba(9, 13, 22, 0.90) 100%),
     url('/background.jpg') center center / cover no-repeat fixed;
   color: var(--text-main);
@@ -131,7 +131,7 @@ body {
 }
 
 [data-theme="light"] body {
-  background: 
+  background:
     linear-gradient(180deg, rgba(244, 246, 251, 0.86) 0%, rgba(244, 246, 251, 0.93) 100%),
     url('/background.jpg') center center / cover no-repeat fixed;
 }
@@ -141,7 +141,7 @@ body::before {
   content: '';
   position: fixed;
   inset: 0;
-  background: 
+  background:
     radial-gradient(circle at 85% 15%, rgba(99, 102, 241, 0.12), transparent 45%),
     radial-gradient(circle at 15% 85%, rgba(245, 158, 11, 0.08), transparent 45%);
   pointer-events: none;
@@ -204,7 +204,7 @@ body::before {
   gap: 0.7rem;
 }
 
-.brand-wrapper > div:last-child {
+.brand-wrapper>div:last-child {
   min-width: 0;
 }
 
@@ -237,8 +237,14 @@ body::before {
 }
 
 @keyframes shine {
-  0% { transform: translateX(-100%) rotate(25deg); }
-  20%, 100% { transform: translateX(100%) rotate(25deg); }
+  0% {
+    transform: translateX(-100%) rotate(25deg);
+  }
+
+  20%,
+  100% {
+    transform: translateX(100%) rotate(25deg);
+  }
 }
 
 .brand-title {
@@ -372,8 +378,16 @@ body::before {
 }
 
 @keyframes streakPulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.04); box-shadow: 0 0 10px var(--streak-glow); }
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 10px var(--streak-glow);
+  }
 }
 
 /* Subject Switcher (Select Dropdown) in Header */
@@ -849,8 +863,17 @@ body::before {
 }
 
 @keyframes comboPulse {
-  0%, 100% { transform: scale(1); box-shadow: 0 0 0 rgba(234, 88, 12, 0); }
-  50% { transform: scale(1.05); box-shadow: 0 0 14px var(--streak-glow); }
+
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(234, 88, 12, 0);
+  }
+
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 14px var(--streak-glow);
+  }
 }
 
 .btn-bookmark {
@@ -989,7 +1012,6 @@ body::before {
   font-weight: 500;
   line-height: 1.45;
   color: var(--text-main);
-  white-space: pre-line;
 }
 
 /* Correct Option */
@@ -1043,11 +1065,27 @@ body::before {
 }
 
 @keyframes shake {
-  0%, 100% { transform: translateX(0); }
-  20% { transform: translateX(-6px); }
-  40% { transform: translateX(6px); }
-  60% { transform: translateX(-4px); }
-  80% { transform: translateX(4px); }
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(-6px);
+  }
+
+  40% {
+    transform: translateX(6px);
+  }
+
+  60% {
+    transform: translateX(-4px);
+  }
+
+  80% {
+    transform: translateX(4px);
+  }
 }
 
 /* Explanation Card */
@@ -1063,8 +1101,15 @@ body::before {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .explanation-header {
@@ -1664,8 +1709,17 @@ body::before {
 }
 
 @keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.88; transform: scale(1.02); }
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.88;
+    transform: scale(1.02);
+  }
 }
 
 .btn-submit-exam {
@@ -1724,8 +1778,15 @@ body::before {
 }
 
 @keyframes rankDrop {
-  from { transform: scale(0.4) translateY(-40px); opacity: 0; }
-  to { transform: scale(1) translateY(0); opacity: 1; }
+  from {
+    transform: scale(0.4) translateY(-40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
 }
 
 .rank-s {
@@ -1929,8 +1990,15 @@ body::before {
 }
 
 @keyframes slideUp {
-  from { transform: translateY(40px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 .shortcut-row {
@@ -1978,7 +2046,8 @@ body::before {
 }
 
 /* Base mobile tap improvements */
-html, body {
+html,
+body {
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
 }
@@ -2024,6 +2093,7 @@ html, body {
 
 /* Mobile & Small Tablets (<= 768px) */
 @media (max-width: 768px) {
+
   /* Compact Sticky Header with 3-Row Grid */
   .app-header {
     padding: 0.45rem 0.75rem;
@@ -2086,7 +2156,8 @@ html, body {
   }
 
   .brand-subtitle {
-    display: none; /* Hidden on mobile to keep header height compact */
+    display: none;
+    /* Hidden on mobile to keep header height compact */
   }
 
   .header-actions {
@@ -2106,7 +2177,8 @@ html, body {
   }
 
   .btn-keyboard-shortcut {
-    display: none; /* Hide keyboard shortcut trigger on mobile touch screens */
+    display: none;
+    /* Hide keyboard shortcut trigger on mobile touch screens */
   }
 
   /* Compact 1-Row Player HUD */
@@ -2269,7 +2341,8 @@ html, body {
   }
 
   .mecha-hud-status {
-    display: none; /* Hide to prevent collision with meta tags on mobile */
+    display: none;
+    /* Hide to prevent collision with meta tags on mobile */
   }
 
   .mobile-swipe-hint {
@@ -2922,10 +2995,13 @@ html, body {
 }
 
 @keyframes pulseReveal {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(1);
     box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35);
   }
+
   50% {
     transform: scale(1.02);
     box-shadow: 0 6px 22px rgba(99, 102, 241, 0.55);

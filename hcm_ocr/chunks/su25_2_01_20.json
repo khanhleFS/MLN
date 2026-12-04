@@ -1,0 +1,418 @@
+[
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 150246.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh ví tuổi trẻ như điều gì?",
+    "options": [
+      { "id": "A", "text": "Mùa xuân của xã hội" },
+      { "id": "B", "text": "Mùa xuân của tuổi trẻ" },
+      { "id": "C", "text": "Mùa xuân của Đảng" },
+      { "id": "D", "text": "Mùa xuân của gia đình" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 150253.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Cần, kiệm, liêm, chính, chí công vô tư" },
+      { "id": "B", "text": "Cần, kiệm, liêm, chính, sáng suốt" },
+      { "id": "C", "text": "Cần, kiệm, liêm, chính, tự do" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 150256.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhìn nhận con người như điều gì?",
+    "options": [
+      { "id": "A", "text": "Chỉnh thể" },
+      { "id": "B", "text": "Tế bào" },
+      { "id": "C", "text": "Xã hội" },
+      { "id": "D", "text": "Cộng đồng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 150300.png",
+    "chooseCount": 1,
+    "question": "Đâu là đáp án chính xác và phù hợp nhất điền vào chỗ trống?\nHồ Chí Minh có lần chỉ rõ: “Nói chung thì các dân tộc phương Đông đều giàu tình cảm và đối với họ một (.....) còn giá trị hơn một trăm bài diễn văn tuyên truyền”",
+    "options": [
+      { "id": "A", "text": "Quyển sách" },
+      { "id": "B", "text": "Tấm gương sống" },
+      { "id": "C", "text": "Tác phẩm lý luận" },
+      { "id": "D", "text": "Câu chuyện ngụ ngôn" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 150304.png",
+    "chooseCount": 1,
+    "question": "Tác phẩm Đời sống mới được Hồ Chí Minh công bố năm nào?",
+    "options": [
+      { "id": "A", "text": "1930" },
+      { "id": "B", "text": "1945" },
+      { "id": "C", "text": "1947" },
+      { "id": "D", "text": "1951" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 150308.png",
+    "chooseCount": 1,
+    "question": "Đâu là đáp án chính xác nhất về Đảng theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng hỏng" },
+      { "id": "B", "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải xóa bỏ" },
+      { "id": "C", "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay thế" },
+      { "id": "D", "text": "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay đổi" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 150312.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, mối quan hệ giữa văn hóa với kinh tế và chính trị như thế nào?",
+    "options": [
+      { "id": "A", "text": "Văn hóa đứng ngoài kinh tế" },
+      { "id": "B", "text": "Văn hóa đứng ngoài chính trị" },
+      { "id": "C", "text": "Văn hóa đứng ngoài kinh tế và chính trị" },
+      { "id": "D", "text": "Văn hóa không thể đứng ngoài mà phải ở trong kinh tế và chính trị" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 150317.png",
+    "chooseCount": 1,
+    "question": "Tác phẩm Đời sống mới được Hồ Chí Minh công bố năm nào?",
+    "options": [
+      { "id": "A", "text": "1930" },
+      { "id": "B", "text": "1945" },
+      { "id": "C", "text": "1947" },
+      { "id": "D", "text": "1951" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": "Trùng nội dung câu hỏi với câu 5"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 150321.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, người cách mạng phải có đạo đức, không có đạo đức thì như thế nào?",
+    "options": [
+      { "id": "A", "text": "Dù tài giỏi mấy cũng bỏ đi" },
+      { "id": "B", "text": "Dù tài giỏi mấy cũng không đáng dùng" },
+      { "id": "C", "text": "Dù tài giỏi mấy cũng không lãnh đạo được nhân dân" },
+      { "id": "D", "text": "Dù tài giỏi mấy cũng không xứng đáng là người cách mạng" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 150324.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng xây dựng con người mới xã hội chủ nghĩa trước hết phải:",
+    "options": [
+      { "id": "A", "text": "Diệt trừ chủ nghĩa cá nhân" },
+      { "id": "B", "text": "Diệt trừ văn hóa phong kiến" },
+      { "id": "C", "text": "Diệt trừ văn hóa tư sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 150329.png",
+    "chooseCount": 1,
+    "question": "Theo Tư tưởng Hồ Chí Minh, văn hoá có mấy chức năng chủ yếu?",
+    "options": [
+      { "id": "A", "text": "Hai" },
+      { "id": "B", "text": "Ba" },
+      { "id": "C", "text": "Bốn" },
+      { "id": "D", "text": "Năm" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 150334.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng:",
+    "options": [
+      { "id": "A", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn" },
+      { "id": "B", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sống còn" },
+      { "id": "C", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự trường tồn" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 150338.png",
+    "chooseCount": 1,
+    "question": "Khi nói về Hồ Chí Minh, báo Uruguay viết:",
+    "options": [
+      { "id": "A", "text": "Ông có một trái tim bao la như vũ trụ và tình yêu trẻ thơ vô bờ bến" },
+      { "id": "B", "text": "Ông người có tình cảm bao la như vũ trụ và tình yêu trẻ thơ vô bờ bến" },
+      { "id": "C", "text": "Ông có một trái tim như vũ trụ và tình yêu trẻ thơ vô bờ bến" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 150342.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, tham ô, lãng phí được ví như giặc gì?",
+    "options": [
+      { "id": "A", "text": "Ngoại xâm" },
+      { "id": "B", "text": "Nội xâm" },
+      { "id": "C", "text": "Mỹ" },
+      { "id": "D", "text": "Giặc dốt" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 150347.png",
+    "chooseCount": 1,
+    "question": "Trong các mệnh đề về đạo đức của mình, theo Hồ Chí Minh, đâu là cái đức lớn nhất ?",
+    "options": [
+      { "id": "A", "text": "Trung với nước, hiếu với dân" },
+      { "id": "B", "text": "Tận tụy quên mình" },
+      { "id": "C", "text": "Cần, kiệm, liêm, liêm, chính, chí công vô tư" },
+      { "id": "D", "text": "Khiêm tốn, giản dị" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": "Phương án C trong ảnh gốc lặp từ 'liêm' ('Cần, kiệm, liêm, liêm, chính, chí công vô tư')"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 150351.png",
+    "chooseCount": 1,
+    "question": "Theo văn kiện Đại hội XI của Đảng Cộng sản Việt Nam (2011), Tư tưởng Hồ Chí Minh là tư tưởng về những vấn đề gì?",
+    "options": [
+      { "id": "A", "text": "Những vấn đề cơ bản của cách mạng Việt Nam" },
+      { "id": "B", "text": "Những vấn đề cơ bản của cách mạng thế giới" },
+      { "id": "C", "text": "Những vấn đề cơ bản của dân tộc" },
+      { "id": "D", "text": "Những vấn đề cơ bản của nhân loại" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 150355.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Đảng Cộng sản Việt Nam tại Đại hội đại biểu toàn quốc lần thứ VII, Tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Tài sản tinh thần quý báu của Đảng và của cả dân tộc" },
+      { "id": "B", "text": "Tài sản tinh thần to lớn của Đảng và dân tộc ta" },
+      { "id": "C", "text": "Tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta" },
+      { "id": "D", "text": "Tài sản tinh thần không gì có thể sánh được của cả dân tộc ta" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["A", "C", "C", "A", "C"],
+    "notes": "Comments split: 3x C vs 2x A"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 150359.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh về cách mạng Việt Nam được xem là gì?",
+    "options": [
+      { "id": "A", "text": "Hệ thống các quan điểm cụ thể về cách mạng Việt Nam" },
+      { "id": "B", "text": "Một nhóm các quan điểm cụ thể về cách mạng Việt Nam" },
+      { "id": "C", "text": "Một hệ thống các học thuyết về cách mạng Việt Nam" },
+      { "id": "D", "text": "Một hệ thống các quan điểm sâu sắc về cách mạng Việt Nam" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["D", "D", "A"],
+    "notes": "Comments split: 2x D vs 1x A"
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 150403.png",
+    "chooseCount": 1,
+    "question": "Văn kiện nào của Đảng Lao động Việt Nam đã khẳng định: “Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra Hồ Chủ Tịch, người anh hùng dân tộc vĩ đại, và chính Người đã làm rạng rỡ dân tộc ta, nhân dân ta và non sông đất nước ta”?",
+    "options": [
+      { "id": "A", "text": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ II của Đảng" },
+      { "id": "B", "text": "Điếu văn của Ban Chấp hành Trung ương Đảng Lao động Việt Nam tại Lễ Truy điệu Chủ tịch Hồ Chí Minh" },
+      { "id": "C", "text": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ VI của Đảng" },
+      { "id": "D", "text": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ VII của Đảng" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_2",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - FE",
+    "sourceFolder": "hcm/su25/2",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 150408.png",
+    "chooseCount": 1,
+    "question": "Phạm vi vận dụng tư tưởng Hồ Chí Minh là đối tượng nào?",
+    "options": [
+      { "id": "A", "text": "Đối với cách mạng Việt Nam" },
+      { "id": "B", "text": "Đối với các dân tộc đang bị xâm lược và áp bức trên toàn thế giới" },
+      { "id": "C", "text": "Đối với mọi quốc gia, dân tộc" },
+      { "id": "D", "text": "Đối với cách mạng giải phóng dân tộc ở Việt Nam" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A", "A", "A", "A"],
+    "notes": "Comment iamntdunz22 ghi chú: '-có đối tượng: A / -không có đối tượng thì: B'; có 'Xem nhận xét trước...' ẩn bớt bình luận cũ hơn"
+  }
+]

@@ -1,0 +1,748 @@
+[
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 21,
+    "sourceFile": "Screenshot 2026-12-04 145535.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, một trong những đặc điểm của Nhà nước pháp quyền là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nguyên tắc cơ bản của Nhà nước là hiệp thương dân chủ"
+      },
+      {
+        "id": "B",
+        "text": "Nhà nước lãnh đạo nhân dân thực hiện các nhiệm vụ cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Sự lãnh đạo của Đảng đối với Nhà nước"
+      },
+      {
+        "id": "D",
+        "text": "Nhà nước hợp hiến, hợp pháp"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D",
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 22,
+    "sourceFile": "Screenshot 2026-12-04 145538.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam là Đảng như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cầm quyền"
+      },
+      {
+        "id": "B",
+        "text": "Quản lý"
+      },
+      {
+        "id": "C",
+        "text": "Phân quyền"
+      },
+      {
+        "id": "D",
+        "text": "Làm chủ"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 23,
+    "sourceFile": "Screenshot 2026-12-04 145542.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhắc cán bộ nhà nước phải biết làm điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Làm lợi cho dân"
+      },
+      {
+        "id": "B",
+        "text": "Lao động vì dân"
+      },
+      {
+        "id": "C",
+        "text": "Phấn đấu vì dân"
+      },
+      {
+        "id": "D",
+        "text": "Làm quan cách mạng"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 24,
+    "sourceFile": "Screenshot 2026-12-04 145548.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam vừa là người lãnh đạo, vừa là người đầy tớ trung thành của nhân dân, Đảng phải chăm lo mối quan hệ giữa Đảng với dân là nhằm mục đích gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xác định vị thế cầm quyền của Đảng"
+      },
+      {
+        "id": "B",
+        "text": "Xác định phương thức cầm quyền của Đảng"
+      },
+      {
+        "id": "C",
+        "text": "Xác định năng lực cầm quyền của Đảng"
+      },
+      {
+        "id": "D",
+        "text": "Xác định tính chất cầm quyền của Đảng"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "A",
+      "D",
+      "A",
+      "A"
+    ],
+    "notes": "Comments split: 3x A vs 1x D"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 25,
+    "sourceFile": "Screenshot 2026-12-04 145552.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhấn mạnh xây dựng nhà nước trong sạch vững mạnh cần phải:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kết hợp giáo dục pháp luật và đạo đức, hình thành pháp quyền nhân nghĩa"
+      },
+      {
+        "id": "B",
+        "text": "Kết hợp giáo dục pháp luật và nhân cách, hình thành pháp quyền nhân nghĩa"
+      },
+      {
+        "id": "C",
+        "text": "Kết hợp giáo dục pháp luật và nghề nghiệp, hình thành pháp quyền nhân nghĩa"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 26,
+    "sourceFile": "Screenshot 2026-12-04 145555.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhắc cán bộ nhà nước phải như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có mối liên hệ mật thiết với đại diện của nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Có mối liên hệ mật thiết với giai cấp mình"
+      },
+      {
+        "id": "C",
+        "text": "Có mối liên hệ mật thiết với chính quyền"
+      },
+      {
+        "id": "D",
+        "text": "Có mối liên hệ mật thiết với nhân dân"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 27,
+    "sourceFile": "Screenshot 2026-12-04 145559.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Nhà nước Việt Nam được xây dựng phải là nhà nước như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhà nước hợp pháp, hợp hiến"
+      },
+      {
+        "id": "B",
+        "text": "Nhà nước quốc gia dân tộc"
+      },
+      {
+        "id": "C",
+        "text": "Nhà nước tự lập, tự tôn"
+      },
+      {
+        "id": "D",
+        "text": "Nhà nước bảo hộ cho phép"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 28,
+    "sourceFile": "Screenshot 2026-12-04 145605.png",
+    "chooseCount": 1,
+    "question": "Lực lượng đoàn kết quốc tế theo Hồ Chí Minh cần phải đoàn kết với đối tượng nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giai cấp công nhân, lực lượng xã hội chủ nghĩa, phong trào cộng sản và công nhân quốc tế,với các dân tộc thuộc địa bị áp bức và các lực lượng tiến bộ trên thế giới"
+      },
+      {
+        "id": "B",
+        "text": "Giai cấp nông dân, lực lượng xã hội chủ nghĩa, phong trào cộng sản và công nhân quốc tế,với các dân tộc thuộc địa bị áp bức và các lực lượng tiến bộ trên thế giới"
+      },
+      {
+        "id": "C",
+        "text": "Giai cấp lao động, lực lượng xã hội chủ nghĩa, phong trào cộng sản và công nhân quốc tế,với các dân tộc thuộc địa bị áp bức và các lực lượng tiến bộ trên thế giới"
+      },
+      {
+        "id": "D",
+        "text": "Tầng lớp trí thức, lực lượng xã hội chủ nghĩa, phong trào cộng sản và công nhân quốc tế, với các dân tộc thuộc địa bị áp bức và các lực lượng tiến bộ trên thế giới"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": "First comment reads 'â' (interpreted as A)"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 29,
+    "sourceFile": "Screenshot 2026-12-04 145611.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam là Đảng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Của xã hội"
+      },
+      {
+        "id": "B",
+        "text": "Của nhân dân lao động và của dân tộc"
+      },
+      {
+        "id": "C",
+        "text": "Của dân, do dân và vì dân"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B"
+    ],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 30,
+    "sourceFile": "Screenshot 2026-12-04 145616.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng, nhà nước của dân, do dân và vì dân phải như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có hiệu lực pháp lý mạnh mẽ"
+      },
+      {
+        "id": "B",
+        "text": "Có hiệu lực pháp lý toàn diện"
+      },
+      {
+        "id": "C",
+        "text": "Có hiệu lực pháp lý chân chính"
+      },
+      {
+        "id": "D",
+        "text": "Có hiệu lực pháp lý hiệu quả"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 31,
+    "sourceFile": "Screenshot 2026-12-04 145620.png",
+    "chooseCount": 1,
+    "question": "Truyền thống nào của dân tộc Việt Nam là nguồn gốc hình thành tư tưởng Hồ Chí Minh ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truyền thống yêu nước, lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      },
+      {
+        "id": "B",
+        "text": "Truyền thống lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      },
+      {
+        "id": "C",
+        "text": "Truyền thống nhân nghĩa, thủy chung, lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      },
+      {
+        "id": "D",
+        "text": "Truyền thống đoàn kết, lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 32,
+    "sourceFile": "Screenshot 2026-12-04 145624.png",
+    "chooseCount": 1,
+    "question": "Báo Le Paria (Người Cùng khổ) do Nguyễn Ái Quốc đồng sáng lập, ra số đầu tiên khi nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30/12/1920"
+      },
+      {
+        "id": "B",
+        "text": "1/4/1921"
+      },
+      {
+        "id": "C",
+        "text": "1/4/1922"
+      },
+      {
+        "id": "D",
+        "text": "1/4/1923"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 33,
+    "sourceFile": "Screenshot 2026-12-04 145628.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Sinh Cung theo cha lần đầu tiên đến Huế vào thời gian nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Từ năm 1895 đến năm 1901"
+      },
+      {
+        "id": "B",
+        "text": "Từ năm 1896 đến năm 1906"
+      },
+      {
+        "id": "C",
+        "text": "Từ năm 1896 đến năm 1901"
+      },
+      {
+        "id": "D",
+        "text": "Từ năm 1895 đến năm 1905"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 34,
+    "sourceFile": "Screenshot 2026-12-04 145633.png",
+    "chooseCount": 1,
+    "question": "Trong giai đoạn 1923 - 1924, Quảng Châu Trung Quốc được mệnh danh là:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moskva của Phương Đông"
+      },
+      {
+        "id": "B",
+        "text": "Trung tâm của cách mạng vô sản"
+      },
+      {
+        "id": "C",
+        "text": "Thủ Phủ Cộng Sản"
+      },
+      {
+        "id": "D",
+        "text": "Căn cứ quốc tế vô sản"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 35,
+    "sourceFile": "Screenshot 2026-12-04 145637.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh mất bao nhiêu năm bôn ba nước ngoài để tìm đường cứu nước?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 năm"
+      },
+      {
+        "id": "B",
+        "text": "25 năm"
+      },
+      {
+        "id": "C",
+        "text": "30 năm"
+      },
+      {
+        "id": "D",
+        "text": "35 năm"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 36,
+    "sourceFile": "Screenshot 2026-12-04 145643.png",
+    "chooseCount": 1,
+    "question": "Tiền đề tư tưởng, lí luận dẫn đến sự hình thành tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giá trị truyền thống văn hiến Việt Nam"
+      },
+      {
+        "id": "B",
+        "text": "Giá trị truyền thống văn hóa Việt Nam"
+      },
+      {
+        "id": "C",
+        "text": "Giá trị tư tưởng Việt Nam"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị truyền thống lễ tiết của Việt Nam"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 37,
+    "sourceFile": "Screenshot 2026-12-04 145648.png",
+    "chooseCount": 1,
+    "question": "Nguồn gốc nào sau đây quyết định nhất tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa Tam dân của Tôn Trung Sơn"
+      },
+      {
+        "id": "B",
+        "text": "Học thuyết Nho giáo của Khổng Tử"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa Mác Lênin"
+      },
+      {
+        "id": "D",
+        "text": "Tư tưởng của Giêsu"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "A",
+      "C",
+      "C",
+      "C",
+      "C"
+    ],
+    "notes": "Comments split: 4x C vs 1x A"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 38,
+    "sourceFile": "Screenshot 2026-12-04 145653.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Ái Quốc đến Liên Xô lần đầu tiên học tại trường nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đại học Liên Xô"
+      },
+      {
+        "id": "B",
+        "text": "Đại học Phương Đông"
+      },
+      {
+        "id": "C",
+        "text": "Trường quốc tế Lênin"
+      },
+      {
+        "id": "D",
+        "text": "Viện nghiên cứu các vấn đề dân tộc và thuộc địa"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 39,
+    "sourceFile": "Screenshot 2026-12-04 145658.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh tiếp thu tư tưởng về đạo đức của Nho giáo trong việc xây dựng, đổi mới, phát triển tư tưởng đạo đức trong công tác gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xây dựng con người mới"
+      },
+      {
+        "id": "B",
+        "text": "Xây dựng Đảng về đạo đức"
+      },
+      {
+        "id": "C",
+        "text": "Xây dựng văn hóa mới"
+      },
+      {
+        "id": "D",
+        "text": "Xây dựng xã hội mới"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 40,
+    "sourceFile": "Screenshot 2026-12-04 145702.png",
+    "chooseCount": 1,
+    "question": "Ngoại ngữ nào sau đây được Hồ Chí Minh sử dụng trong thời gian học tập ở trường Quốc học Huế?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiếng Anh"
+      },
+      {
+        "id": "B",
+        "text": "Tiếng Pháp"
+      },
+      {
+        "id": "C",
+        "text": "Tiếng Trung"
+      },
+      {
+        "id": "D",
+        "text": "Tiếng Nga"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  }
+]

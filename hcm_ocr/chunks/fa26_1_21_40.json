@@ -1,0 +1,421 @@
+[
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 21,
+    "sourceFile": "Screenshot 2026-12-04 130541.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh quan tâm mối quan hệ với Trung Quốc trên tinh thần nào?",
+    "options": [
+      { "id": "A", "text": "“Vừa là đồng chí, vừa là đồng đội”" },
+      { "id": "B", "text": "“Vừa là đồng đội, vừa là đồng chí”." },
+      { "id": "C", "text": "“Vừa là đồng chí, vừa là anh em”." },
+      { "id": "D", "text": "Vừa là đồng chí, vừa là tình thân" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 22,
+    "sourceFile": "Screenshot 2026-12-04 130544.png",
+    "chooseCount": 1,
+    "question": "Chọn câu trả lời đúng nhất với tư tưởng Hồ Chí Minh về vai trò của đại đoàn kết dân tộc?",
+    "options": [
+      { "id": "A", "text": "Đại đoàn kết dân tộc là vấn đề sách lược" },
+      { "id": "B", "text": "Đại đoàn kết dân tộc là vấn đề chiến lược" },
+      { "id": "C", "text": "Đại đoàn kết dân tộc là thủ đoạn chính trị" },
+      { "id": "D", "text": "Đại đoàn kết dân tộc là phương pháp chính trị" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 23,
+    "sourceFile": "Screenshot 2026-12-04 130548.png",
+    "chooseCount": 1,
+    "question": "Chọn phương án chính xác nhất điền vào chỗ trống. Đại đoàn kết dân tộc là một ....... hàng đầu của cách mạng Việt Nam\"",
+    "options": [
+      { "id": "A", "text": "Mục tiêu, nhiệm vụ" },
+      { "id": "B", "text": "Chìa khóa, con đường" },
+      { "id": "C", "text": "Chìa khóa" },
+      { "id": "D", "text": "Biện pháp, phương hướng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 24,
+    "sourceFile": "Screenshot 2026-12-04 130552.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Đoàn kết trên cơ sở độc lập, tự chủ, tự lực, tự cường" },
+      { "id": "B", "text": "Đoàn kết trên cơ sở dựa vào sức mình là chính, nhận sự giúp đỡ quốc tế" },
+      { "id": "C", "text": "Đoàn kết trên cơ sở nhận sự giúp đỡ quốc tế và có nghĩa vụ quốc tế" },
+      { "id": "D", "text": "Đoàn kết trên cơ sở kêu gọi sự giúp đỡ của các lực lượng tiến bộ trên thế giới" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 25,
+    "sourceFile": "Screenshot 2026-12-04 130558.png",
+    "chooseCount": 1,
+    "question": "“Tinh thần yêu nước chân chính khác hẳn với tinh thần “vị quốc” của bọn đế quốc phản động. Nó là một bộ phận của tinh thần quốc tế” là câu nói được Hồ Chí Minh khẳng định trong Báo cáo chính trị của Đại hội đại biểu toàn quốc lần thứ mấy?",
+    "options": [
+      { "id": "A", "text": "Lần thứ I" },
+      { "id": "B", "text": "Lần thứ II" },
+      { "id": "C", "text": "Lần thứ III" },
+      { "id": "D", "text": "Lần thứ IV" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 26,
+    "sourceFile": "Screenshot 2026-12-04 130602.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, muốn phát huy tinh thần đoàn kết, Đảng cần phải làm gì?",
+    "options": [
+      { "id": "A", "text": "Có chính sách mặt trận dân tộc đúng đắn" },
+      { "id": "B", "text": "Có chính sách đúng đắn thu hút quần chúng nhân dân" },
+      { "id": "C", "text": "Có chính sách dân chủ đúng đắn" },
+      { "id": "D", "text": "Có chính sách điều hành đúng đắn" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 27,
+    "sourceFile": "Screenshot 2026-12-04 130605.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu thời đại" },
+      { "id": "B", "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu của nhân loại" },
+      { "id": "C", "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu đại chúng" },
+      { "id": "D", "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu của các nước đặt quan hệ ngoại giao" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 28,
+    "sourceFile": "Screenshot 2026-12-04 130609.png",
+    "chooseCount": 1,
+    "question": "Đối với Hồ Chí Minh, toàn dân tộc chỉ trở thành lực lượng to lớn, có sức mạnh vô địch khi được tập hợp, tổ chức lại thành một khối vững chắc, được giác ngộ về mục tiêu chiến đấu chung và hoạt động theo:",
+    "options": [
+      { "id": "A", "text": "Một Đảng chính trị đúng đắn" },
+      { "id": "B", "text": "Một đường lối chính trị đúng đắn" },
+      { "id": "C", "text": "Một tổ chức chính trị đúng đắn" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 29,
+    "sourceFile": "Screenshot 2026-12-04 130612.png",
+    "chooseCount": 1,
+    "question": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng Cộng sản Việt Nam đưa ra định nghĩa: “Tư tưởng Hồ Chí Minh là ... toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam.” Từ nào còn thiếu trong dấu ...?",
+    "options": [
+      { "id": "A", "text": "Hệ thống các luận điểm" },
+      { "id": "B", "text": "Hệ thống các quan điểm" },
+      { "id": "C", "text": "Hệ thống các tư tưởng" },
+      { "id": "D", "text": "Hệ thống các vấn đề" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 30,
+    "sourceFile": "Screenshot 2026-12-04 130622.png",
+    "chooseCount": 1,
+    "question": "Nội dung nào không đúng về giá trị lý luận và thực tiễn của Tư tưởng Hồ Chí Minh về vấn đề dân tộc và cách mạng giải phóng dân tộc?",
+    "options": [
+      { "id": "A", "text": "Làm phong phú học thuyết Mác-Lênin về cách mạng thuộc địa" },
+      { "id": "B", "text": "Soi đường thắng lợi cho cách mạng giải phóng dân tộc ở Việt Nam" },
+      { "id": "C", "text": "Nền tảng tư tưởng và kim chỉ nam cho mọi hành động của cách mạng Việt Nam" },
+      { "id": "D", "text": "Là tiền đề cho thắng lợi của Cách mạng tháng 8" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 31,
+    "sourceFile": "Screenshot 2026-12-04 130628.png",
+    "chooseCount": 1,
+    "question": "Nguyên tắc cơ bản nào sau đây cần phải quán triệt trong nghiên cứu tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Quan điểm kế thừa và phát triển" },
+      { "id": "B", "text": "Quan điểm kế thừa và toàn diện" },
+      { "id": "C", "text": "Quan điểm cách mạng và cụ thể" },
+      { "id": "D", "text": "Quan điểm toàn diện và phát triển" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 32,
+    "sourceFile": "Screenshot 2026-12-04 130632.png",
+    "chooseCount": 1,
+    "question": "Khái niệm tư tưởng Hồ Chí Minh mà Đại hội IX (2001) nêu lên KHÔNG bao gồm nội dung nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh" },
+      { "id": "B", "text": "Nguồn gốc tư tưởng, lý luận của tư tưởng Hồ Chí Minh" },
+      { "id": "C", "text": "Nội dung tư tưởng Hồ Chí Minh" },
+      { "id": "D", "text": "Kết cấu tư tưởng Hồ Chí Minh" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 33,
+    "sourceFile": "Screenshot 2026-12-04 130634.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng Hồ Chí Minh hình thành trên cơ sở nào?",
+    "options": [
+      { "id": "A", "text": "Vận dụng và phát triển sáng tạo chủ nghĩa Mác- Lênin" },
+      { "id": "B", "text": "Tiếp thu toàn bộ chủ nghĩa Mác-Lênin" },
+      { "id": "C", "text": "Tiếp thu một bộ phận của chủ nghĩa Mác-Lênin" },
+      { "id": "D", "text": "Vận dụng hoàn toàn chủ nghĩa Mác - Lênin vào hoàn cảnh của Việt Nam" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 34,
+    "sourceFile": "Screenshot 2026-12-04 130647.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh coi lý luận là gì?",
+    "options": [
+      { "id": "A", "text": "Nền tảng của xã hội Việt Nam" },
+      { "id": "B", "text": "Một hệ tư tưởng tiến bộ" },
+      { "id": "C", "text": "Hệ thống học thuyết của Mác - Ăngghen và nền tảng lý thuyết vô sản" },
+      { "id": "D", "text": "Đem thực tế trong lịch sử, trong kinh nghiệm, trong các cuộc đấu tranh để xem xét, so sánh và thành kết luận" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 35,
+    "sourceFile": "Screenshot 2026-12-04 130651.png",
+    "chooseCount": 1,
+    "question": "Khái niệm: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả sự vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa của nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi” được đề cập ở Đại hội nào?",
+    "options": [
+      { "id": "A", "text": "Đại hội X" },
+      { "id": "B", "text": "Đại hội XI" },
+      { "id": "C", "text": "Đại hội XII" },
+      { "id": "D", "text": "Đại hội XIII" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 36,
+    "sourceFile": "Screenshot 2026-12-04 130656.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh đã tìm thấy và xác định rõ phương hướng đấu tranh giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản thông qua sự kiện nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Tham gia hoạt động trong Đảng Xã hội Pháp" },
+      { "id": "B", "text": "Gửi Yêu sách của nhân dân An Nam tới Hội nghị Vécxây" },
+      { "id": "C", "text": "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa" },
+      { "id": "D", "text": "Tham gia Đại hội Tua, sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 37,
+    "sourceFile": "Screenshot 2026-12-04 130659.png",
+    "chooseCount": 1,
+    "question": "Theo giáo trình Tư tưởng Hồ Chí Minh, cống hiến lý luận lớn đầu tiên của Người vào kho tàng lý luận chủ nghĩa Mác - Lênin là về vấn đề nào?",
+    "options": [
+      { "id": "A", "text": "Cách mạng giải phóng dân tộc" },
+      { "id": "B", "text": "Cách mạng xã hội chủ nghĩa" },
+      { "id": "C", "text": "Cách mạng tư sản dân quyền" },
+      { "id": "D", "text": "Cách mạng ruộng đất" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 38,
+    "sourceFile": "Screenshot 2026-12-04 130703.png",
+    "chooseCount": 1,
+    "question": "Trong tác phẩm Đường cách mệnh (Năm 1927) Hồ Chí Minh khẳng định: Cách mạng “Trước hết phải có ... , để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi. Đảng có vững cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy”. Điền từ vào chỗ trống.",
+    "options": [
+      { "id": "A", "text": "Đảng cách mệnh" },
+      { "id": "B", "text": "Đảng Cộng sản" },
+      { "id": "C", "text": "Đảng" },
+      { "id": "D", "text": "Đảng Cộng sản Việt Nam" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 39,
+    "sourceFile": "Screenshot 2026-12-04 130707.png",
+    "chooseCount": 3,
+    "question": "Trong Di chúc của Chủ tịch Hồ Chí Minh, Người đặt ra yêu cầu gì đối với cán bộ, đảng viên?",
+    "options": [
+      { "id": "A", "text": "Thấm nhuần đạo đức cách mạng" },
+      { "id": "B", "text": "Cần, kiệm, liêm, chính, chí công vô tư" },
+      { "id": "C", "text": "Giữ gìn Đảng trong sạch" },
+      { "id": "D", "text": "Yêu tổ quốc, yêu đồng bào" }
+    ],
+    "answers": ["A", "B", "C"],
+    "answerSource": "comments",
+    "commentVotes": ["ABC"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 40,
+    "sourceFile": "Screenshot 2026-12-04 130711.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh bắt đầu quan tâm đến khẩu hiệu “Tự do - Bình đẳng - Bác ái” của Đại Cách mạng Pháp từ khi nào?",
+    "options": [
+      { "id": "A", "text": "Học sinh tiểu học" },
+      { "id": "B", "text": "Học sinh trường Quốc học Huế" },
+      { "id": "C", "text": "Thầy giáo dạy học ở trường Dục Thanh" },
+      { "id": "D", "text": "Khi đặt chân đến nước Pháp" }
+    ],
+    "answers": [],
+    "answerSource": "missing",
+    "commentVotes": [],
+    "notes": ""
+  }
+]

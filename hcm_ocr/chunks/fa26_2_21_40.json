@@ -1,0 +1,421 @@
+[
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 21,
+    "sourceFile": "Screenshot 2026-12-04 131228.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, muốn xây dựng chủ nghĩa xã hội trước hết cần có:",
+    "options": [
+      { "id": "A", "text": "Khoa học - kỹ thuật tiên tiến" },
+      { "id": "B", "text": "Con người xã hội chủ nghĩa" },
+      { "id": "C", "text": "Kinh tế phát triển" },
+      { "id": "D", "text": "Tài nguyên thiên nhiên của đất nước" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 22,
+    "sourceFile": "Screenshot 2026-12-04 131231.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ, phải ưu tiên phát triển thành phần kinh tế nào?",
+    "options": [
+      { "id": "A", "text": "Kinh tế hợp tác xã" },
+      { "id": "B", "text": "Kinh tế tư bản tư nhân" },
+      { "id": "C", "text": "Kinh tế thủ công và lao động riêng lẻ" },
+      { "id": "D", "text": "Kinh tế quốc doanh" }
+    ],
+    "answers": ["D"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 23,
+    "sourceFile": "Screenshot 2026-12-04 131235.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ở các nước thuộc địa muốn có được độc lập dân tộc thì cần phải làm gì?",
+    "options": [
+      { "id": "A", "text": "Thực hiện cách mạng giải phóng dân tộc" },
+      { "id": "B", "text": "Thỏa hiệp với mẫu quốc trao trả độc lập" },
+      { "id": "C", "text": "Dựa vào các tổ chức quốc tế kêu gọi trao trả độc lập" },
+      { "id": "D", "text": "Thành lập nhà nước của chính mình" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 24,
+    "sourceFile": "Screenshot 2026-12-04 131240.png",
+    "chooseCount": 1,
+    "question": "Quá độ lên chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Xóa bỏ toàn bộ những thành tựu của xã hội cũ" },
+      { "id": "B", "text": "Kế thừa toàn bộ những gì xã hội cũ để lại" },
+      { "id": "C", "text": "Kế thừa những giá trị của xã hội cũ" },
+      { "id": "D", "text": "Xóa bỏ một vài giá trị của xã hội cũ" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 25,
+    "sourceFile": "Screenshot 2026-12-04 131243.png",
+    "chooseCount": 1,
+    "question": "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa quốc tế. Quan điểm trên thuộc nội dung gì trong trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Tư tưởng Hồ Chí Minh về vấn đề dân tộc" },
+      { "id": "B", "text": "Tư tưởng Hồ Chí Minh về vấn đề giai cấp" },
+      { "id": "C", "text": "Tư tưởng Hồ Chí Minh về đoàn kết quốc tế" },
+      { "id": "D", "text": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 26,
+    "sourceFile": "Screenshot 2026-12-04 131249.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhấn mạnh xây dựng nhà nước trong sạch vững mạnh cần phải làm gì?",
+    "options": [
+      { "id": "A", "text": "Kết hợp giáo dục pháp luật và đạo đức, hình thành pháp quyền nhân nghĩa" },
+      { "id": "B", "text": "Kết hợp giáo dục pháp luật và nhân cách, hình thành pháp quyền nhân nghĩa" },
+      { "id": "C", "text": "Kết hợp giáo dục pháp luật và nghề nghiệp, hình thành pháp quyền nhân nghĩa" },
+      { "id": "D", "text": "Kết hợp giáo dục pháp luật và văn hóa; hình thành pháp quyền nhân nghĩa" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 27,
+    "sourceFile": "Screenshot 2026-12-04 131254.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, quy luật ra đời của Đảng Cộng sản Việt Nam có khác biệt gì với chủ nghĩa Mác - Lenin?",
+    "options": [
+      { "id": "A", "text": "Không khác biệt với chủ nghĩa Mác - Lenin" },
+      { "id": "B", "text": "Bổ sung yếu tố phong trào yêu nước" },
+      { "id": "C", "text": "Không có yếu tố phong trào công nhân" },
+      { "id": "D", "text": "Bổ sung thêm học thuyết cách mạng của chủ nghĩa Mác" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 28,
+    "sourceFile": "Screenshot 2026-12-04 131257.png",
+    "chooseCount": 1,
+    "question": "Nội dung nào không đúng với tư tưởng Hồ Chí Minh trong việc thực thi Hiến pháp và pháp luật?",
+    "options": [
+      { "id": "A", "text": "Pháp luật phải đúng và phải đủ" },
+      { "id": "B", "text": "Tăng cường tuyên truyền, giáo dục pháp luật cho người cao tuổi" },
+      { "id": "C", "text": "Người thực thi luật pháp phải thật sự công tâm và nghiêm minh" },
+      { "id": "D", "text": "Bất kỳ ai vi phạm pháp luật cũng đều bị trừng trị nghiêm khắc, đúng người, đúng tội." }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 29,
+    "sourceFile": "Screenshot 2026-12-04 131300.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, nhà nước vì dân là nhà nước như thế nào?",
+    "options": [
+      { "id": "A", "text": "Nhà nước phải phụng sự nhân dân" },
+      { "id": "B", "text": "Nhà nước phải phụng sự giai cấp cầm quyền" },
+      { "id": "C", "text": "Nhà nước phải phụng sự Đảng Cộng sản" },
+      { "id": "D", "text": "Nhà nước phải phụng sự giai cấp công nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 30,
+    "sourceFile": "Screenshot 2026-12-04 131304.png",
+    "chooseCount": 1,
+    "question": "Luận điểm: “Cách mệnh trước hết phải có cái gì? Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp ở mọi nơi. Đảng có vững thì cách mạng mới thành công, cũng như người cầm lái có vững thuyền mới chạy” được trích từ tác phẩm nào của Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Bản án chế độ thực dân Pháp" },
+      { "id": "B", "text": "Đường kách mệnh" },
+      { "id": "C", "text": "Con rồng tre" },
+      { "id": "D", "text": "Thường thức chính trị" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 31,
+    "sourceFile": "Screenshot 2026-12-04 131307.png",
+    "chooseCount": 1,
+    "question": "Một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo tư tưởng Hồ Chí Minh phải là:",
+    "options": [
+      { "id": "A", "text": "Một nhà nước hợp hiến" },
+      { "id": "B", "text": "Một nhà nước thống nhất, có chủ quyền quốc gia" },
+      { "id": "C", "text": "Một nhà nước của dân, do dân, vì dân" },
+      { "id": "D", "text": "Một nhà nước không có tiêu cực, không có đặc quyền đặc lợi" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 32,
+    "sourceFile": "Screenshot 2026-12-04 131311.png",
+    "chooseCount": 1,
+    "question": "Điền vào chỗ trống: Theo Nguyễn Ái Quốc \"Công nông là gốc cách mạng, còn học trò, địa chủ nhỏ, nhà buôn nhỏ là...của cách mạng\"?",
+    "options": [
+      { "id": "A", "text": "Bạn bè" },
+      { "id": "B", "text": "Bầu bạn" },
+      { "id": "C", "text": "Đồng minh" },
+      { "id": "D", "text": "Liên minh" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 33,
+    "sourceFile": "Screenshot 2026-12-04 131316.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh nhắc cán bộ nhà nước phải biết làm điều gì?",
+    "options": [
+      { "id": "A", "text": "Làm lợi cho dân" },
+      { "id": "B", "text": "Lao động vì dân" },
+      { "id": "C", "text": "Phấn đấu vì dân" },
+      { "id": "D", "text": "Làm quan cách mạng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 34,
+    "sourceFile": "Screenshot 2026-12-04 131320.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng cộng sản Việt Nam là Đảng:",
+    "options": [
+      { "id": "A", "text": "Của xã hội" },
+      { "id": "B", "text": "Của nhân dân lao động và của dân tộc" },
+      { "id": "C", "text": "Của dân, do dân và vì dân" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 35,
+    "sourceFile": "Screenshot 2026-12-04 131324.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh chỉ ra nguyên tắc xây dựng mặt trận là gì?",
+    "options": [
+      { "id": "A", "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương dân chủ" },
+      { "id": "B", "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương dân quyền" },
+      { "id": "C", "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương quần chúng" },
+      { "id": "D", "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương nhân dân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 36,
+    "sourceFile": "Screenshot 2026-12-04 131331.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích, có lý, có tình" },
+      { "id": "B", "text": "Đoàn kết trên cơ sở thống nhất mục tiêu độc lập của dân tộc mình và mục tiêu của nhân loại" },
+      { "id": "C", "text": "Đoàn kết trên cơ sở thống nhất mục tiêu và mục đích, có lý, có tình" },
+      { "id": "D", "text": "Đoàn kết trên cơ sở thống nhất lợi ích và chủ nghĩa dân tộc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 37,
+    "sourceFile": "Screenshot 2026-12-04 131336.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đâu là lực lượng lãnh đạo Mặt trận dân tộc thống nhất?",
+    "options": [
+      { "id": "A", "text": "Nhà nước" },
+      { "id": "B", "text": "Đảng Cộng sản" },
+      { "id": "C", "text": "Chính phủ" },
+      { "id": "D", "text": "Quốc hội" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 38,
+    "sourceFile": "Screenshot 2026-12-04 131340.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là gì?",
+    "options": [
+      { "id": "A", "text": "Liên minh công-nông" },
+      { "id": "B", "text": "Liên minh công-nông, lao động trí óc" },
+      { "id": "C", "text": "Liên minh công-nông và các tầng lớp lao động khác" },
+      { "id": "D", "text": "Liên minh công-nông và các lực lượng yêu nước khác" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 39,
+    "sourceFile": "Screenshot 2026-12-04 131343.png",
+    "chooseCount": 1,
+    "question": "Đâu là luận điểm sáng tạo của Hồ Chí Minh về vấn đề lãnh đạo của Đảng?",
+    "options": [
+      { "id": "A", "text": "Lý luận về Đảng Cộng sản cầm quyền" },
+      { "id": "B", "text": "Tư duy của Đảng Cộng sản" },
+      { "id": "C", "text": "Đường lối của Đảng Cộng sản" },
+      { "id": "D", "text": "Đội ngũ lãnh đạo của Đảng Cộng sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 40,
+    "sourceFile": "Screenshot 2026-12-04 131347.png",
+    "chooseCount": 2,
+    "question": "Theo Hồ Chí Minh, tại sao phải đoàn kết quốc tế? Lựa chọn 2 đáp án.",
+    "options": [
+      { "id": "A", "text": "Nhằm kết hợp sức mạnh dân tộc và sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng" },
+      { "id": "B", "text": "Góp phần cùng nhân dân thế giới thực hiện các mục tiêu cách mạng" },
+      { "id": "C", "text": "Vì đây là mục tiêu, nhiệm vụ hàng đầu của cách mạng Việt Nam" },
+      { "id": "D", "text": "Nhằm kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc" }
+    ],
+    "answers": ["A", "B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  }
+]

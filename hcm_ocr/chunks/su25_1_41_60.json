@@ -1,0 +1,420 @@
+[
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 41,
+    "sourceFile": "Screenshot 2026-12-04 145707.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc là gì?",
+    "options": [
+      { "id": "A", "text": "Đoàn kết công-nông" },
+      { "id": "B", "text": "Đoàn kết công-nông-lao động trí óc" },
+      { "id": "C", "text": "Đoàn kết công-nông và các tầng lớp xã hội khác" },
+      { "id": "D", "text": "Đại đoàn kết toàn dân" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D", "D", "D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 42,
+    "sourceFile": "Screenshot 2026-12-04 145711.png",
+    "chooseCount": 1,
+    "question": "Đại đoàn kết dân tộc được xác định là nhiệm vụ nào trong những nhiệm vụ dưới đây của Đảng và của toàn dân tộc ta?",
+    "options": [
+      { "id": "A", "text": "Cơ bản của Đảng và của dân tộc" },
+      { "id": "B", "text": "Hàng đầu của Đảng và của dân tộc" },
+      { "id": "C", "text": "Quan trọng của Đảng và của dân tộc ta" },
+      { "id": "D", "text": "Thiết yếu" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 43,
+    "sourceFile": "Screenshot 2026-12-04 145719.png",
+    "chooseCount": 1,
+    "question": "Chọn câu trả lời đúng nhất với tư tưởng Hồ Chí Minh về vai trò của đại đoàn kết dân tộc?",
+    "options": [
+      { "id": "A", "text": "Đại đoàn kết dân tộc là vấn đề sách lược" },
+      { "id": "B", "text": "Đại đoàn kết dân tộc là vấn đề chiến lược" },
+      { "id": "C", "text": "Đại đoàn kết dân tộc là thủ đoạn chính trị" },
+      { "id": "D", "text": "Đại đoàn kết dân tộc là phương pháp chính trị" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 44,
+    "sourceFile": "Screenshot 2026-12-04 145723.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?",
+    "options": [
+      { "id": "A", "text": "Phụng sự nhân dân" },
+      { "id": "B", "text": "Phụng sự cách mạng" },
+      { "id": "C", "text": "Phụng sự tổ quốc" },
+      { "id": "D", "text": "Phụng sự xã hội" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 45,
+    "sourceFile": "Screenshot 2026-12-04 145726.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh, lực lượng nào là chủ thể của khối đại đoàn kết dân tộc?",
+    "options": [
+      { "id": "A", "text": "Công nhân" },
+      { "id": "B", "text": "Toàn thể nhân dân" },
+      { "id": "C", "text": "Nông dân" },
+      { "id": "D", "text": "Không xác định lực lượng chủ thể" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B", "B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 46,
+    "sourceFile": "Screenshot 2026-12-04 145730.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, xây dựng khối đại đoàn kết toàn dân phải đứng vững trên lập trường nào?",
+    "options": [
+      { "id": "A", "text": "Lập trường giai cấp công nhân, giải quyết hài hòa mối quan hệ giai cấp - dân tộc" },
+      { "id": "B", "text": "Lập trường giai cấp tư sản, ưu tiên đấu tranh giai cấp" },
+      { "id": "C", "text": "Lập trường giai cấp nông dân, ưu tiên đấu tranh ruộng đất" },
+      { "id": "D", "text": "Lập trường trí thức, ưu tiên phát triển khoa học công nghệ" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 47,
+    "sourceFile": "Screenshot 2026-12-04 145734.png",
+    "chooseCount": 1,
+    "question": "Từ nào còn thiếu trong câu nói sau của Hồ Chí Minh?\n\"Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta (...) với họ\"",
+    "options": [
+      { "id": "A", "text": "Hợp tác" },
+      { "id": "B", "text": "Đoàn kết" },
+      { "id": "C", "text": "Bắt tay" },
+      { "id": "D", "text": "Chia sẻ" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 48,
+    "sourceFile": "Screenshot 2026-12-04 145738.png",
+    "chooseCount": 1,
+    "question": "Luận điểm “Công cuộc giải phóng anh em chỉ có thể thực hiện bằng sự nỗ lực của bản thân anh em” là của:",
+    "options": [
+      { "id": "A", "text": "C. Mác" },
+      { "id": "B", "text": "Ph. Ăngghen" },
+      { "id": "C", "text": "V.I.Lênin" },
+      { "id": "D", "text": "Hồ Chí Minh" }
+    ],
+    "answers": ["D"],
+    "answerSource": "comments",
+    "commentVotes": ["D"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 49,
+    "sourceFile": "Screenshot 2026-12-04 145743.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm Hồ Chí Minh, đại đoàn kết dân tộc phải luôn được nhận thức là vấn đề sống còn và quyết định đến điều gì trong cách mạng?",
+    "options": [
+      { "id": "A", "text": "Lực lượng của cách mạng" },
+      { "id": "B", "text": "Đích đến của cách mạng" },
+      { "id": "C", "text": "Thành bại của cách mạng" },
+      { "id": "D", "text": "Triển vọng của cách mạng" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 50,
+    "sourceFile": "Screenshot 2026-12-04 145749.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là:",
+    "options": [
+      { "id": "A", "text": "Liên minh công-nông" },
+      { "id": "B", "text": "Liên minh công-nông, lao động trí óc" },
+      { "id": "C", "text": "Liên minh công-nông và các tầng lớp lao động khác" },
+      { "id": "D", "text": "Liên minh công-nông và các lực lượng yêu nước khác" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments_conflict",
+    "commentVotes": ["B", "C", "B", "B", "C"],
+    "notes": "Comments split: 3x B vs 2x C"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 51,
+    "sourceFile": "Screenshot 2026-12-04 145753.png",
+    "chooseCount": 1,
+    "question": "Đề cập đến vấn đề dân tộc thuộc địa, khác với Mác và Lênin, Hồ Chí Minh bàn nhiều về cuộc đấu tranh nào:",
+    "options": [
+      { "id": "A", "text": "Chống chủ nghĩa phát xít, giải phóng giai cấp" },
+      { "id": "B", "text": "Chống địa chủ phong kiến, giải phóng cho nông dân" },
+      { "id": "C", "text": "Chống chủ nghĩa thực dân, đấu tranh giải phóng dân tộc ở thuộc địa" },
+      { "id": "D", "text": "Chống chủ nghĩa tư bản, giải phóng cho giai cấp" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 52,
+    "sourceFile": "Screenshot 2026-12-04 145757.png",
+    "chooseCount": 1,
+    "question": "Đâu là câu trả lời chính xác nhất trong tư tưởng Hồ Chí Minh về vấn đề dân tộc?",
+    "options": [
+      { "id": "A", "text": "Vấn đề dân tộc và vấn đề giai cấp là quan hệ chính trị" },
+      { "id": "B", "text": "Vấn đề dân tộc và vấn đề giai cấp là quan hệ kinh tế" },
+      { "id": "C", "text": "Vấn đề dân tộc và vấn đề giai cấp là quan hệ thể hiện trong mọi mặt của xã hội" },
+      { "id": "D", "text": "Vấn đề dân tộc và vấn đề giai cấp là quan hệ văn hoá" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 53,
+    "sourceFile": "Screenshot 2026-12-04 145801.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, mâu thuẫn chủ yếu ở thuộc địa, không thể điều hòa được là gì?",
+    "options": [
+      { "id": "A", "text": "Mâu thuẫn giữa giai cấp công nhân với chủ nghĩa thực dân" },
+      { "id": "B", "text": "Mâu thuẫn giữa dân tộc thuộc địa với thực dân, đế quốc" },
+      { "id": "C", "text": "Mâu thuẫn giữa giai cấp nông dân với giai cấp địa chủ bản xứ" },
+      { "id": "D", "text": "Tất cả các phương án trên" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 54,
+    "sourceFile": "Screenshot 2026-12-04 145805.png",
+    "chooseCount": 1,
+    "question": "Đâu là sự sáng tạo của Hồ Chí Minh về Chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      { "id": "A", "text": "Sáng tạo trong cách thức đi lên xây dựng chủ nghĩa xã hội" },
+      { "id": "B", "text": "Phương pháp bạo lực cách mạng" },
+      { "id": "C", "text": "Lựa chọn con đường đi lên xây dựng chủ nghĩa xã hội" },
+      { "id": "D", "text": "Phân tích đúng tình hình nước ta" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 55,
+    "sourceFile": "Screenshot 2026-12-04 145809.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, mục tiêu kinh tế của thời kỳ quá độ lên CNXH là:",
+    "options": [
+      { "id": "A", "text": "Công, lâm nghiệp hiện đại, khoa học - kỹ thuật tiên tiến, bóc lột được bỏ dần, vật chất được cải thiện" },
+      { "id": "B", "text": "Công, ngư nghiệp hiện đại, khoa học - kỹ thuật tiên tiến, bóc lột được bỏ dần, vật chất được cải thiện" },
+      { "id": "C", "text": "Công, nông nghiệp hiện đại, khoa học - kỹ thuật tiên tiến, bóc lột được bỏ dần, vật chất được cải thiện" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C", "C"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 56,
+    "sourceFile": "Screenshot 2026-12-04 145813.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng giải phóng dân tộc phải gắn liền với:",
+    "options": [
+      { "id": "A", "text": "Độc lập, tự do và hạnh phúc" },
+      { "id": "B", "text": "Dân quyền và tự do" },
+      { "id": "C", "text": "Nhân sinh và hạnh phúc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A", "A"],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 57,
+    "sourceFile": "Screenshot 2026-12-04 145817.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng sự ra đời của chủ nghĩa xã hội ở Việt Nam có ý nghĩa như thế nào?",
+    "options": [
+      { "id": "A", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng Việt Nam." },
+      { "id": "B", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng thế giới" },
+      { "id": "C", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng Đông Nam Á." },
+      { "id": "D", "text": "Sự ra đời của CNXH ở Việt Nam là sản phẩm tất yếu của quá trình phát triển lịch sử, quá trình cách mạng Châu Á" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 58,
+    "sourceFile": "Screenshot 2026-12-04 145821.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh vạch ra mục tiêu của cách mạng giải phóng dân tộc thuộc địa là:",
+    "options": [
+      { "id": "A", "text": "Đánh đổ ách thống trị của chủ nghĩa thực dân, giành độc lập dân tộc và thiết lập chính quyền của nhân dân" },
+      { "id": "B", "text": "Đánh đổ ách thống trị của chủ nghĩa thực dân, giành độc lập dân tộc và thiết lập chính quyền về tay người lao động" },
+      { "id": "C", "text": "Đánh đổ ách thống trị của chủ nghĩa thực dân, giành độc lập dân tộc và thiết lập chính quyền về tay lực lượng cách mạng" },
+      { "id": "D", "text": "Đánh đổ ách thống trị của chủ nghĩa thực dân, giành độc lập dân tộc và thiết lập chính quyền của công nông" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 59,
+    "sourceFile": "Screenshot 2026-12-04 145824.png",
+    "chooseCount": 1,
+    "question": "Con đường cứu nước của Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội" },
+      { "id": "B", "text": "Giải phóng dân tộc gắn liền với chủ nghĩa xã hội" },
+      { "id": "C", "text": "Giải phóng dân tộc gắn với chủ nghĩa dân tộc" },
+      { "id": "D", "text": "Độc lập dân tộc gắn liền với chế độ dân chủ" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "su25_1",
+    "semester": "SU25",
+    "year": 2025,
+    "examName": "HCM202 - SU25 - B5 - FE",
+    "sourceFolder": "hcm/su25/1",
+    "qNum": 60,
+    "sourceFile": "Screenshot 2026-12-04 145829.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, tính chất và nhiệm vụ hàng đầu của cách mạng ở thuộc địa là gì?",
+    "options": [
+      { "id": "A", "text": "Giải phóng dân tộc" },
+      { "id": "B", "text": "Giải phóng thế giới" },
+      { "id": "C", "text": "Giải phóng nhân loại" },
+      { "id": "D", "text": "Giải phóng giai cấp" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": "Comment gốc ghi 'â' (lỗi gõ Telex cho 'a')"
+  }
+]

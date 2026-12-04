@@ -1,0 +1,422 @@
+[
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 130406.png",
+    "chooseCount": 1,
+    "question": "Một trong những giá trị của văn hoá phương Tây được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là gì?",
+    "options": [
+      { "id": "A", "text": "Tư tưởng văn hoá dân chủ và cách mạng của cách mạng Pháp và cách mạng Mỹ" },
+      { "id": "B", "text": "Những mặt tích cực của Nho Giáo" },
+      { "id": "C", "text": "Triết học cổ điển Đức" },
+      { "id": "D", "text": "Kinh tế chính trị cổ điển Anh" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 130413.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Tất Thành ở Anh vào thời gian nào?",
+    "options": [
+      { "id": "A", "text": "1911-1912" },
+      { "id": "B", "text": "1912-1913" },
+      { "id": "C", "text": "1913-1917" },
+      { "id": "D", "text": "1911-1915" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 130417.png",
+    "chooseCount": 1,
+    "question": "Một trong những truyền thống tốt đẹp của tư tưởng và văn hoá Việt Nam được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là:",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa yêu nước Việt Nam" },
+      { "id": "B", "text": "Chủ nghĩa tu thân" },
+      { "id": "C", "text": "Lòng nhân ái của người Việt" },
+      { "id": "D", "text": "Tư tưởng vị tha của dân tộc Việt Nam" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 130420.png",
+    "chooseCount": 1,
+    "question": "Nguyễn Ái Quốc là người Việt Nam thứ mấy tham gia vào Đảng Cộng sản Pháp?",
+    "options": [
+      { "id": "A", "text": "Thứ nhất" },
+      { "id": "B", "text": "Thứ hai" },
+      { "id": "C", "text": "Thứ ba" },
+      { "id": "D", "text": "Thứ tư" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 130425.png",
+    "chooseCount": 1,
+    "question": "Điểm khác nhau trong tư tưởng về xây dựng nhà nước của Hồ Chí Minh và các bậc tiền nhân trong lịch sử là gì?",
+    "options": [
+      { "id": "A", "text": "Con đường cứu nước" },
+      { "id": "B", "text": "Phương pháp cứu nước" },
+      { "id": "C", "text": "Tinh thần yêu nước" },
+      { "id": "D", "text": "Dựa vào tài năng, trí tuệ của các vị lãnh đạo" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 130432.png",
+    "chooseCount": 1,
+    "question": "Báo Le Paria (Người Cùng khổ) do Nguyễn Ái Quốc đồng sáng lập, ra số đầu tiên khi nào?",
+    "options": [
+      { "id": "A", "text": "30/12/1920" },
+      { "id": "B", "text": "1/4/1921" },
+      { "id": "C", "text": "1/4/1922" },
+      { "id": "D", "text": "1/4/1923" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 130437.png",
+    "chooseCount": 1,
+    "question": "Quan điểm nào dưới đây thuộc về bản chất của CNXH trong tư tưởng Hồ Chí Minh ?",
+    "options": [
+      { "id": "A", "text": "Là chế độ không còn người bóc lột người" },
+      { "id": "B", "text": "Là chế độ còn một ít người bóc lột" },
+      { "id": "C", "text": "Là chế độ người bóc lột bị khinh rẻ" },
+      { "id": "D", "text": "Là chế độ người bóc lột được thừa nhận" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 130441.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, động lực chủ yếu để phát triển đất nước là gì?",
+    "options": [
+      { "id": "A", "text": "Sức mạnh đoàn kết của cả cộng đồng dân tộc" },
+      { "id": "B", "text": "Sức mạnh của cá nhân con người" },
+      { "id": "C", "text": "Sức mạnh thời đại" },
+      { "id": "D", "text": "Vai trò lãnh đạo của Đảng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 130444.png",
+    "chooseCount": 1,
+    "question": "Trong mối quan hệ giữa văn hóa, kinh tế, chính trị, Hồ Chí Minh coi chế độ chính trị và nền kinh tế có quan hệ như thế nào đến văn hóa?",
+    "options": [
+      { "id": "A", "text": "Nền tảng và quyết định tính chất của văn hóa" },
+      { "id": "B", "text": "Cơ sở và quyết định đến bản chất của văn hóa" },
+      { "id": "C", "text": "Cái quyết định đến văn hóa" },
+      { "id": "D", "text": "Cơ sở phát triển văn hóa" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 130449.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi:",
+    "options": [
+      { "id": "A", "text": "Phải đi theo con đường cách mạng vô sản" },
+      { "id": "B", "text": "Phải đi theo con đường cách mạng Pháp, Mỹ" },
+      { "id": "C", "text": "Phải đi theo con đường cách mạng tháng Mười Nga" },
+      { "id": "D", "text": "Phải đi theo con đường cách mạng của các bậc tiền bối Việt Nam" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 130457.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, chỉ có... mới giải phóng được các dân tộc bị áp bức và giai cấp công nhân toàn thế giới. Từ nào còn thiếu trong câu trên?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa xã hội và chủ nghĩa cộng sản" },
+      { "id": "B", "text": "Giai cấp công nhân và giai cấp nông dân" },
+      { "id": "C", "text": "Giai cấp công nhân và nhân dân lao động" },
+      { "id": "D", "text": "Đảng Cộng sản và giai cấp công nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 130503.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, nội dung cốt lõi của vấn đề dân tộc thuộc địa là gì?",
+    "options": [
+      { "id": "A", "text": "Tự do, dân chủ" },
+      { "id": "B", "text": "Độc lập, tự do" },
+      { "id": "C", "text": "Người cày có ruộng" },
+      { "id": "D", "text": "Quyền con người" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 130507.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng cầm quyền, vì vậy, mỗi cán bộ đảng viên cần phải làm gì?",
+    "options": [
+      { "id": "A", "text": "Hết lòng phục vụ giai cấp công nhân" },
+      { "id": "B", "text": "Ra sức học tập, trau dồi chuyên môn, trình độ" },
+      { "id": "C", "text": "Thực sự thấm nhuần đạo đức cách mạng, cần, kiệm, liêm, chính, chí công vô tư" },
+      { "id": "D", "text": "Xây dựng khối đại đoàn kết dân tộc" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 130512.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, ngoài lợi ích của giai cấp, của nhân dân và toàn thể dân tộc Việt Nam, Đảng cần phải có thêm điều gì?",
+    "options": [
+      { "id": "A", "text": "Không còn lợi ích nào khác" },
+      { "id": "B", "text": "Còn vì lợi ích của mình" },
+      { "id": "C", "text": "Còn vì lợi ích của nhà nước" },
+      { "id": "D", "text": "Còn vì lợi ích cá nhân" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 130516.png",
+    "chooseCount": 1,
+    "question": "Điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về nhà nước pháp quyền là gì?",
+    "options": [
+      { "id": "A", "text": "Kết hợp nhuần nhuyễn cả pháp luật và đạo đức trong quản lý" },
+      { "id": "B", "text": "Đề cao đạo đức trong quản lý xã hội" },
+      { "id": "C", "text": "Đề cao luật pháp trong quản lý xã hội" },
+      { "id": "D", "text": "Đề cao công tác kiểm tra giám sát hoạt động của tổ chức đảng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 130520.png",
+    "chooseCount": 1,
+    "question": "Luận điểm “Không có sự đồng tình ủng hộ của đại đa số nhân dân lao động đối với đội tiên phong của mình tức là đối với giai cấp vô sản, thì cách mạng vô sản không thể thực hiện được” là của ai?",
+    "options": [
+      { "id": "A", "text": "C. Mác" },
+      { "id": "B", "text": "Ph. Ăngghen" },
+      { "id": "C", "text": "V.I. Lênin" },
+      { "id": "D", "text": "Hồ Chí Minh" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 130524.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh lưu ý xây dựng nhà nước có hiệu lực pháp lý mạnh mẽ phải xây dựng điều gì?",
+    "options": [
+      { "id": "A", "text": "Xây dựng đội ngũ cán bộ, công chức đủ đức, tài" },
+      { "id": "B", "text": "Xây dựng đội ngũ cán bộ, công chức đủ phẩm chất" },
+      { "id": "C", "text": "Xây dựng đội ngũ cán bộ, công chức đủ giỏi" },
+      { "id": "D", "text": "Xây dựng đội ngũ cán bộ, công chức đủ tốt" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 130528.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, đánh giá cán bộ cần phải như thế nào?",
+    "options": [
+      { "id": "A", "text": "Tiến hành thường xuyên" },
+      { "id": "B", "text": "Khách quan, trung thực" },
+      { "id": "C", "text": "Phải tự biết mình, biết người" },
+      { "id": "D", "text": "Phải đủ trong sạch" }
+    ],
+    "answers": ["B"],
+    "answerSource": "comments",
+    "commentVotes": ["B"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 130532.png",
+    "chooseCount": 1,
+    "question": "Trong Mặt trận dân tộc thống nhất, Đảng Cộng sản đóng vai trò là gì?",
+    "options": [
+      { "id": "A", "text": "Thành viên của Mặt trận dân tộc thống nhất" },
+      { "id": "B", "text": "Lực lượng lãnh đạo Mặt trận dân tộc thống nhất" },
+      { "id": "C", "text": "Vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận dân tộc thống nhất" },
+      { "id": "D", "text": "Đại biểu của giai cấp công nhân trong Mặt trận dân tộc thống nhất" }
+    ],
+    "answers": ["C"],
+    "answerSource": "comments",
+    "commentVotes": ["C"],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_1",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_RE_412047",
+    "sourceFolder": "hcm/fa26/1",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 130537.png",
+    "chooseCount": 1,
+    "question": "Khi bàn về vấn đề đại đoàn kết toàn dân tộc, Hồ Chí Minh đi đến kết luận có tính tổng kết: “Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công”. Ý nghĩa của tổng kết này là gì?",
+    "options": [
+      { "id": "A", "text": "Nói về vai trò của đại đoàn kết toàn dân tộc" },
+      { "id": "B", "text": "Nói về hình thức của đại đoàn kết toàn dân tộc" },
+      { "id": "C", "text": "Nói về bản chất của đại đoàn kết toàn dân tộc" },
+      { "id": "D", "text": "Nói về mục tiêu của đại đoàn kết toàn dân tộc" }
+    ],
+    "answers": ["A"],
+    "answerSource": "comments",
+    "commentVotes": ["A"],
+    "notes": ""
+  }
+]

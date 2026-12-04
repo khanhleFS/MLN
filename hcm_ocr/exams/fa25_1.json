@@ -1,0 +1,2277 @@
+[
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 1,
+    "sourceFile": "Screenshot 2026-12-04 140315.png",
+    "chooseCount": 1,
+    "question": "Trong các luận điểm sau đây về văn hóa, luận điểm nào Hồ Chí Minh nói về tính chất của nền văn hóa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phải nâng cao trình độ văn hóa của nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Phải xây dựng một nền văn hóa dân tộc, khoa học và đại chúng"
+      },
+      {
+        "id": "C",
+        "text": "Văn hóa cũng là một mặt trận"
+      },
+      {
+        "id": "D",
+        "text": "Xây dựng đức tin vững chắc"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 2,
+    "sourceFile": "Screenshot 2026-12-04 140318.png",
+    "chooseCount": 1,
+    "question": "Tác phẩm Đời sống mới được Hồ Chí Minh công bố năm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1930"
+      },
+      {
+        "id": "B",
+        "text": "1945"
+      },
+      {
+        "id": "C",
+        "text": "1947"
+      },
+      {
+        "id": "D",
+        "text": "1951"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 3,
+    "sourceFile": "Screenshot 2026-12-04 140323.png",
+    "chooseCount": 1,
+    "question": "Lối sống ích kỷ, chỉ biết có riêng mình, thu vén cho riêng mình, chỉ thấy công lao của mình mà quên công lao của người khác. Theo Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa cá nhân"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa vị kỷ"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa tư bản"
+      },
+      {
+        "id": "D",
+        "text": "Phong cách tiểu tư sản"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 4,
+    "sourceFile": "Screenshot 2026-12-04 140328.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, văn hóa là đời sống tinh thần của xã hội, thuộc yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiến trúc thượng tầng"
+      },
+      {
+        "id": "B",
+        "text": "Cơ sở hạ tầng"
+      },
+      {
+        "id": "C",
+        "text": "Phương thức sản xuất"
+      },
+      {
+        "id": "D",
+        "text": "Lực lượng sản xuất"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 5,
+    "sourceFile": "Screenshot 2026-12-04 140332.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, chí công vô tư là nêu cao chủ nghĩa tập thể, trừ bỏ vấn đề gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa cá nhân"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa tư nhân"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa tư bản"
+      },
+      {
+        "id": "D",
+        "text": "Chủ nghĩa vị kỷ"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 6,
+    "sourceFile": "Screenshot 2026-12-04 140336.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng: “Vì ... loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về mặc, ăn, ở và các phương thức sử dụng”. Từ nào còn thiếu trong dấu ...?",
+    "options": [
+      {
+        "id": "A",
+        "text": "lẽ sinh tồn cũng như mục đích của cuộc sống"
+      },
+      {
+        "id": "B",
+        "text": "nhu cầu đời sống và tinh thần"
+      },
+      {
+        "id": "C",
+        "text": "mục đích phát triển và sinh tồn"
+      },
+      {
+        "id": "D",
+        "text": "cuộc sống"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 7,
+    "sourceFile": "Screenshot 2026-12-04 140341.png",
+    "chooseCount": 1,
+    "question": "Từ nào còn thiếu trong khẳng định sau?\nHồ Chí Minh cho rằng: “Người cách mạng phải có (...) làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trí tuệ"
+      },
+      {
+        "id": "B",
+        "text": "Phương pháp cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Đạo đức cách mạng"
+      },
+      {
+        "id": "D",
+        "text": "Ý chí cách mạng"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 8,
+    "sourceFile": "Screenshot 2026-12-04 140346.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng khuyết điểm của thanh niên là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chuộng hình thức"
+      },
+      {
+        "id": "B",
+        "text": "Chuộng tự do"
+      },
+      {
+        "id": "C",
+        "text": "Chuộng lợi"
+      },
+      {
+        "id": "D",
+        "text": "Chuộng hưởng thụ"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "A",
+      "C",
+      "A",
+      "A",
+      "A"
+    ],
+    "notes": "Comments split: 4x A vs 1x C"
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 9,
+    "sourceFile": "Screenshot 2026-12-04 140353.png",
+    "chooseCount": 1,
+    "question": "Luận điểm “Đoàn kết, đoàn kết, đại đoàn kết; Thành công, thành công, đại thành công” của Chủ tịch Hồ Chí Minh được trích từ tác phẩm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bài nói chuyện tại trong buổi Bế mạc Đại hội thành lập Mặt trận Tổ Quốc Việt Nam"
+      },
+      {
+        "id": "B",
+        "text": "Bài nói chuyện tại Hội nghị mở rộng Ủy ban Mặt trận Tổ quốc Việt Nam"
+      },
+      {
+        "id": "C",
+        "text": "Bài nói chuyện tại Đại hội đại biểu Mặt trận Tổ Quốc Việt Nam lần thứ II"
+      },
+      {
+        "id": "D",
+        "text": "Buổi nói chuyện với cán bộ, chiến sĩ Đại đoàn Quân Tiên Phong"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 10,
+    "sourceFile": "Screenshot 2026-12-04 140356.png",
+    "chooseCount": 1,
+    "question": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trung với nước, hiếu với dân"
+      },
+      {
+        "id": "B",
+        "text": "Trung với nước, hiếu với đồng bào"
+      },
+      {
+        "id": "C",
+        "text": "Trung với nước, hiếu với cách mạng"
+      },
+      {
+        "id": "D",
+        "text": "Trung với nước, hiếu với xã hội"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 11,
+    "sourceFile": "Screenshot 2026-12-04 140401.png",
+    "chooseCount": 1,
+    "question": "Theo Tư tưởng Hồ Chí Minh, văn hoá có mấy chức năng chủ yếu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hai"
+      },
+      {
+        "id": "B",
+        "text": "Ba"
+      },
+      {
+        "id": "C",
+        "text": "Bốn"
+      },
+      {
+        "id": "D",
+        "text": "Năm"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 12,
+    "sourceFile": "Screenshot 2026-12-04 140405.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, trung với nước là tuyệt đối trung thành với sự nghiệp dựng nước và giữ nước, trung thành với con đường đi lên của đất nước; là suốt đời phấn đấu cho ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đảng, cho cách mạng"
+      },
+      {
+        "id": "B",
+        "text": "Nhà nước, cho cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Dân tộc, cho cách mạng"
+      },
+      {
+        "id": "D",
+        "text": "Cách mạng, quần chúng"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 13,
+    "sourceFile": "Screenshot 2026-12-04 140410.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng đạo đức có vai trò thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đạo đức là gốc của người cách mạng"
+      },
+      {
+        "id": "B",
+        "text": "Đạo đức là gốc của người xã hội"
+      },
+      {
+        "id": "C",
+        "text": "Đạo đức là gốc của người công chúng"
+      },
+      {
+        "id": "D",
+        "text": "Đạo đức là gốc của người lãnh đạo"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 14,
+    "sourceFile": "Screenshot 2026-12-04 140416.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, căn bệnh nào là một thứ vi trùng rất độc, đẻ ra hàng trăm thứ bệnh nguy hiểm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa tư bản"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa cá nhân"
+      },
+      {
+        "id": "C",
+        "text": "Sự lười biếng"
+      },
+      {
+        "id": "D",
+        "text": "Thói quen và truyền thống lạc hậu"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B"
+    ],
+    "notes": "Mép trái cắt mất chữ T trong 'Theo' và nhãn A/B/C/D"
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 15,
+    "sourceFile": "Screenshot 2026-12-04 140422.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, tham ô, lãng phí được ví như giặc gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ngoại xâm"
+      },
+      {
+        "id": "B",
+        "text": "Nội xâm"
+      },
+      {
+        "id": "C",
+        "text": "Mỹ"
+      },
+      {
+        "id": "D",
+        "text": "Giặc dốt"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 16,
+    "sourceFile": "Screenshot 2026-12-04 140425.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Đảng Cộng sản Việt Nam tại Đại hội đại biểu toàn quốc lần thứ XI. Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và kế thừa giá trị nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sự vận dụng sáng tạo chủ nghĩa Mác - Lênin trong điều kiện cụ thể của nước ta"
+      },
+      {
+        "id": "B",
+        "text": "Sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta"
+      },
+      {
+        "id": "C",
+        "text": "Sự vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta"
+      },
+      {
+        "id": "D",
+        "text": "Sự phát triển chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 17,
+    "sourceFile": "Screenshot 2026-12-04 140430.png",
+    "chooseCount": 1,
+    "question": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng Cộng sản Việt Nam đưa ra định nghĩa: “Tư tưởng Hồ Chí Minh là ... toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam.” Từ nào còn thiếu trong dấu ...?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hệ thống các luận điểm"
+      },
+      {
+        "id": "B",
+        "text": "Hệ thống các quan điểm"
+      },
+      {
+        "id": "C",
+        "text": "Hệ thống các tư tưởng"
+      },
+      {
+        "id": "D",
+        "text": "Hệ thống các vấn đề"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 18,
+    "sourceFile": "Screenshot 2026-12-04 140434.png",
+    "chooseCount": 1,
+    "question": "Vận dụng tư tưởng Hồ Chí Minh cần phải nắm vững quan điểm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quan điểm lịch sử thế giới"
+      },
+      {
+        "id": "B",
+        "text": "Quan điểm lịch sử Việt Nam"
+      },
+      {
+        "id": "C",
+        "text": "Quan điểm lịch sử cụ thể"
+      },
+      {
+        "id": "D",
+        "text": "Quan điểm phát triển"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 19,
+    "sourceFile": "Screenshot 2026-12-04 140440.png",
+    "chooseCount": 1,
+    "question": "Khái niệm tư tưởng Hồ Chí Minh mà Đại hội IX (2001) nêu lên KHÔNG bao gồm nội dung nào sau đây?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "B",
+        "text": "Nguồn gốc tư tưởng, lý luận của tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "C",
+        "text": "Nội dung tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "D",
+        "text": "Kết cấu tư tưởng Hồ Chí Minh"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 20,
+    "sourceFile": "Screenshot 2026-12-04 140446.png",
+    "chooseCount": 1,
+    "question": "Trong tư tưởng Hồ Chí Minh về cách mạng Việt Nam được xem là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hệ thống các quan điểm cụ thể về cách mạng Việt Nam"
+      },
+      {
+        "id": "B",
+        "text": "Một nhóm các quan điểm cụ thể về cách mạng Việt Nam"
+      },
+      {
+        "id": "C",
+        "text": "Một hệ thống các học thuyết về cách mạng Việt Nam"
+      },
+      {
+        "id": "D",
+        "text": "Một hệ thống quan điểm toàn diện và sâu sắc về cách mạng Việt Nam"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D",
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 21,
+    "sourceFile": "Screenshot 2026-12-04 140450.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh chỉ ra nguyên tắc xây dựng mặt trận là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương dân chủ"
+      },
+      {
+        "id": "B",
+        "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương dân quyền"
+      },
+      {
+        "id": "C",
+        "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương quần chúng"
+      },
+      {
+        "id": "D",
+        "text": "Mặt trận phải hoạt động theo nguyên tắc hiệp thương nhân dân"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 22,
+    "sourceFile": "Screenshot 2026-12-04 140457.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, một trong những đặc điểm của Nhà nước pháp quyền là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nguyên tắc cơ bản của Nhà nước là hiệp thương dân chủ"
+      },
+      {
+        "id": "B",
+        "text": "Nhà nước lãnh đạo nhân dân thực hiện các nhiệm vụ cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Sự lãnh đạo của Đảng đối với Nhà nước"
+      },
+      {
+        "id": "D",
+        "text": "Nhà nước hợp hiến, hợp pháp"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D",
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 23,
+    "sourceFile": "Screenshot 2026-12-04 140502.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, vai trò của nhân dân là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ thể của quyền lực"
+      },
+      {
+        "id": "B",
+        "text": "Khách thể của quyền lực"
+      },
+      {
+        "id": "C",
+        "text": "Nguồn gốc của quyền lực"
+      },
+      {
+        "id": "D",
+        "text": "Sức mạnh của quyền lực"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 24,
+    "sourceFile": "Screenshot 2026-12-04 140510.png",
+    "chooseCount": 1,
+    "question": "Luận điểm \"Không có sự đồng tình ủng hộ của đại đa số nhân dân lao động đối với đội tiền phong của mình tức là đối với giai cấp vô sản, thì cách mạng vô sản không thể thực hiện được\" là của ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C. Mác"
+      },
+      {
+        "id": "B",
+        "text": "Ph. Ăngghen"
+      },
+      {
+        "id": "C",
+        "text": "V.I. Lênin"
+      },
+      {
+        "id": "D",
+        "text": "Hồ Chí Minh"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 25,
+    "sourceFile": "Screenshot 2026-12-04 140515.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng cầm quyền, vì vậy, mỗi cán bộ đảng viên cần phải làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hết lòng phục vụ giai cấp công nhân"
+      },
+      {
+        "id": "B",
+        "text": "Ra sức học tập, trau dồi chuyên môn, trình độ"
+      },
+      {
+        "id": "C",
+        "text": "Thực sự thấm nhuần đạo đức cách mạng, cần, kiệm, liêm, chính, chí công vô tư"
+      },
+      {
+        "id": "D",
+        "text": "Xây dựng khối đại đoàn kết dân tộc"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 26,
+    "sourceFile": "Screenshot 2026-12-04 140628.png",
+    "chooseCount": 1,
+    "question": "Đâu là nội dung trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đại đoàn kết dân tộc là truyền thống quý báu của dân tộc ta."
+      },
+      {
+        "id": "B",
+        "text": "Đoàn kết dân tộc là cốt lõi của truyền thống dân tộc."
+      },
+      {
+        "id": "C",
+        "text": "Đại đoàn toàn dân là cốt lõi của chủ nghĩa yêu nước."
+      },
+      {
+        "id": "D",
+        "text": "Đoàn kết toàn dân tộc chỉ là nhiệm vụ sách lược, nhất thời."
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 27,
+    "sourceFile": "Screenshot 2026-12-04 140634.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản là nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đi đến thắng lợi, luận điểm trên phản ánh điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xác định vị thế cầm quyền của Đảng"
+      },
+      {
+        "id": "B",
+        "text": "Xác định vai trò lãnh đạo của Đảng"
+      },
+      {
+        "id": "C",
+        "text": "Xác định mục đích của Đảng"
+      },
+      {
+        "id": "D",
+        "text": "Xác định nhiệm vụ của Đảng"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 28,
+    "sourceFile": "Screenshot 2026-12-04 140637.png",
+    "chooseCount": 1,
+    "question": "Đâu là quan điểm của Hồ Chí Minh về xây dựng nhà nước có hiệu lực pháp lý mạnh mẽ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoạt động quản lý nhà nước bằng Hiến pháp và pháp luật, chú trọng đưa pháp luật vào cuộc sống"
+      },
+      {
+        "id": "B",
+        "text": "Hoạt động quản lý nhà nước bằng Hiến pháp và pháp luật, chú trọng đưa pháp luật vào thực tiễn"
+      },
+      {
+        "id": "C",
+        "text": "Hoạt động quản lý nhà nước bằng Hiến pháp và pháp luật, chú trọng đưa pháp luật vào xã hội"
+      },
+      {
+        "id": "D",
+        "text": "Hoạt động quản lý nhà nước bằng Hiến pháp và pháp luật, chú trọng đưa pháp luật vào đời sống kinh tế"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 29,
+    "sourceFile": "Screenshot 2026-12-04 140641.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Đảng lãnh đạo Nhà nước bằng các phương thức nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đường lối, chủ trương, chính sách"
+      },
+      {
+        "id": "B",
+        "text": "Qua các tổ chức Đảng, đảng viên trong bộ máy nhà nước"
+      },
+      {
+        "id": "C",
+        "text": "Bằng công tác kiểm tra"
+      },
+      {
+        "id": "D",
+        "text": "Qua các tổ chức tôn giáo, giáo phái"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "B",
+      "C",
+      "ABC",
+      "ABC",
+      "ABC"
+    ],
+    "notes": "Comments split: 3x ABC vs 1x B, 1x C (older comments collapsed); image has no explicit Choose count label"
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 30,
+    "sourceFile": "Screenshot 2026-12-04 140644.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, là người đầy tớ của dân không có nghĩa là \"tôi tớ, tôi đòi hay theo đuôi quần chúng\" mà cần phải làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hiểu và đánh giá đúng nhân dân nhằm đem lại các quyền và lợi ích cho nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Tận tâm, tận lực phụng sự nhân dân nhằm đem lại các quyền và lợi ích cho nhân dân"
+      },
+      {
+        "id": "C",
+        "text": "Phụng sự nhân dân và ra sức phấn đấu trở thành quan cách mạng"
+      },
+      {
+        "id": "D",
+        "text": "Đảm bảo mọi nguyện vọng của nhân dân được lắng nghe và đáp ứng"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 31,
+    "sourceFile": "Screenshot 2026-12-04 140648.png",
+    "chooseCount": 1,
+    "question": "Phẩm chất nào dưới đây không có trong nhân tố chủ quan dẫn đến hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một trái tim yêu nước thương dân, sẵn sàng chịu đựng hy sinh"
+      },
+      {
+        "id": "B",
+        "text": "Tư duy độc lập, tự chủ, sáng tạo, đầu óc phê phán tinh tường, sáng suốt"
+      },
+      {
+        "id": "C",
+        "text": "Bản lĩnh kiên định, luôn tin vào nhân dân, khiêm tốn, bình dị, ham học hỏi"
+      },
+      {
+        "id": "D",
+        "text": "Ham công danh, phú quý"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "D",
+      "D",
+      "D"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 32,
+    "sourceFile": "Screenshot 2026-12-04 140651.png",
+    "chooseCount": 1,
+    "question": "Giai đoạn nào sau đây hình thành cơ bản tư tưởng Hồ Chí Minh trong việc tìm thấy con đường cứu nước, giải phóng dân tộc ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1911 đến 1930"
+      },
+      {
+        "id": "B",
+        "text": "1911 đến 1920"
+      },
+      {
+        "id": "C",
+        "text": "1911 đến 1935"
+      },
+      {
+        "id": "D",
+        "text": "1908 đến 1911"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 33,
+    "sourceFile": "Screenshot 2026-12-04 140654.png",
+    "chooseCount": 1,
+    "question": "Khi so sánh về bản chất của Nhật và Pháp, Hồ chí Minh nhận định như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chẳng khác gì nhau"
+      },
+      {
+        "id": "B",
+        "text": "Khác nhau"
+      },
+      {
+        "id": "C",
+        "text": "Rất đặc biệt"
+      },
+      {
+        "id": "D",
+        "text": "Giống nhau"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 34,
+    "sourceFile": "Screenshot 2026-12-04 140659.png",
+    "chooseCount": 1,
+    "question": "Báo Le Paria (Người Cùng khổ) do Nguyễn Ái Quốc đồng sáng lập, ra số đầu tiên khi nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30/12/1920"
+      },
+      {
+        "id": "B",
+        "text": "1/4/1921"
+      },
+      {
+        "id": "C",
+        "text": "1/4/1922"
+      },
+      {
+        "id": "D",
+        "text": "1/4/1923"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 35,
+    "sourceFile": "Screenshot 2026-12-04 140702.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh được coi là linh hồn của cuộc kháng chiến chống Pháp trong giai đoạn nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1946 - 1954"
+      },
+      {
+        "id": "B",
+        "text": "1945 - 1954"
+      },
+      {
+        "id": "C",
+        "text": "1930 - 1945"
+      },
+      {
+        "id": "D",
+        "text": "1939 - 1945"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 36,
+    "sourceFile": "Screenshot 2026-12-04 140706.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh mất bao nhiêu năm bôn ba nước ngoài để tìm đường cứu nước?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 năm"
+      },
+      {
+        "id": "B",
+        "text": "25 năm"
+      },
+      {
+        "id": "C",
+        "text": "30 năm"
+      },
+      {
+        "id": "D",
+        "text": "35 năm"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 37,
+    "sourceFile": "Screenshot 2026-12-04 140709.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng tôn giáo nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tư duy, hành động, ứng xử của Phật giáo"
+      },
+      {
+        "id": "B",
+        "text": "Tư duy, hành động, ứng xử của Hồi giáo"
+      },
+      {
+        "id": "C",
+        "text": "Tư duy, hành động, ứng xử của Ấn Độ giáo"
+      },
+      {
+        "id": "D",
+        "text": "Tư duy, hành động, ứng xử của Kitô giáo"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 38,
+    "sourceFile": "Screenshot 2026-12-04 140712.png",
+    "chooseCount": 1,
+    "question": "Giai đoạn nào sau đây Hồ Chí Minh bổ sung và hoàn thiện tư tưởng của mình?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1911 đến 1920"
+      },
+      {
+        "id": "B",
+        "text": "1930 đến 1969"
+      },
+      {
+        "id": "C",
+        "text": "1941 đến 1969"
+      },
+      {
+        "id": "D",
+        "text": "1921 đến 1930"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 39,
+    "sourceFile": "Screenshot 2026-12-04 140721.png",
+    "chooseCount": 1,
+    "question": "Tư tưởng văn hoá phương Tây nào sau đây ảnh hưởng đến sự hình thành tư tưởng dân chủ Hồ Chí Minh trước khi người ra đi tìm đường cứu nước?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truyền thống văn hoá dân chủ, tiến bộ của Đức"
+      },
+      {
+        "id": "B",
+        "text": "Truyền thống văn hoá dân chủ, tiến bộ của Pháp"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa thực chứng Hoa Kỳ"
+      },
+      {
+        "id": "D",
+        "text": "Triết học phương Tây"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B",
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 40,
+    "sourceFile": "Screenshot 2026-12-04 140725.png",
+    "chooseCount": 1,
+    "question": "Truyền thống nào của dân tộc Việt Nam là nguồn gốc hình thành tư tưởng Hồ Chí Minh ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truyền thống yêu nước, lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      },
+      {
+        "id": "B",
+        "text": "Truyền thống lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      },
+      {
+        "id": "C",
+        "text": "Truyền thống nhân nghĩa, thủy chung, lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      },
+      {
+        "id": "D",
+        "text": "Truyền thống đoàn kết, lạc quan, yêu đời; có niềm tin vào chính nghĩa, tin vào sức mạnh của bản thân và dân tộc"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 41,
+    "sourceFile": "Screenshot 2026-12-04 140729.png",
+    "chooseCount": 1,
+    "question": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu thời đại"
+      },
+      {
+        "id": "B",
+        "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu của nhân loại"
+      },
+      {
+        "id": "C",
+        "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu đại chúng"
+      },
+      {
+        "id": "D",
+        "text": "Đảm bảo mục tiêu độc lập của dân tộc mình và mục tiêu của các nước đặt quan hệ ngoại giao"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 42,
+    "sourceFile": "Screenshot 2026-12-04 140733.png",
+    "chooseCount": 1,
+    "question": "Quan điểm nào sau đây thuộc vấn đề công tác cán bộ theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gần dân, học hỏi nhân dân, lắng nghe ý kiến nhân dân"
+      },
+      {
+        "id": "B",
+        "text": "Gần dân, học hỏi nhân dân, lắng nghe ý kiến ngoài đảng"
+      },
+      {
+        "id": "C",
+        "text": "Gần dân, học hỏi nhân dân, lắng nghe ý kiến mọi người"
+      },
+      {
+        "id": "D",
+        "text": "Gần dân, học hỏi nhân dân, lắng nghe ý kiến của mọi tầng lớp"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 43,
+    "sourceFile": "Screenshot 2026-12-04 140737.png",
+    "chooseCount": 1,
+    "question": "Vì sao Hồ Chí Minh lại khẳng định: đại đoàn kết toàn dân tộc phải được xác định là nhiệm vụ hàng đầu của Đảng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì đại đoàn kết toàn dân tộc không chỉ là khẩu hiệu chiến lược, mà còn là mục đích của cách mạng cần phải được quán triệt trong tất cả mọi lĩnh vực, từ đường lối, chủ trương, chính sách tới hoạt động thực tiễn của Đảng"
+      },
+      {
+        "id": "B",
+        "text": "Vì Đảng là lực lượng vận động, thuyết phục và hướng dẫn quần chúng nhân dân"
+      },
+      {
+        "id": "C",
+        "text": "Vì Đảng là lực lượng lãnh đạo cách mạng Việt Nam"
+      },
+      {
+        "id": "D",
+        "text": "Vì Đảng là lực lượng giáo dục, giác ngộ quần chúng nhân dân và liên lạc với vô sản các nước"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 44,
+    "sourceFile": "Screenshot 2026-12-04 140745.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, nguyên tắc hiệp thương dân chủ đòi hỏi tất cả mọi vấn đề của Mặt trận đều phải được đem ra cho tất cả các thành viên cùng nhau bàn bạc công khai, để đi đến nhất trí, loại trừ mọi sự áp đặt hay còn vấn đề nào khác nữa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dân chủ hình thức"
+      },
+      {
+        "id": "B",
+        "text": "Dân chủ tự nguyện"
+      },
+      {
+        "id": "C",
+        "text": "Chuyên quyền độc đoán"
+      },
+      {
+        "id": "D",
+        "text": "Không dân chủ"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 45,
+    "sourceFile": "Screenshot 2026-12-04 140748.png",
+    "chooseCount": 1,
+    "question": "Đối với phong trào cộng sản và công nhân quốc tế, Hồ Chí Minh giương cao ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội, thực hiện đoàn kết thống nhất trên nền tảng của chủ nghĩa Mác-Lênin và yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nghĩa yêu nước, có lý, có tình"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nghĩa quốc tế vô sản, có tình, có nghĩa"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nghĩa quốc tế vô sản, có lý, có tình"
+      },
+      {
+        "id": "D",
+        "text": "Chủ nghĩa yêu nước, có tình, có nghĩa"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 46,
+    "sourceFile": "Screenshot 2026-12-04 140752.png",
+    "chooseCount": 1,
+    "question": "Khẩu hiệu chiến lược: “Vô sản toàn thế giới và các dân tộc bị áp bức, đoàn kết lại” là của ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C. Mác"
+      },
+      {
+        "id": "B",
+        "text": "Ph. Ăngghen"
+      },
+      {
+        "id": "C",
+        "text": "V.I.Lênin"
+      },
+      {
+        "id": "D",
+        "text": "Hồ Chí Minh"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 47,
+    "sourceFile": "Screenshot 2026-12-04 140756.png",
+    "chooseCount": 1,
+    "question": "Hãy chọn phương án trả lời đúng nhất: Theo Hồ Chí Minh, để tập hợp được mọi lực lượng vào khối đại đoàn kết toàn dân, cần phải làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có chính sách đúng đắn"
+      },
+      {
+        "id": "B",
+        "text": "Có phương pháp phù hợp với từng đối tượng"
+      },
+      {
+        "id": "C",
+        "text": "Vừa có chính sách đúng đắn, vừa có phương pháp phù hợp với từng đối tượng"
+      },
+      {
+        "id": "D",
+        "text": "Chăm lo đời sống vật chất và tinh thần cho nhân dân"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 48,
+    "sourceFile": "Screenshot 2026-12-04 140800.png",
+    "chooseCount": 1,
+    "question": "Điều kiện thực hiện khối đại đoàn kết dân tộc trong tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truyền thống yêu thiên nhiên"
+      },
+      {
+        "id": "B",
+        "text": "Truyền thống yêu con người"
+      },
+      {
+        "id": "C",
+        "text": "Truyền thống yêu nước, nhân ái, tinh thần cố kết cộng đồng"
+      },
+      {
+        "id": "D",
+        "text": "Truyền thống yêu hoà bình"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 49,
+    "sourceFile": "Screenshot 2026-12-04 140804.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng công tác cán bộ cần chú ý điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hiểu và đánh giá đúng đảng viên"
+      },
+      {
+        "id": "B",
+        "text": "Hiểu và đánh giá đúng cán bộ"
+      },
+      {
+        "id": "C",
+        "text": "Hiểu và đánh giá đúng quần chúng"
+      },
+      {
+        "id": "D",
+        "text": "Phải tránh phê bình và tự phê bình"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 50,
+    "sourceFile": "Screenshot 2026-12-04 140828.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, để thực hiện được đoàn kết, cần xoá bỏ hết mọi thành kiến, cần phải (....) và giúp đỡ lẫn nhau cùng tiến bộ. Đâu là từ còn thiếu trong dấu ...?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nghiêm túc hợp tác"
+      },
+      {
+        "id": "B",
+        "text": "Thật thà hợp tác"
+      },
+      {
+        "id": "C",
+        "text": "Sẵn sàng hợp tác"
+      },
+      {
+        "id": "D",
+        "text": "Tích cực hợp tác"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "B"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 51,
+    "sourceFile": "Screenshot 2026-12-04 140833.png",
+    "chooseCount": 1,
+    "question": "Đâu là quan điểm đúng trong tư tưởng Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cách mạng tư sản dân quyền trước cách mạng thổ địa"
+      },
+      {
+        "id": "B",
+        "text": "Cách mạng thổ địa trước cách mạng tư sản dân quyền"
+      },
+      {
+        "id": "C",
+        "text": "Tiến hành đồng thời cách mạng tư sản dân quyền với cách mạng xã hội chủ nghĩa"
+      },
+      {
+        "id": "D",
+        "text": "Cách mạng vô sản dân quyền trước cách mạng thổ địa"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 52,
+    "sourceFile": "Screenshot 2026-12-04 140839.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, tính chất và nhiệm vụ hàng đầu của cách mạng ở thuộc địa là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giải phóng dân tộc"
+      },
+      {
+        "id": "B",
+        "text": "Giải phóng thế giới"
+      },
+      {
+        "id": "C",
+        "text": "Giải phóng nhân loại"
+      },
+      {
+        "id": "D",
+        "text": "Giải phóng giai cấp"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 53,
+    "sourceFile": "Screenshot 2026-12-04 140843.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh vạch ra mâu thuẫn cơ bản của cách mạng dân tộc thuộc địa là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhân dân với thực dân, phong kiến"
+      },
+      {
+        "id": "B",
+        "text": "Nhân dân với thực dân, địa chủ"
+      },
+      {
+        "id": "C",
+        "text": "Nhân dân với thực dân, đế quốc"
+      },
+      {
+        "id": "D",
+        "text": "Nhân dân với phong kiến, địa chủ"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "C",
+      "A",
+      "C",
+      "C",
+      "C"
+    ],
+    "notes": "Comments split: 4x C vs 1x A"
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 54,
+    "sourceFile": "Screenshot 2026-12-04 140848.png",
+    "chooseCount": 1,
+    "question": "Để có thể tận dụng thời cơ, vượt qua thách thức, trên cơ sở nhận thức và vận dụng sáng tạo tư tưởng Hồ Chí Minh, cần tập trung vào vấn đề nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiên định cách mạng"
+      },
+      {
+        "id": "B",
+        "text": "Kiên định phương pháp cách mạng"
+      },
+      {
+        "id": "C",
+        "text": "Kiên định theo chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "D",
+        "text": "Kiên định con đường xây dựng đất nước"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 55,
+    "sourceFile": "Screenshot 2026-12-04 140851.png",
+    "chooseCount": 1,
+    "question": "Con người xã hội chủ nghĩa theo Hồ Chí Minh được hiểu như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "“Có tư tưởng và tác phong xã hội chủ nghĩa”"
+      },
+      {
+        "id": "B",
+        "text": "“Những người nằm trong xã hội chủ nghĩa”"
+      },
+      {
+        "id": "C",
+        "text": "“Có ý thức xây dựng đất nước”"
+      },
+      {
+        "id": "D",
+        "text": "“Chăm lao động”"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 56,
+    "sourceFile": "Screenshot 2026-12-04 140856.png",
+    "chooseCount": 1,
+    "question": "Thực chất của giải phóng giai cấp theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xóa bỏ các giai cấp bóc lột với tính cách là giai cấp thống trị xã hội"
+      },
+      {
+        "id": "B",
+        "text": "Tiêu diệt cá nhân những con người thuộc các giai cấp bóc lột"
+      },
+      {
+        "id": "C",
+        "text": "Không chủ trương thủ tiêu giai cấp bóc lột thống trị xã hội"
+      },
+      {
+        "id": "D",
+        "text": "Xóa bỏ triệt tiêu các giai cấp thuộc về xã hội cũ"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 57,
+    "sourceFile": "Screenshot 2026-12-04 140859.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng cách mạng giải phóng dân tộc cần tiến hành bởi con đường nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Con đường cách mạng bất bạo động"
+      },
+      {
+        "id": "B",
+        "text": "Con đường cách mạng bạo lực"
+      },
+      {
+        "id": "C",
+        "text": "Con đường cách mạng ôn hòa"
+      },
+      {
+        "id": "D",
+        "text": "Con đường đấu tranh dân chủ"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "answerSource": "comments_conflict",
+    "commentVotes": [
+      "B",
+      "D",
+      "B"
+    ],
+    "notes": "Comments split: 2x B vs 1x D"
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 58,
+    "sourceFile": "Screenshot 2026-12-04 140903.png",
+    "chooseCount": 1,
+    "question": "Đâu là nội dung tư tưởng của Hồ Chí Minh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giữ vững độc lập của dân tộc mình đồng thời tôn trọng độc lập của các dân tộc khác"
+      },
+      {
+        "id": "B",
+        "text": "Giữ vững độc lập của dân tộc mình đồng thời kính trọng độc lập của các dân tộc khác"
+      },
+      {
+        "id": "C",
+        "text": "Giữ vững độc lập của dân tộc mình đồng thời tôn trọng độc lập của các quốc gia"
+      },
+      {
+        "id": "D",
+        "text": "Giữ vững độc lập của dân tộc mình nhưng phải phụ thuộc vào thắng lợi của cách mạng vô sản ở chính quốc"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 59,
+    "sourceFile": "Screenshot 2026-12-04 140906.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, biện pháp cơ bản nhất để xây dựng chủ nghĩa xã hội là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đem của dân, tài dân, sức dân làm lợi cho dân"
+      },
+      {
+        "id": "B",
+        "text": "Nhà nước phải ban phát từ trên xuống"
+      },
+      {
+        "id": "C",
+        "text": "Phải dựa vào sự giúp đỡ của các nước xã hội chủ nghĩa"
+      },
+      {
+        "id": "D",
+        "text": "Phải tự lực cánh sinh, dựa vào sức mình là chính"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "A",
+      "A"
+    ],
+    "notes": ""
+  },
+  {
+    "examId": "fa25_1",
+    "semester": "FA25",
+    "year": 2025,
+    "examName": "HCM202 - FA25 - FE",
+    "sourceFolder": "hcm/fa25/1",
+    "qNum": 60,
+    "sourceFile": "Screenshot 2026-12-04 140910.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh khẳng định \"Không có gì quý hơn độc lập, tự do\" khi đất nước đang tiến hành chiến tranh chống thế lực nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thực dân Pháp"
+      },
+      {
+        "id": "B",
+        "text": "Phát xít Nhật"
+      },
+      {
+        "id": "C",
+        "text": "Đế quốc Mỹ"
+      },
+      {
+        "id": "D",
+        "text": "Phong kiến"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "answerSource": "comments",
+    "commentVotes": [
+      "C",
+      "C"
+    ],
+    "notes": ""
+  }
+]

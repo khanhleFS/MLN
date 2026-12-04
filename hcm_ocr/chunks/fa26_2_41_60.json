@@ -1,0 +1,419 @@
+[
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 41,
+    "sourceFile": "Screenshot 2026-12-04 131350.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm Hồ Chí Minh, đại đoàn kết dân tộc phải luôn được nhận thức là vấn đề sống còn và quyết định đến điều gì trong cách mạng?",
+    "options": [
+      { "id": "A", "text": "Lực lượng của cách mạng" },
+      { "id": "B", "text": "Đích đến của cách mạng" },
+      { "id": "C", "text": "Thành bại của cách mạng" },
+      { "id": "D", "text": "Triển vọng của cách mạng" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 42,
+    "sourceFile": "Screenshot 2026-12-04 131353.png",
+    "chooseCount": 1,
+    "question": "Đối với Hồ Chí Minh, phải biết \"Dễ (1....) lần không dân cũng chịu, Khó (2....) lần dân liệu cũng xong\". Đâu là từ còn thiếu trong các dấu ...?",
+    "options": [
+      { "id": "A", "text": "1.vạn 2.trăm" },
+      { "id": "B", "text": "1.mười 2.trăm" },
+      { "id": "C", "text": "1.nghìn 2.triệu" },
+      { "id": "D", "text": "1.triệu 2.nghìn" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 43,
+    "sourceFile": "Screenshot 2026-12-04 131356.png",
+    "chooseCount": 1,
+    "question": "Theo tư tưởng Hồ Chí Minh thì đoàn kết trước hết là phải đoàn kết như thế nào?",
+    "options": [
+      { "id": "A", "text": "Toàn dân" },
+      { "id": "B", "text": "Toàn quân" },
+      { "id": "C", "text": "Toàn Đảng" },
+      { "id": "D", "text": "Toàn giai cấp" }
+    ],
+    "answers": ["C"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 44,
+    "sourceFile": "Screenshot 2026-12-04 131400.png",
+    "chooseCount": 1,
+    "question": "Từ nào còn thiếu trong câu nói sau của Hồ Chí Minh?\n“Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta (...) với họ”",
+    "options": [
+      { "id": "A", "text": "Hợp tác" },
+      { "id": "B", "text": "Đoàn kết" },
+      { "id": "C", "text": "Bắt tay" },
+      { "id": "D", "text": "Chia sẻ" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 45,
+    "sourceFile": "Screenshot 2026-12-04 131428.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng:",
+    "options": [
+      { "id": "A", "text": "Đại đoàn kết dân tộc là vấn đề có ý nghĩa chiến lược, quyết định sự thành công của cách mạng" },
+      { "id": "B", "text": "Đoàn kết dân tộc là vấn đề có ý nghĩa chiến lược tác động trực tiếp đến sự thành công của cách mạng" },
+      { "id": "C", "text": "Đại đoàn kết toàn dân là vấn đề có ý nghĩa chiến lược, quyết định sự trưởng thành của cách mạng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 46,
+    "sourceFile": "Screenshot 2026-12-04 131431.png",
+    "chooseCount": 1,
+    "question": "Lối sống ích kỷ, chỉ biết có riêng mình, thu vén cho riêng mình, chỉ thấy công lao của mình mà quên công lao của người khác. Theo Hồ Chí Minh là gì?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa cá nhân" },
+      { "id": "B", "text": "Chủ nghĩa vị kỷ" },
+      { "id": "C", "text": "Chủ nghĩa tư bản" },
+      { "id": "D", "text": "Phong cách tiểu tư sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 47,
+    "sourceFile": "Screenshot 2026-12-04 131434.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, để thực hiện chiến lược “trồng người”, cần có nhiều biện pháp, nhưng biện pháp quan trọng bậc nhất là gì?",
+    "options": [
+      { "id": "A", "text": "Giáo dục - đào tạo" },
+      { "id": "B", "text": "Thuyết phục - nêu gương" },
+      { "id": "C", "text": "Cảm hóa - động viên" },
+      { "id": "D", "text": "Ép buộc - cưỡng chế" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 48,
+    "sourceFile": "Screenshot 2026-12-04 131437.png",
+    "chooseCount": 1,
+    "question": "Luận điểm: “Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết” được trích từ bài viết/bài nói nào của Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Đường Kách mệnh" },
+      { "id": "B", "text": "Cần kiệm liêm chính" },
+      { "id": "C", "text": "Bài nói chuyện tại Lớp bồi dưỡng cán bộ về công tác mặt trận" },
+      { "id": "D", "text": "Di chúc" }
+    ],
+    "answers": ["D"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 49,
+    "sourceFile": "Screenshot 2026-12-04 131440.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh ví chủ nghĩa dân tộc như điều gì?",
+    "options": [
+      { "id": "A", "text": "Mùa xuân của xã hội" },
+      { "id": "B", "text": "Động lực lớn của đất nước" },
+      { "id": "C", "text": "Nền tảng tư tưởng của Đảng" },
+      { "id": "D", "text": "Mục tiêu cần phải gạt bỏ" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 50,
+    "sourceFile": "Screenshot 2026-12-04 131443.png",
+    "chooseCount": 1,
+    "question": "Trong các quan điểm dưới đây, đâu là quan điểm của Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Văn hoá ngang hàng với các lĩnh vực khác, có mối quan hệ với các lĩnh vực khác" },
+      { "id": "B", "text": "Văn hoá không như lĩnh vực khác, có mối quan hệ với các lĩnh vực khác" },
+      { "id": "C", "text": "Văn hoá là mọi lĩnh vực có mối quan hệ ngang hàng" },
+      { "id": "D", "text": "Văn hóa ngang hàng với các lĩnh vực khác, không có mối quan hệ với các lĩnh vực khác" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 51,
+    "sourceFile": "Screenshot 2026-12-04 131446.png",
+    "chooseCount": 1,
+    "question": "Trong những nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ cộng hòa, khi nói về vấn đề thứ hai - nạn dốt, Hồ Chí Minh đã đề nghị mở một chiến dịch gì?",
+    "options": [
+      { "id": "A", "text": "Một chiến dịch tuyên truyền nền giáo dục mới" },
+      { "id": "B", "text": "Một chiến dịch để chống nạn mù chữ" },
+      { "id": "C", "text": "Một chiến dịch xây dựng đời sống mới" },
+      { "id": "D", "text": "Một chiến dịch xây dựng nền văn hóa mới" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 52,
+    "sourceFile": "Screenshot 2026-12-04 131449.png",
+    "chooseCount": 1,
+    "question": "Nguyên tắc nào sau đây là nguyên tắc quan trọng bậc nhất trong xây dựng một nền đạo đức mới theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Nói đi đôi với làm" },
+      { "id": "B", "text": "Nêu gương về đạo đức" },
+      { "id": "C", "text": "Xây đi đôi với chống" },
+      { "id": "D", "text": "Tu dưỡng đạo đức suốt đời" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 53,
+    "sourceFile": "Screenshot 2026-12-04 131453.png",
+    "chooseCount": 1,
+    "question": "Theo quan điểm của Hồ Chí Minh, nội dung xây dựng con người cần quan tâm xây dựng con người toàn diện như thế nào?",
+    "options": [
+      { "id": "A", "text": "Vừa “hồng” vừa “chuyên”" },
+      { "id": "B", "text": "Vừa “chuyên” vừa “cần”" },
+      { "id": "C", "text": "Vừa “cần” vừa “kiệm”" },
+      { "id": "D", "text": "Vừa “kiệm” vừa “liêm”" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 54,
+    "sourceFile": "Screenshot 2026-12-04 131457.png",
+    "chooseCount": 1,
+    "question": "Theo Tư tưởng Hồ Chí Minh, văn hoá có mấy chức năng chủ yếu?",
+    "options": [
+      { "id": "A", "text": "Hai" },
+      { "id": "B", "text": "Ba" },
+      { "id": "C", "text": "Bốn" },
+      { "id": "D", "text": "Năm" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 55,
+    "sourceFile": "Screenshot 2026-12-04 131501.png",
+    "chooseCount": 1,
+    "question": "Đâu là chức năng của văn hóa theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      { "id": "A", "text": "Nâng cao dân trí" },
+      { "id": "B", "text": "Nâng cao nhân lực" },
+      { "id": "C", "text": "Nâng cao dân tài" },
+      { "id": "D", "text": "Tiêu diệt triệt để chủ nghĩa tư bản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 56,
+    "sourceFile": "Screenshot 2026-12-04 131512.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, tham ô, lãng phí được ví như giặc gì?",
+    "options": [
+      { "id": "A", "text": "Ngoại xâm" },
+      { "id": "B", "text": "Nội xâm" },
+      { "id": "C", "text": "Mỹ" },
+      { "id": "D", "text": "Giặc dốt" }
+    ],
+    "answers": ["B"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 57,
+    "sourceFile": "Screenshot 2026-12-04 131515.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, Liêm là luôn tôn trọng của công và của dân, đồng thời phải như thế nào?",
+    "options": [
+      { "id": "A", "text": "“Trong sạch, không tham lam” tiền của, địa vị, danh tiếng" },
+      { "id": "B", "text": "“Trong sáng, không tham lam” tiền của, địa vị, danh tiếng" },
+      { "id": "C", "text": "“Trong sạch, không ham muốn” tiền của, địa vị, danh tiếng" },
+      { "id": "D", "text": "“Trong sạch, không đòi hỏi” tiền của, địa vị, danh tiếng" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 58,
+    "sourceFile": "Screenshot 2026-12-04 131519.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng:",
+    "options": [
+      { "id": "A", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn" },
+      { "id": "B", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sống còn" },
+      { "id": "C", "text": "Văn hoá là tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự trường tồn" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 59,
+    "sourceFile": "Screenshot 2026-12-04 131522.png",
+    "chooseCount": 1,
+    "question": "Hồ Chí Minh cho rằng xây dựng con người mới xã hội chủ nghĩa trước hết phải:",
+    "options": [
+      { "id": "A", "text": "Diệt trừ chủ nghĩa cá nhân" },
+      { "id": "B", "text": "Diệt trừ văn hóa phong kiến" },
+      { "id": "C", "text": "Diệt trừ văn hóa tư sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": "Gốc đề chỉ có 3 phương án A, B, C"
+  },
+  {
+    "examId": "fa26_2",
+    "semester": "FA26",
+    "year": 2026,
+    "examName": "HCM202_FA26_C2_FE_146761",
+    "sourceFolder": "hcm/fa26/2",
+    "qNum": 60,
+    "sourceFile": "Screenshot 2026-12-04 131525.png",
+    "chooseCount": 1,
+    "question": "Theo Hồ Chí Minh, phải kiên quyết khắc phục kịp thời các phản động lực trong con người và tổ chức. Đó là gì?",
+    "options": [
+      { "id": "A", "text": "Chủ nghĩa cá nhân" },
+      { "id": "B", "text": "Chủ nghĩa vị kỷ" },
+      { "id": "C", "text": "Phong cách tiểu tư sản" },
+      { "id": "D", "text": "Phong cách tư sản" }
+    ],
+    "answers": ["A"],
+    "answerSource": "official_label",
+    "commentVotes": [],
+    "notes": ""
+  }
+]
